@@ -25,13 +25,13 @@ h1 { font-size: 40pt; font-weight: 900; line-height: 1; letter-spacing: -.02em; 
 .band h1.small { font-size: 21pt; }
 h2 { font-weight: 800; font-size: 8.6pt; letter-spacing: .13em; text-transform: uppercase; color: var(--signal); padding-bottom: 4pt; border-bottom: 1.5px solid var(--fg); margin-bottom: 2pt; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: .32in; margin-top: .2in; }
-.fw { display: grid; grid-template-columns: 32pt 1fr; gap: 10pt; align-items: start; padding: 8pt 0; border-bottom: 1px solid var(--line); }
+.fw { display: grid; grid-template-columns: 32pt 1fr; gap: 10pt; align-items: start; padding: 6.5pt 0; border-bottom: 1px solid var(--line); }
 .fw svg { width: 30pt; height: 30pt; margin-top: 1pt; }
 .fw h3 { font-size: 15pt; font-weight: 800; line-height: 1.1; }
 .fw h3 span { font: 500 7.4pt/1 Plex, monospace; background: var(--beacon); color: var(--fg); border-radius: 3pt; padding: 2.5pt 4.5pt; margin-left: 5pt; vertical-align: 2pt; white-space: nowrap; }
 .fw h3 span.q { background: none; border: 1px solid var(--muted); color: var(--muted); }
 .fw p { font-size: 10.8pt; line-height: 1.34; color: var(--fg); margin-top: 2pt; }
-.dev { padding: 9pt 0 10pt; border-bottom: 1px solid var(--line); }
+.dev { padding: 7pt 0 7pt; border-bottom: 1px solid var(--line); }
 .dev h3 { font-size: 14pt; font-weight: 800; line-height: 1.15; }
 .dev .eg { font-size: 9.2pt; color: var(--muted); margin-top: 1pt; }
 .pm { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin-top: 4pt; }
@@ -46,11 +46,14 @@ h2 { font-weight: 800; font-size: 8.6pt; letter-spacing: .13em; text-transform: 
 .steps { margin: 2pt 0 0; padding-left: 15pt; font-size: 9.4pt; line-height: 1.3; }
 .steps li { padding: 2.6pt 0 2.6pt 2pt; border-bottom: 1px solid var(--line); }
 .steps li::marker { font-weight: 800; color: var(--signal); }
+.cart { margin-top: .12in; background: var(--soft); border: 1px solid #E5D49A; border-left: 5px solid var(--beacon); border-radius: 5pt; padding: 6pt 10pt; display: grid; grid-template-columns: auto 1fr; gap: 10pt; align-items: center; font-size: 9.4pt; line-height: 1.32; }
+.cart b { font-weight: 800; font-size: 8.6pt; letter-spacing: .13em; text-transform: uppercase; color: var(--signal); white-space: nowrap; }
+.cart strong { font-weight: 800; }
 .note { font-size: 8.4pt; line-height: 1.35; color: var(--muted); margin-top: 6pt; }
 .box { background: var(--panel); border: 1.5px solid var(--fg); border-radius: 7pt; padding: 10pt 12pt 11pt; }
 .box h2 { border: 0; padding: 0; margin: 0 0 1pt; }
 .box p { font-size: 9.4pt; }
-.blank { display: flex; align-items: flex-end; gap: 6pt; margin-top: 13pt; font-size: 9pt; color: var(--muted); white-space: nowrap; }
+.blank { display: flex; align-items: flex-end; gap: 6pt; margin-top: 11pt; font-size: 9pt; color: var(--muted); white-space: nowrap; }
 .blank i { flex: 1; border-bottom: 1px solid var(--fg); height: 1pt; min-width: 20pt; }
 .blank.two { gap: 6pt; }
 .pick { font-size: 9pt; color: var(--muted); margin-top: 11pt; }
@@ -99,7 +102,7 @@ dt { font-weight: 800; }
       <div class="fw"><svg viewBox="0 0 92 92" fill="none" stroke="#16223C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="28" y="10" width="36" height="72" rx="7"/><path d="M40 70h12"/><path d="M12 34c-5 7-5 17 0 24M80 34c5 7 5 17 0 24" stroke="#C99600"/></svg>
         <div><h3>Companion <span>direct</span></h3><p>Your radio. It pairs with your phone and talks straight to other companions in range.</p></div></div>
       <div class="fw"><svg viewBox="0 0 92 92" fill="none" stroke="#16223C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M46 30v52M30 82h32M46 46l-14 36M46 46l14 36"/><circle cx="46" cy="24" r="6" fill="#16223C"/><path d="M28 12c-7 7-7 18 0 25M64 12c7 7 7 18 0 25" stroke="#C99600"/></svg>
-        <div><h3>Repeater <span>many hops</span></h3><p>Hears companions and passes messages on to other repeaters, and to every companion in range of them. Height is what makes one useful.</p></div></div>
+        <div><h3>Repeater <span>many hops</span></h3><p>Hears companions and passes messages on to other repeaters, and to every companion in range of them.</p></div></div>
       <div class="fw"><svg viewBox="0 0 92 92" fill="none" stroke="#16223C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="16" width="64" height="50" rx="7"/><path d="M28 32h36M28 44h36M28 56h20"/><path d="M34 80h24M46 66v14"/></svg>
         <div><h3>Room server <span>stored</span></h3><p>A shared board. It keeps posts so people can catch up later.</p></div></div>
       <div class="fw"><svg viewBox="0 0 92 92" fill="none" stroke="#4F5A70" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 46c10-16 22-24 36-24s26 8 36 24c-10 16-22 24-36 24S20 62 10 46z"/><circle cx="46" cy="46" r="10"/></svg>
@@ -112,9 +115,8 @@ dt { font-weight: 800; }
           <path d="M198 16v26M190 42h16M198 24l-7 18M198 24l7 18"/><circle cx="198" cy="12" r="3.2" fill="#16223C"/>
           <g fill="#4F5A70" stroke="none" font-family="Archivo, sans-serif" font-size="8.5" text-anchor="middle"><text x="22" y="57">you</text><text x="132" y="57">hop 1</text><text x="198" y="57">hop 2</text><text x="308" y="57">a friend</text></g>
         </svg>
-        <p>Two companions in range talk directly. Farther than that, repeaters carry the message, one hop each.</p>
+        <p>In range, companions talk directly. Farther, repeaters carry it, one hop each.</p>
       </div>
-      <p class="note">All of it installs from MeshCore's own web flasher: flasher.meshcore.io</p>
     </div>
 
     <div>
@@ -122,14 +124,15 @@ dt { font-weight: 800; }
       <div class="dev"><h3>nRF52-based</h3><div class="eg">Such as RAK4631, Heltec T114, Seeed T1000-E</div>
         <div class="pm"><ul class="p"><li>Sips power: the usual pick for solar and battery repeaters</li><li>Updates over Bluetooth</li></ul><ul class="m"><li>No Wi-Fi</li><li>Less memory and processing room</li></ul></div></div>
       <div class="dev"><h3>ESP32-based</h3><div class="eg">Such as Heltec V3, Seeed XIAO S3</div>
-        <div class="pm"><ul class="p"><li>Wi-Fi and Bluetooth</li><li>Low cost and easy to find</li><li>Suits a plugged-in repeater or observer</li></ul><ul class="m"><li>Uses several times the power, so batteries drain fast</li><li>Wi-Fi companion firmware must be built yourself</li></ul></div></div>
-      <div class="dev"><h3>All-in-one</h3><div class="eg">Screen, keyboard, and battery in one case, such as LilyGO T-Deck and T-Pager</div>
-        <div class="pm"><ul class="p"><li>No phone needed</li><li>Nothing to assemble</li><li>wadamesh: open-source touch-screen firmware for these (wadamesh.com)</li></ul><ul class="m"><li>Costs more</li><li>The on-screen firmware is made separately from MeshCore's own</li></ul></div></div>
-      <p class="note">The chip is what differs: an all-in-one has one of the two inside. MeshCore's flasher lists every supported radio, and that list wins. Buying ideas by budget: mutiny19.github.io/hoop/gifts</p>
+        <div class="pm"><ul class="p"><li>Wi-Fi and Bluetooth</li><li>Low cost and easy to find</li><li>Suits a plugged-in repeater or observer</li></ul><ul class="m"><li>Uses several times the power</li><li>Wi-Fi companion firmware must be built yourself</li></ul></div></div>
+      <div class="dev"><h3>All-in-one</h3><div class="eg">Screen, keyboard, and battery in one case, such as LilyGO T-Deck</div>
+        <div class="pm"><ul class="p"><li>No phone needed</li><li>Nothing to assemble</li><li>wadamesh.com: open-source touch firmware</li></ul><ul class="m"><li>Costs more</li><li>The on-screen firmware is made separately from MeshCore's own</li></ul></div></div>
+      <p class="note">An all-in-one has one of the two chips inside. MeshCore's flasher lists every supported radio; that list wins.</p>
     </div>
   </div>
 
-  <div class="bottom" style="padding-top: .16in">
+  <div class="cart"><b>Your first cart</b><span>Plan on <strong>a companion</strong> to carry, <strong>a repeater</strong> to leave up high at home, and likely <strong>a 915 MHz LoRa whip antenna</strong>. Companions do not pass messages along, so your own repeater is your reach. Ideas: mutiny19.github.io/hoop/gifts</span></div>
+  <div class="bottom" style="padding-top: .1in">
     <div class="box">
       <h2>Handed to you by</h2>
       <div class="blank">Name or node name <i></i></div>
