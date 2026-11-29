@@ -8,14 +8,21 @@
 :root { --bg: #F6F4EE; --panel: #FFFFFF; --fg: #16223C; --muted: #4F5A70; --line: #D8D8D2; --beacon: #F2B500; --signal: #7A5800; --soft: #FFF3CC; --link: #23478F; }
 body { font: 400 10.4pt/1.38 Archivo, sans-serif; color: var(--fg); background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .page { width: 8.5in; height: 11in; padding: .42in .5in .38in; background: var(--bg); position: relative; overflow: hidden; display: flex; flex-direction: column; page-break-after: always; }
-.band { flex: none; background: var(--fg); color: #F4F2EC; margin: -.42in -.5in 0; padding: .34in .5in .26in; position: relative; overflow: hidden; border-bottom: 5px solid var(--beacon); }
-.band svg.rings { position: absolute; right: -1.1in; top: -1.5in; width: 4.6in; height: 4.6in; opacity: .55; }
+.band { flex: none; background: var(--fg) url(BANDIMG) center top / cover no-repeat; color: #F4F2EC; margin: -.42in -.5in 0; padding: .34in .5in .26in; position: relative; overflow: hidden; border-bottom: 5px solid var(--beacon); }
+.band::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(22,34,60,.74) 0%, rgba(22,34,60,.5) 50%, rgba(22,34,60,.3) 100%); }
+.band > * { position: relative; }
+.brand { position: absolute !important; right: .5in; top: .3in; display: flex; align-items: center; gap: 9pt; text-align: left; }
+.brand img { height: .78in; width: auto; display: block; }
+.brand b { display: block; font-size: 25pt; font-weight: 900; line-height: 1; color: var(--beacon); letter-spacing: -.01em; }
+.brand small { display: block; font-size: 7.6pt; font-weight: 700; color: #F4F2EC; margin-top: 2pt; }
+.brand i { display: block; font-style: normal; font-size: 7.4pt; line-height: 1.3; color: #D6DCEA; margin-top: 3pt; max-width: 1.5in; }
+.brand.sm { top: .2in; } .brand.sm img { height: .6in; } .brand.sm b { font-size: 19pt; }
 .eyebrow { font-weight: 800; font-size: 9pt; letter-spacing: .14em; color: var(--beacon); }
 h1 { font-size: 40pt; font-weight: 900; line-height: 1; letter-spacing: -.02em; margin-top: 2pt; }
-.band p { font-size: 13pt; line-height: 1.3; margin-top: 7pt; max-width: 5.6in; color: #D6DCEA; }
+.band p { font-size: 12.4pt; line-height: 1.3; margin-top: 7pt; max-width: 5.15in; color: #D6DCEA; }
 .band p b { color: #fff; }
 .band .src { font: 400 8pt/1.3 Plex, monospace; color: #A9B4CC; margin-top: 3pt; }
-.band h1.small { font-size: 26pt; }
+.band h1.small { font-size: 21pt; }
 h2 { font-weight: 800; font-size: 8.6pt; letter-spacing: .13em; text-transform: uppercase; color: var(--signal); padding-bottom: 4pt; border-bottom: 1.5px solid var(--fg); margin-bottom: 2pt; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: .32in; margin-top: .2in; }
 .fw { display: grid; grid-template-columns: 32pt 1fr; gap: 10pt; align-items: start; padding: 8pt 0; border-bottom: 1px solid var(--line); }
@@ -77,7 +84,7 @@ dt { font-weight: 800; }
 <!-- ============ SIDE ONE ============ -->
 <section class="page">
   <div class="band">
-    <svg class="rings" viewBox="0 0 640 640" fill="none" stroke="#A9C6F5" stroke-width="2" aria-hidden="true"><circle cx="320" cy="320" r="7" fill="#F2B500" stroke="none"/><circle cx="320" cy="320" r="60" opacity=".6"/><circle cx="320" cy="320" r="130" opacity=".45"/><circle cx="320" cy="320" r="210" opacity=".3"/><circle cx="320" cy="320" r="300" opacity=".18"/></svg>
+    <div class="brand"><img src="MARK" alt=""><div><b>HOOP</b><small>Hoosier Off-Grid Open Playbook</small><i>A signpost for Indiana off-grid radio. Not an authority.</i></div></div>
     <div class="eyebrow">WHAT IS</div>
     <h1>MeshCore</h1>
     <p><b>“A simple, secure, off-grid mesh communications system.”</b> Text by radio, with no cell or internet. No license to start.</p>
@@ -135,6 +142,7 @@ dt { font-weight: 800; }
 <!-- ============ SIDE TWO ============ -->
 <section class="page">
   <div class="band">
+    <div class="brand sm"><img src="MARK" alt=""><div><b>HOOP</b><small>Hoosier Off-Grid Open Playbook</small><i>A signpost for Indiana off-grid radio. Not an authority.</i></div></div>
     <div class="eyebrow">MESHCORE IN INDIANA</div>
     <h1 class="small">Settings, words, and high places</h1>
   </div>
