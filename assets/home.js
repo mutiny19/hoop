@@ -471,7 +471,7 @@
           ]
         }
       },
-      links: [["Official docs and FAQ", "docs.meshcore.io", "https://docs.meshcore.io/"], ["Web flasher", "flasher.meshcore.io", "https://flasher.meshcore.io/"], ["MeshCore Map", "map.meshcore.io", "https://map.meshcore.io"]] },
+      links: [["Official docs and FAQ", "docs.meshcore.io", "https://docs.meshcore.io/"], ["Web flasher", "flasher.meshcore.io", "https://flasher.meshcore.io/"], ["MeshCore Map", "map.meshcore.io", "https://map.meshcore.io"], ["Printable handout", "What MeshCore is, on two sides (PDF)", "resources/meshcore-pamphlet.pdf"]] },
     { id: "meshtastic", name: "Meshtastic", tagline: "Every radio relays, so the network exists wherever a few people are standing.", meta: "No license · Text · 915 MHz · Few Indiana users today", status: "Defaults · few Indiana users",
       note: "Few active users in Indiana right now. The stock defaults work here; if you run it, report yours below so it's counted.",
       rows: [["Region", "US"], ["Modem preset", "LongFast (default)"], ["Primary channel", "LongFast (default)"], ["MQTT", "Off by default"]],

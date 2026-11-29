@@ -23,6 +23,7 @@ PAGES = [  # address under BASE, then the files whose changes count as the page 
     ("gifts/", ["gifts/index.html", "data/gifts.json"]),
     ("emergency/", ["emergency/index.html"]),
     ("resources/indy-metro-net-card.pdf", ["resources/indy-metro-net-card.pdf"]),
+    ("resources/meshcore-pamphlet.pdf", ["resources/meshcore-pamphlet.pdf"]),
 ]
 
 
