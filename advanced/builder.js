@@ -180,6 +180,7 @@ const state = {
   home: null,
   channels: [
     {name:"Public", reach:"none"},
+    {name:"#meshnet", reach:"none"},
     {name:"#porchlight", reach:"none"},
     {name:"#emergency", reach:"none"},
     {name:"#meshcore", reach:"none"},

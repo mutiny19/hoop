@@ -1,7 +1,7 @@
 {
   "protocol": "meshcore",
   "status": "work-in-progress",
-  "updated": "2026-10-15",
+  "updated": "2026-11-29",
   "radio": {
     "preset": "USA",
     "frequency_mhz": 910.525,
@@ -17,6 +17,7 @@
     "policy": "Leave every message and channel unscoped to reach the most contacts. Mute a busy channel instead of scoping it.",
     "channels": [
       "Public",
+      "#meshnet",
       "#porchlight",
       "#emergency",
       "#meshcore",
