@@ -7,6 +7,502 @@
  "about": "One check-in per radio heard by community observers between 6:57 and 7:13 PM US Eastern on net nights. No names, callsigns or message text are stored.",
  "nets": [
   {
+   "date": "2026-11-29",
+   "day": "Sun",
+   "start": "2026-11-29T18:57:00-05:00",
+   "end": "2026-11-29T19:12:59-05:00",
+   "logged": "2026-11-30T00:22:00Z",
+   "messages": 227,
+   "sources": [
+    "https://map.okimesh.org",
+    "https://corescope.chicagolandmesh.org"
+   ],
+   "checkins": [
+    {
+     "time": "19:00",
+     "code": "KHFY",
+     "place": "Indy South Greenwood Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.6284,
+     "lon": -86.0879,
+     "device": "Heltec T114",
+     "months": 12.0,
+     "hops": 0,
+     "observers": 2,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "T1000",
+     "months": 6.0,
+     "hops": 0,
+     "observers": 7,
+     "regions": [
+      "AOH",
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "Seeed L2 Pro Tracker",
+     "months": 5.0,
+     "hops": 0,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "seeed t1000e first day on Meshcore HELLO",
+     "months": null,
+     "hops": 1,
+     "observers": 7,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "cardputer zero",
+     "months": 12.0,
+     "hops": 0,
+     "observers": 2,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "tdeck",
+     "months": 12.0,
+     "hops": 0,
+     "observers": 6,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "seeed L1",
+     "months": 12.0,
+     "hops": 0,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "L1 Pro 2 months 1 5",
+     "months": null,
+     "hops": 2,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Wio Tracker L1 Pro",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 2,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "L1 Pro 2 months 2 5",
+     "months": null,
+     "hops": 2,
+     "observers": 10,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Seeed Studio SenseCAP Tracker",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 6,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KIND",
+     "place": "Indianapolis International Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.7173,
+     "lon": -86.2944,
+     "device": "heltecv4 7mths",
+     "months": null,
+     "hops": 1,
+     "observers": 2,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Seeed Studio XIAO NRF52480  W Wio",
+     "months": 3.0,
+     "hops": 1,
+     "observers": 6,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "Station G3",
+     "months": 6.0,
+     "hops": 0,
+     "observers": 11,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "L1 Pro 2 months 3 5",
+     "months": null,
+     "hops": 3,
+     "observers": 11,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "tdeck",
+     "months": 2.0,
+     "hops": 3,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "seeed studio X1",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 6,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "L1 Pro 2 months 4 5",
+     "months": null,
+     "hops": 2,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "L1 Pro 2 months 5 5",
+     "months": null,
+     "hops": 2,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:03",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "Sensecap",
+     "months": 3.0,
+     "hops": 4,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:03",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "heltec v3",
+     "months": 3.0,
+     "hops": 3,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:03",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "Heltec V4 Few months?",
+     "months": null,
+     "hops": 2,
+     "observers": 7,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:04",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Seeed Studio SenseCAP Tracker",
+     "months": 1.0,
+     "hops": 2,
+     "observers": 6,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:04",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Seeed Studio XIAO NRF52480  W Wio",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 2,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:04",
+     "code": "KSMD",
+     "place": "Smith Field",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 41.1434,
+     "lon": -85.1528,
+     "device": "RakWireless Wismesh Pocket V2",
+     "months": 6.0,
+     "hops": 2,
+     "observers": 5,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:04",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "AI Network Bot",
+     "months": 0.1,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:06",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Wismesh B1",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 7,
+     "regions": [
+      "AOH",
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:06",
+     "code": "KIND",
+     "place": "Indianapolis International Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.7173,
+     "lon": -86.2944,
+     "device": "Heltec 4",
+     "months": 7.0,
+     "hops": 1,
+     "observers": 2,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:07",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "Atlavox M1",
+     "months": 1.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:09",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "L1 Pro",
+     "months": 2.0,
+     "hops": 2,
+     "observers": 13,
+     "regions": [
+      "IND"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-26",
    "day": "Thu",
    "start": "2026-11-26T18:57:00-05:00",
