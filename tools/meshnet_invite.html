@@ -4,7 +4,8 @@
 * { box-sizing: border-box; margin: 0; }
 body { width: 1080px; height: 1350px; background: #0D1320; color: #F6F4EE; font-family: Archivo, sans-serif; position: relative; overflow: hidden; }
 .bar { height: 14px; background: #F2B500; position: relative; z-index: 3; }
-.glow { position: absolute; inset: 0 0 auto 0; height: 430px; background: radial-gradient(900px 420px at 78% 0%, rgba(35,71,143,.75), rgba(13,19,32,0) 70%), linear-gradient(#16223C, #0D1320); z-index: 0; }
+.glow { position: absolute; inset: 0 0 auto 0; height: 450px; background: #0D1320 url(BANDIMG) center top / cover no-repeat; z-index: 0; }
+.glow::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,15,25,.82) 0%, rgba(10,15,25,.66) 55%, rgba(10,15,25,.5) 100%), linear-gradient(180deg, rgba(13,19,32,0) 55%, #0D1320 100%); }
 .rings { position: absolute; right: -150px; top: -190px; width: 640px; height: 640px; z-index: 0; opacity: .7; }
 .mark { position: absolute; right: 84px; top: 44px; width: 109px; height: 170px; z-index: 1; }
 main { position: relative; z-index: 2; padding: 76px 72px 0; }
@@ -33,7 +34,7 @@ li b { color: #fff; font-weight: 800; }
 .url small { font: 500 26px/1 Archivo, sans-serif; color: #C5CDDE; margin-left: 10px; }
 </style></head><body>
 <div class="bar"></div><div class="glow"></div>
-<svg class="rings" viewBox="0 0 640 640" fill="none" stroke="#A9C6F5" stroke-width="2"><circle cx="320" cy="320" r="7" fill="#F2B500" stroke="none"/><circle cx="320" cy="320" r="60" opacity=".6"/><circle cx="320" cy="320" r="120" opacity=".5"/><circle cx="320" cy="320" r="200" opacity=".35"/><circle cx="320" cy="320" r="285" opacity=".2"/></svg>
+
 <main>
   <div class="eyebrow">TEN MINUTES · EVERYONE AT ONCE</div>
   <h1>#meshnet</h1>
