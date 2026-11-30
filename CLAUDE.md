@@ -68,6 +68,7 @@ before `builder.js` and `modes.js`.
 - Site name, Discord invite, repo URL: they appear in the header and footer of every page.
   `grep -rl "discord.gg" --include=*.html .` finds them all; `FORKING.md` has the checklist.
 - Region tags, metros, groups' tags: edit `advanced/regions.js` only.
+- #meshnet has no host. The page's opening lines say nobody owns it or runs it, and the "Quiet where you are?" note (`meshnet/#quiet`), the text invite, and the invite image all say the same two things: you only hear radios your own mesh can reach, and the net works where people near you spread the word. Never word it as Indiana's or Indianapolis's net; Indiana's log is one region's record of it.
 - The #meshnet check-in asks for "an airport code near you", never for an IATA or ICAO code by name: a big airport's three letters and a small airfield's K code both log, and the wording says only that the closest airfield says the most. Keep that wording the same on the image, the text invite, and the page's steps.
 - Area channels on the MeshCore card are channels people report using, not a naming rule HOOP sets. When a local group publishes its own channel (NEIMesh uses `#nei`, not `#fwa`), show theirs. The card says which are confirmed by a local group (so far only `#nei`); the rest stay labelled unconfirmed until one is.
 - Nearby groups: the table on `meshcore/index.html`, the state cells below it, and step 4 of the
