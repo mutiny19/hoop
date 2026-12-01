@@ -31,7 +31,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [ARRL Indiana Section](https://www.arrl.org/sections/view/indiana)
 - [ARRL: getting licensed](https://www.arrl.org/getting-licensed)
 - [Find an Indiana club](https://www.arrl.org/find-a-club)
-- [Discord](https://discord.gg/2uwyceSF37)
+- [Ask on the Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
 - [Add your repeater to the map](https://docs.meshcore.io/faq/#512-q-how-do-i-add-a-node-to-the-meshcore-map)
 - [Official docs and FAQ](https://docs.meshcore.io/)
 - [Hepburn tropo maps](https://www.dxinfocentre.com/tropo.html)
