@@ -1,6 +1,6 @@
 {
   "protocol": "reticulum",
-  "status": "suggested starting point, no statewide network yet",
+  "status": "what early users run, no statewide network yet",
   "updated": "2026-10-15",
   "rnode": {
     "frequency_hz": 915000000,

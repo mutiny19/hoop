@@ -473,16 +473,16 @@
       },
       links: [["Official docs and FAQ", "docs.meshcore.io", "https://docs.meshcore.io/"], ["Web flasher", "flasher.meshcore.io", "https://flasher.meshcore.io/"], ["MeshCore Map", "map.meshcore.io", "https://map.meshcore.io"], ["Printable handout", "What MeshCore is, on two sides (PDF)", "resources/meshcore-pamphlet.pdf"]] },
     { id: "meshtastic", name: "Meshtastic", tagline: "Every radio relays, so the network exists wherever a few people are standing.", meta: "No license · Text · 915 MHz · Few Indiana users today", status: "Defaults · few Indiana users",
-      note: "Few active users in Indiana right now. The stock defaults work here; if you run it, report yours below so it's counted.",
+      note: "Few active users in Indiana right now. The stock defaults work here; if you run it, the report link below is how it gets listed here.",
       rows: [["Region", "US"], ["Modem preset", "LongFast (default)"], ["Primary channel", "LongFast (default)"], ["#meshnet channel", "A secondary channel with this name (no #) and the default key. Separate from MeshCore's #meshnet, and not logged yet:", null, ["meshnet", "AQ=="]], ["MQTT", "Off by default"]],
       links: [["Official site and docs", "meshtastic.org", "https://meshtastic.org"], ["Source", "github.com/meshtastic", "https://github.com/meshtastic"]] },
-    { id: "reticulum", name: "Reticulum", tagline: "Encrypted end to end over anything that moves bits: LoRa, Wi-Fi, packet, or the internet. The quiet, serious option.", meta: "Advanced · depends on link · Text, files", status: "Suggested starting point · no statewide network yet",
+    { id: "reticulum", name: "Reticulum", tagline: "Encrypted end to end over anything that moves bits: LoRa, Wi-Fi, packet, or the internet.", meta: "Advanced · depends on link · Text, files", status: "What early users run · no statewide network yet",
       note: "There's no statewide Reticulum network yet. These match what Indiana's early users run. RNodes only hear each other when frequency, bandwidth, spreading factor and coding rate all match.",
       copyAll: "[[RNode LoRa]]\n  type = RNodeInterface\n  interface_enabled = True\n  port = /dev/ttyACM0\n  frequency = 915000000\n  bandwidth = 125000\n  spreadingfactor = 9\n  codingrate = 5\n  txpower = 17",
       copyAllLabel: "Copy RNode interface",
       copyAllNote: "Paste into the [interfaces] section of ~/.reticulum/config. Change port to your RNode, and set txpower for your hardware.",
       rows: [["RNode frequency", "915.000 MHz"], ["Bandwidth", "125 kHz"], ["Spreading factor", "SF9"], ["Coding rate", "CR5"], ["TX power", "Set for your hardware"]],
-      links: [["Official site and manual", "reticulum.network", "https://reticulum.network"], ["Source", "markqvist/Reticulum", "https://github.com/markqvist/Reticulum"], ["Sideband app", "markqvist/Sideband", "https://github.com/markqvist/Sideband"], ["Propose a change", "GitHub", "https://github.com/mutiny19/hoop/issues/new?template=settings-change.yml"]] }
+      links: [["Official site and manual", "reticulum.network", "https://reticulum.network"], ["Source", "Reticulum on GitHub", "https://github.com/markqvist/Reticulum"], ["Sideband app", "Sideband on GitHub", "https://github.com/markqvist/Sideband"], ["Report a change", "GitHub", "https://github.com/mutiny19/hoop/issues/new?template=settings-change.yml"]] }
   ];
   var open = {}, view = { meshcore: "companion" }, clips = [];
   function clip(text) { clips.push(text); return clips.length - 1; }
