@@ -262,6 +262,15 @@
     "words": 352,
     "sim": "ece6db2ddd7400d8"
    }
+  },
+  {
+   "id": "g-evv",
+   "label": "EVVmesh",
+   "url": "https://evvmesh.org",
+   "used_on": [
+    "meshcore/",
+    "live/"
+   ]
   }
  ],
  "checked": "2026-11-25"
