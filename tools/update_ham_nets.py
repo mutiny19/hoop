@@ -146,7 +146,7 @@ def hoop_index():
     """HOOP's own nets as (weekday or 'daily', first MHz) -> net, so a net is never listed twice."""
     d = json.loads((DATA / "nets.json").read_text())
     idx, texts = {}, {}
-    for group in ("weekly", "monthly", "daily"):
+    for group in ("weekly", "biweekly", "monthly", "daily"):
         for n in d.get(group, []):
             day = n.get("day") or "daily"
             texts.setdefault(day, []).append(n)

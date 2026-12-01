@@ -2,7 +2,7 @@
  "source": "Community net card, Indianapolis metro (resources/indy-metro-net-card.pdf), October 2026. Suggest a change on GitHub.",
  "timezone": "America/Indiana/Indianapolis",
  "default_minutes": 30,
- "note": "Times are US Eastern. unverified = listed but not yet confirmed on air. link = the net's own public page (a club or net website, never a personal page); nets without one show an \"Add a link\" prompt.",
+ "note": "Times are US Eastern. biweekly = every other week, counted from the anchor date. unverified = listed but not yet confirmed on air. link = the net's own public page (a club or net website, never a personal page); nets without one show an \"Add a link\" prompt.",
  "weekly": [
   {
    "day": "Sun",
@@ -369,6 +369,9 @@
    "access": "SSB",
    "type": "HF", "link": "https://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service"
   }
+ ],
+ "biweekly": [
+  {"anchor": "2026-12-01", "day": "Tue", "time": "20:30", "name": "OKI Mesh community meeting and net", "freq": "MeshCore + Discord", "access": "#okimesh", "type": "Mesh", "link": "https://docs.okimesh.org/books/oki-mesh-alliance/chapter/community-meetings", "checkin": "checkin home, checkin mobile, or checkin portable", "note": "OKI Mesh's meeting on its Discord every other Tuesday, with an on-air check-in on the #okimesh MeshCore channel at the same time. Run by OKI Mesh; the meeting notes on its docs are the authority."}
  ],
  "daily": [
   {

@@ -30,6 +30,11 @@
       };
       (data.weekly || []).forEach(function (n) { if (n.day === p.wd) add(n, false); });
       (data.monthly || []).forEach(function (n) { if (n.day === p.wd && n.weeks.indexOf(nth) >= 0) add(n, true); });
+      /* every other week: the same weekday as its anchor date, a whole number of fortnights away from it */
+      (data.biweekly || []).forEach(function (n) {
+        var a = n.anchor.split("-"), days = Math.round((Date.UTC(p.y, p.m - 1, p.d) - Date.UTC(+a[0], +a[1] - 1, +a[2])) / 86400000);
+        if (n.day === p.wd && days % 14 === 0) add(n, true);
+      });
     }
     return out.sort(function (a, b) { return a.start - b.start; });
   }
@@ -45,6 +50,7 @@
     var ord = { 1: "1st", 2: "2nd", 3: "3rd", 4: "4th", 5: "5th" };
     return n.weeks.map(function (w) { return ord[w]; }).join(" & ") + " " + n.day;
   }
+  function biweeklyLabel(n) { return "Every other " + n.day; }
   /* A net's own page (data/nets.json "link"), or the prefilled issue that asks for one. base is "" on the home page and "../" on the others. */
   function addLinkUrl(n) {
     return "https://github.com/mutiny19/hoop/issues/new?template=channel-listing.yml&title=" + encodeURIComponent("[channels] Link for " + n.name) +
@@ -55,5 +61,5 @@
     var ext = /^https?:/.test(n.link);
     return { has: true, ext: ext, href: ext ? n.link : (base || "") + n.link };
   }
-  global.Nets = { TZ: TZ, DAYS: DAYS, occurrences: occurrences, timeLabel: timeLabel, whenLabel: whenLabel, load: load, monthlyLabel: monthlyLabel, linkOf: linkOf };
+  global.Nets = { TZ: TZ, DAYS: DAYS, occurrences: occurrences, timeLabel: timeLabel, whenLabel: whenLabel, load: load, monthlyLabel: monthlyLabel, biweeklyLabel: biweeklyLabel, linkOf: linkOf };
 })(window);
