@@ -211,7 +211,8 @@
    "used_on": [
     "channels/"
    ],
-   "fails": 3
+   "fails": 0,
+   "by_hand": "2026-12-01"
   },
   {
    "id": "fcc-frs",
@@ -221,7 +222,8 @@
    "used_on": [
     "channels/"
    ],
-   "fails": 3
+   "fails": 0,
+   "by_hand": "2026-12-01"
   },
   {
    "id": "fcc-murs",
@@ -231,7 +233,8 @@
    "used_on": [
     "channels/"
    ],
-   "fails": 3
+   "fails": 0,
+   "by_hand": "2026-12-01"
   },
   {
    "id": "arrl-band",

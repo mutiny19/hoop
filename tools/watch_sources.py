@@ -3,7 +3,7 @@
 
 For every entry in data/sources.json it fetches the page, keeps the readable text (no scripts, styles, navigation, or footers),
 and compares it with last week's fingerprint. It writes back only machine fields: when it was checked, when a change was last seen,
-and the fingerprint. People edit only `id`, `label`, `url`, `strict`, and `used_on`.
+and the fingerprint. People edit only `id`, `label`, `url`, `strict`, and `used_on`. A source with `by_hand` (the date a person last opened it) is skipped: use it for a site that refuses scripts.
 
 A change is reported when the text hash differs and either the page is `strict` (docs and release notes, where one edited number
 matters) or the text moved enough to be more than page noise (word count off by 1% or more, or a simhash distance of 3 or more).
@@ -93,6 +93,9 @@ def main():
     today = a.today
     lines = []
     for s in data["sources"]:
+        if s.get("by_hand"):                                      # a site that refuses scripts: a person opened it on this date, so it is not fetched or reported
+            s["fails"] = 0
+            continue
         try:
             text = readable(fetch(s["url"]))
             if len(text) < 200:
