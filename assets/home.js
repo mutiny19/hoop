@@ -435,7 +435,7 @@
           rows: [
             ["Firmware", "Companion (Bluetooth), from the web flasher"],
             ["Radio preset", "{PN}: {R}"],
-            ["Path hash size", "2 bytes. This is the one Indiana convention on top of the preset; the MeshCore FAQ shows how to change it"],
+            ["Path hash size", "2 bytes on most Indiana repeaters; match the repeaters near you. The MeshCore FAQ shows how to change it"],
             ["Region / scope", "Rarely used; ask your local group before setting one"],
             ["Channels", "Public is built in. Add:", null, ["#meshnet", "#porchlight", "#emergency", "#meshcore", "#skywarn", "#weather", "#wx", "#test"]],
             ["Area channels", "By area, named for the nearest airport (#nwi is northwest Indiana). Only #nei is confirmed, by NEIMesh for northeast Indiana; the rest are unconfirmed until a local group says so. Your local group's own list wins:", null, ["#ind", "#nei", "#sbn", "#evv", "#laf", "#bmg", "#huf", "#mie", "#nwi", "#sdf", "#cvg"]],

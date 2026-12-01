@@ -22,18 +22,18 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # page -> most words visible on load. None = exempt, with the reason.
 BUDGETS = {
-    "index.html": 500,
-    "meshcore/index.html": 730,
-    "meshnet/index.html": 750,
-    "live/index.html": 460,
-    "channels/index.html": 650,
-    "projects/index.html": 430,
-    "gifts/index.html": 220,
+    "index.html": 486,
+    "meshcore/index.html": 716,
+    "meshnet/index.html": 736,
+    "live/index.html": 446,
+    "channels/index.html": 636,
+    "projects/index.html": 416,
+    "gifts/index.html": 206,
     "emergency/index.html": None,   # a long-form article, on purpose
     "advanced/index.html": None,    # hidden: unlinked and noindex
     "picker/index.html": None,      # hidden: unlinked and noindex
 }
-SKIP = {"script", "style", "template", "pre", "svg", "select"}
+SKIP = {"script", "style", "template", "pre", "svg", "select", "nav"}   # nav: the same menu on every page, not prose
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
 
