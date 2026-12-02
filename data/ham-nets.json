@@ -3,8 +3,8 @@
  "source_url": "https://indianahamradio.com/nets/schedule/",
  "data_url": "https://indianahamradio.com/data/nets.json",
  "terms": "Published for reuse by its maintainers. Corrections to these nets go to them.",
- "source_generated": "2026-11-22",
- "fetched": "2026-11-24",
+ "source_generated": "2026-12-02",
+ "fetched": "2026-12-02",
  "note": "Times are US Eastern (Central-time nets are converted). Written by tools/update_ham_nets.py; do not edit by hand.",
  "unscheduled": 54,
  "weekly": [
@@ -160,6 +160,16 @@
   },
   {
    "time": "21:00",
+   "name": "Northeast Indiana Packet Net (NEIPN)",
+   "freq": "145.530",
+   "access": "Simplex",
+   "type": "Digital",
+   "county": "Allen",
+   "link": "https://acarts.com/resources/area-nets/",
+   "day": "Sun"
+  },
+  {
+   "time": "21:00",
    "name": "Wabash Valley Amateur Radio Association Net",
    "freq": "146.685 / 146.595",
    "access": "PL 151.4",
@@ -226,6 +236,16 @@
    "type": "Ham",
    "county": "Crawford",
    "link": "https://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3318",
+   "day": "Mon"
+  },
+  {
+   "time": "20:00",
+   "name": "FW224 Net",
+   "freq": "224.780",
+   "access": "",
+   "type": "Ham",
+   "county": "Allen",
+   "link": "https://fwrc.info/2015/11/06/fw224-net/",
    "day": "Mon"
   },
   {
@@ -449,6 +469,16 @@
   },
   {
    "time": "20:00",
+   "name": "Fort Wayne Radio Club 6 Meter SSB Net",
+   "freq": "50.580",
+   "access": "SSB",
+   "type": "Ham",
+   "county": "Allen",
+   "link": "https://fwrc.info/2015/11/06/6-meter-ssb-net/",
+   "day": "Tue"
+  },
+  {
+   "time": "20:00",
    "name": "Hams Serving Our Community Net",
    "freq": "147.300",
    "access": "PL 136.5",
@@ -618,6 +648,16 @@
   },
   {
    "time": "20:00",
+   "name": "Allen County Skywarn Training Net",
+   "freq": "146.880",
+   "access": "",
+   "type": "Ham",
+   "county": "Allen",
+   "link": "https://fwrc.info/2024/09/02/allen-county-skywarn-training-net/",
+   "day": "Wed"
+  },
+  {
+   "time": "20:00",
    "name": "ECI 6 Meter Rag Chew",
    "freq": "50.140",
    "access": "SSB",
@@ -634,6 +674,16 @@
    "type": "Ham",
    "county": "Fayette",
    "link": "https://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=2685",
+   "day": "Wed"
+  },
+  {
+   "time": "20:00",
+   "name": "Fort Wayne Radio Club 6 Meter FM Net",
+   "freq": "50.580",
+   "access": "",
+   "type": "Ham",
+   "county": "Allen",
+   "link": "https://fwrc.info/2024/09/02/6-meter-fm-net/",
    "day": "Wed"
   },
   {
@@ -835,6 +885,16 @@
   },
   {
    "time": "20:00",
+   "name": "Fort Wayne Radio Club 6 Meter AM Net",
+   "freq": "50.580",
+   "access": "AM",
+   "type": "Ham",
+   "county": "Allen",
+   "link": "https://fwrc.info/2013/07/21/6-meter-am-net/",
+   "day": "Thu"
+  },
+  {
+   "time": "20:00",
    "name": "Indiana Statewide Dstar Net",
    "freq": "443.400",
    "access": "D-STAR",
@@ -875,12 +935,22 @@
   },
   {
    "time": "20:30",
-   "name": "Cass County ARC ARES Net",
+   "name": "Allen County ARES Digital Operations Team Training Net",
+   "freq": "145.510",
+   "access": "Simplex",
+   "type": "Digital",
+   "county": "Allen",
+   "link": "https://acarts.com/resources/area-nets/",
+   "day": "Thu"
+  },
+  {
+   "time": "20:30",
+   "name": "CCARC ARES Net",
    "freq": "147.180 / 145.230 / 146.550",
    "access": "PL 173.8",
    "type": "Ham",
    "county": "Cass",
-   "link": "http://w9vmw.org/CCARC-ARES-Net.html",
+   "link": "http://w9vmw.org/Membership.html",
    "day": "Thu"
   },
   {
@@ -891,6 +961,16 @@
    "type": "Ham",
    "county": "Delaware",
    "link": "https://www.wb9hxg.net/p/area-nets.html",
+   "day": "Thu"
+  },
+  {
+   "time": "21:00",
+   "name": "EmComm ECI Weekly Net",
+   "freq": "441.825",
+   "access": "PL 110.9",
+   "type": "Ham",
+   "county": "Delaware",
+   "link": "http://w9yfd.org/Welcome.html",
    "day": "Thu"
   },
   {
@@ -1065,6 +1145,16 @@
  ],
  "other": [
   {
+   "time": "19:00",
+   "name": "#meshnet",
+   "freq": "910.525",
+   "access": "MeshCore (LoRa)",
+   "type": "Ham",
+   "county": "Statewide",
+   "link": "https://mutiny19.github.io/hoop/meshnet/",
+   "when": "Sundays and Thursdays, 7:00 PM"
+  },
+  {
    "time": "22:00",
    "name": "146.52 Daily Net",
    "freq": "146.520",
@@ -1232,6 +1322,16 @@
    "county": "Randolph",
    "link": "https://www.wb9hxg.net/p/area-nets.html",
    "when": "Daily, 9:30 PM"
+  },
+  {
+   "time": "20:30",
+   "name": "“No-Name” and Help and Swap Net",
+   "freq": "146.910",
+   "access": "",
+   "type": "Ham",
+   "county": "Allen",
+   "link": "https://fwrc.info/2013/07/21/no-name-net/",
+   "when": "Sunday and Wednesday, 8:30 PM"
   }
  ],
  "differs": {
