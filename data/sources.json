@@ -11,7 +11,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "7625e166804d53939a81",
     "words": 44,
@@ -27,7 +27,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "c2a423a9f9cb0a177360",
     "words": 6881,
@@ -44,12 +44,13 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
-    "hash": "c7eae59264dbb9224bb1",
-    "words": 3187,
-    "sim": "0ef663694b7dc65c"
-   }
+    "hash": "2fa148707f40796740cf",
+    "words": 4129,
+    "sim": "0af661694a7dc65c"
+   },
+   "changed": "2026-12-03"
   },
   {
    "id": "mc-flasher",
@@ -59,7 +60,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "023c7121cad15dd79989",
     "words": 93,
@@ -74,7 +75,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "8df308964fc7bb1c4c62",
     "words": 457,
@@ -89,13 +90,13 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
-    "hash": "258f85bf227217b0eda8",
-    "words": 336,
-    "sim": "a211453789cbce9a"
+    "hash": "46eb61e4071072523803",
+    "words": 379,
+    "sim": "a211453789d9de9a"
    },
-   "changed": "2026-11-18"
+   "changed": "2026-12-03"
   },
   {
    "id": "g-oki",
@@ -105,7 +106,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "1c2ab03180c35dee2d8b",
     "words": 261,
@@ -120,7 +121,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "9e774f8508b62bb762f1",
     "words": 386,
@@ -135,7 +136,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "6aab61bc3e8c02f9a949",
     "words": 116,
@@ -150,7 +151,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "1fb0a6b6a84a67d55568",
     "words": 259,
@@ -166,7 +167,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "2d4c4e4f224705e6dc77",
     "words": 51,
@@ -181,7 +182,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "fe2f63c98305e3edfb99",
     "words": 142,
@@ -196,7 +197,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "d4a1dc195f3c50659dca",
     "words": 222,
@@ -244,7 +245,7 @@
     "channels/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
     "hash": "273219069d332857ae9d",
     "words": 2276,
@@ -259,12 +260,13 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-11-25",
+   "checked": "2026-12-03",
    "fp": {
-    "hash": "9fe6075136cad79d017d",
-    "words": 352,
-    "sim": "ece6db2ddd7400d8"
-   }
+    "hash": "606188e85cf80920cc92",
+    "words": 387,
+    "sim": "fce59b2ddd7401dc"
+   },
+   "changed": "2026-12-03"
   },
   {
    "id": "g-evv",
@@ -273,8 +275,15 @@
    "used_on": [
     "meshcore/",
     "live/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-03",
+   "fp": {
+    "hash": "7369bf598648819eb2d4",
+    "words": 226,
+    "sim": "1716013b0f0480de"
+   }
   }
  ],
- "checked": "2026-11-25"
+ "checked": "2026-12-03"
 }
