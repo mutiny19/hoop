@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Archivo; src: url(FONTS/archivo.woff2) format("woff2"); font-weight: 100 900; }
+@font-face { font-family: Plex; src: url(FONTS/plex-mono-500.woff2) format("woff2"); font-weight: 500; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1200px; height: 630px; background: #0D1320; color: #F6F4EE; font-family: Archivo, sans-serif; position: relative; overflow: hidden; }
+.bar { height: 12px; background: #F2B500; position: relative; z-index: 3; }
+.glow { position: absolute; inset: 0; background: #0D1320 url(BANDIMG) center top / cover no-repeat; z-index: 0; }
+.glow::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,15,25,.9) 0%, rgba(10,15,25,.74) 55%, rgba(10,15,25,.45) 100%), linear-gradient(180deg, rgba(13,19,32,0) 50%, rgba(13,19,32,.9) 100%); }
+main { position: relative; z-index: 2; padding: 40px 64px 0; }
+.eyebrow { font-weight: 800; font-size: 27px; letter-spacing: .13em; color: #F2B500; }
+h1 { font-size: 132px; font-weight: 900; line-height: 1; letter-spacing: -.02em; margin-top: 2px; }
+.sub { font-size: 35px; font-weight: 600; color: #D6DCEA; margin-top: 8px; }
+.when { font-size: 46px; font-weight: 800; color: #fff; margin-top: 26px; line-height: 1.15; }
+.when span { color: #F2B500; }
+.post { display: flex; align-items: center; gap: 22px; margin-top: 26px; }
+.k { font-weight: 800; font-size: 25px; letter-spacing: .13em; color: #F2B500; }
+.code { background: #F6F4EE; color: #16223C; font: 500 34px/1 Plex, monospace; padding: 13px 17px; border-radius: 8px; }
+.foot span { white-space: nowrap; }
+.foot { position: absolute; left: 64px; right: 64px; bottom: 30px; z-index: 2; display: flex; justify-content: space-between; align-items: baseline; border-top: 2px solid #2B3852; padding-top: 16px; font-size: 25px; color: #D6DCEA; }
+.foot b { color: #fff; font-weight: 700; }
+.url { font: 500 26px/1 Plex, monospace; color: #F2B500; }
+</style></head><body>
+<div class="bar"></div><div class="glow"></div>
+<main>
+  <div class="eyebrow">TEN MINUTES · EVERYONE AT ONCE</div>
+  <h1>#meshnet</h1>
+  <div class="sub">The MeshCore check-in. Same channel and time on every mesh.</div>
+  <div class="when">Sundays and Thursdays<br><span>7:00 to 7:10 PM US Eastern</span></div>
+  <div class="post"><span class="k">POST</span><span class="code">KUMP, Heltec V3, 4 months</span></div>
+</main>
+<div class="foot"><span><b>No one owns or runs it.</b> Check in from anywhere.</span><span class="url">mutiny19.github.io/hoop/meshnet</span></div>
+</body></html>

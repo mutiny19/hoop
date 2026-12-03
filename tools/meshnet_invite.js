@@ -1,4 +1,4 @@
-// Renders the #meshnet invite image (assets/meshnet-invite.png, every time zone on one picture) from tools/meshnet_invite.html,
+// Renders the #meshnet link-preview picture (assets/meshnet-social.png) and the #meshnet invite image (assets/meshnet-invite.png, every time zone on one picture) from tools/meshnet_invite.html,
 // and copies it to meshnet-invite-utc.png, a filename from when there were two.
 // Run by hand when the wording, time, or colors change; needs Node with Playwright installed:
 //     node tools/meshnet_invite.js
@@ -18,4 +18,8 @@ const { chromium } = require('playwright'); const fs=require('fs'); const path=r
  const h = await p.evaluate(()=>document.querySelector('main').getBoundingClientRect().bottom); console.log('content bottom',Math.round(h),'of 1350');
  const out=path.join(repo,'assets','meshnet-invite.png'); await p.screenshot({path:out});
  fs.copyFileSync(out, path.join(repo,'assets','meshnet-invite-utc.png'));   // the old second filename, kept so links already shared still open
+ // The page's link-preview picture (1200 by 630), from tools/meshnet_social.html, with the same band. Bump the ?v= on og:image and twitter:image in meshnet/index.html after a re-render.
+ const q = await b.newPage({ viewport:{width:1200,height:630}, deviceScaleFactor:1 });
+ const g=path.join(S,'meshnet-social.html'); fs.writeFileSync(g, fs.readFileSync(path.join(__dirname,'meshnet_social.html'),'utf8').replaceAll('FONTS','file://'+repo+'/assets/fonts').replace('BANDIMG', band)); await q.goto('file://'+g); await q.waitForTimeout(700);
+ await q.screenshot({path:path.join(repo,'assets','meshnet-social.png')});
  await b.close(); })();
