@@ -6,10 +6,16 @@ name: "#meshnet check-in log"
 # starts hours before the net, hourly: a run that lands within five hours of the window closing waits inside the
 # job until the window is final and logs it then; one that lands earlier, or after the net is logged, does nothing.
 # Later runs are the fallback, and the script logs any net that ended in the last 30 hours.
+# On Dec 3, 2026 GitHub started none of the fourteen hourly slots, so there are now two an hour, and the nightly
+# inventory finishing starts this workflow too: its own schedule is a separate chance, on time if it lands
+# within five hours before the net and a next-morning catch-up if not.
 on:
   schedule:
-    - cron: "13 14-23 * * 0,4"
-    - cron: "13 0-3 * * 1,5"
+    - cron: "13,43 14-23 * * 0,4"
+    - cron: "13,43 0-3 * * 1,5"
+  workflow_run:
+    workflows: ["Nightly MeshCore inventory"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       date:
@@ -45,7 +51,7 @@ jobs:
         run: |
           if [ "$SO_FAR" = "true" ]; then python3 tools/meshnet_log.py --so-far
           elif [ -n "$DATE" ]; then python3 tools/meshnet_log.py --date "$DATE"
-          elif [ "$GITHUB_EVENT_NAME" = "schedule" ]; then python3 tools/meshnet_log.py --wait
+          elif [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then python3 tools/meshnet_log.py --wait
           else python3 tools/meshnet_log.py; fi
       - name: Commit if changed
         run: |
