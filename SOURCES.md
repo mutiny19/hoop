@@ -72,6 +72,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [what you need to start](https://docs.meshcore.io/faq/#12-q-what-do-you-need-to-start-using-meshcore)
 - [EVVmesh](https://evvmesh.org)
 - [MeshCore flasher](https://flasher.meshcore.io/)
+- [Indiana Mesh Alliance](https://indianamesh.org)
 - [MichMesh](https://michmesh.com)
 - [NashMesh](https://nashme.sh)
 - [NEIMesh](https://neimesh.net)
