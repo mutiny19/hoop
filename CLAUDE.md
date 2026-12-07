@@ -16,7 +16,7 @@ official docs and to each group's own pages, and only publishes Indiana-specific
    individual callsigns, home locations, or personal node positions in pages, data, commit
    messages, commit authors, workflows, or issue templates. The one exception is a link to a public
    repository on `projects/`: its URL contains the owner's name, but the page shows only the project's name. Commits are authored
-   `Indiana Mesh <mutiny19@users.noreply.github.com>`. Run `python3 tools/check_pii.py` before
+   `HOOP <mutiny19@users.noreply.github.com>` (not "Indiana Mesh", as earlier commits were: that is now close to an organization's name, and this site represents none). Run `python3 tools/check_pii.py` before
    every push; keep your own strings in an untracked `.pii-local` and pass `--names .pii-local`.
 2. **Nothing unkind about any other network or group.** Describe each in its own words, link to
    its own site, never compare or rank.
