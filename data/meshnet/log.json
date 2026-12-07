@@ -7,6 +7,615 @@
  "about": "One check-in per radio heard by community observers between 6:57 and 7:13 PM US Eastern on net nights. No names, callsigns or message text are stored.",
  "nets": [
   {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "start": "2026-12-06T18:57:00-05:00",
+   "end": "2026-12-06T19:12:59-05:00",
+   "logged": "2026-12-07T00:22:01Z",
+   "messages": 503,
+   "sources": [
+    "https://map.okimesh.org",
+    "https://corescope.chicagolandmesh.org"
+   ],
+   "checkins": [
+    {
+     "time": "19:00",
+     "code": "KMNN",
+     "place": "Marion Municipal Airport",
+     "city": "Marion",
+     "state": "OH",
+     "lat": 40.6162,
+     "lon": -83.0635,
+     "device": "Heltec Wireless Paper",
+     "months": 2.0,
+     "hops": 0,
+     "observers": 3,
+     "regions": [
+      "CMH",
+      "MNN"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KDLZ",
+     "place": "Delaware Municipal Airport",
+     "city": "Delaware",
+     "state": "OH",
+     "lat": 40.2797,
+     "lon": -83.1148,
+     "device": "Heltec Wireless Paper",
+     "months": 0.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "T114",
+     "months": 2.0,
+     "hops": 0,
+     "observers": 6,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KHFY",
+     "place": "Indy South Greenwood Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.6284,
+     "lon": -86.0879,
+     "device": "Heltec V4",
+     "months": 6.0,
+     "hops": 2,
+     "observers": 4,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "Heltec V4",
+     "months": 10.0,
+     "hops": 2,
+     "observers": 53,
+     "regions": [
+      "CLU",
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "Heltec T114",
+     "months": 4.0,
+     "hops": 0,
+     "observers": 2,
+     "regions": [
+      "CVG"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "L1 Pro",
+     "months": 11.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KDAY",
+     "place": "James M. Cox Dayton International Airport",
+     "city": "Dayton",
+     "state": "OH",
+     "lat": 39.9024,
+     "lon": -84.2194,
+     "device": "T1000E",
+     "months": 24.0,
+     "hops": 3,
+     "observers": 46,
+     "regions": [
+      "CLU",
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "T096",
+     "months": 6.0,
+     "hops": 1,
+     "observers": 10,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "Heltec V4",
+     "months": 6.0,
+     "hops": 0,
+     "observers": 9,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KHFY",
+     "place": "Indy South Greenwood Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.6284,
+     "lon": -86.0879,
+     "device": "Heltec v4.3",
+     "months": 12.0,
+     "hops": 1,
+     "observers": 2,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "heltec v4",
+     "months": 2.0,
+     "hops": 1,
+     "observers": 7,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "h2t",
+     "months": 0.5,
+     "hops": 0,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "t1000e",
+     "months": 11.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "Heltec Mesh Node T1",
+     "months": 4.0,
+     "hops": 0,
+     "observers": 50,
+     "regions": [
+      "CLU",
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "T100E",
+     "months": 0.1,
+     "hops": 1,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KDAY",
+     "place": "James M. Cox Dayton International Airport",
+     "city": "Dayton",
+     "state": "OH",
+     "lat": 39.9024,
+     "lon": -84.2194,
+     "device": "RAK4631",
+     "months": 8.0,
+     "hops": 8,
+     "observers": 30,
+     "regions": [
+      "CLU",
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "Heltec V4",
+     "months": 6.0,
+     "hops": 0,
+     "observers": 6,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:01",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "tdeck",
+     "months": 1.0,
+     "hops": 2,
+     "observers": 43,
+     "regions": [
+      "CLU",
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "l1 pro",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 46,
+     "regions": [
+      "CLU",
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "xiao nrf",
+     "months": 6.0,
+     "hops": 0,
+     "observers": 6,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "heltec v3",
+     "months": 3.0,
+     "hops": 3,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "Heltec V4",
+     "months": 0.5,
+     "hops": 3,
+     "observers": 7,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "Seeed L2 pro",
+     "months": 6.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:03",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "Xiao (nrf)",
+     "months": 6.0,
+     "hops": 0,
+     "observers": 4,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:03",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "hetlec v3",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 2,
+     "regions": [
+      "CVG"
+     ]
+    },
+    {
+     "time": "19:04",
+     "code": "KHAO",
+     "place": "Butler Co Regional Airport - Hogan Field",
+     "city": "Hamilton",
+     "state": "OH",
+     "lat": 39.3638,
+     "lon": -84.522,
+     "device": "Heltec V4 TFT V1 too long to remember",
+     "months": null,
+     "hops": 0,
+     "observers": 42,
+     "regions": [
+      "CLU",
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    },
+    {
+     "time": "19:04",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "heltec v3",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "CVG"
+     ]
+    },
+    {
+     "time": "19:05",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "ThinkNode M9",
+     "months": 2.0,
+     "hops": 1,
+     "observers": 6,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:06",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "ThinkNode M3",
+     "months": 2.0,
+     "hops": 1,
+     "observers": 7,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:06",
+     "code": "KDLZ",
+     "place": "Delaware Municipal Airport",
+     "city": "Delaware",
+     "state": "OH",
+     "lat": 40.2797,
+     "lon": -83.1148,
+     "device": "Wio Tracker L1",
+     "months": 1.0,
+     "hops": 5,
+     "observers": 3,
+     "regions": [
+      "CMH",
+      "MNN"
+     ]
+    },
+    {
+     "time": "19:07",
+     "code": "KDLZ",
+     "place": "Delaware Municipal Airport",
+     "city": "Delaware",
+     "state": "OH",
+     "lat": 40.2797,
+     "lon": -83.1148,
+     "device": "RAK 10724",
+     "months": 1.0,
+     "hops": 5,
+     "observers": 3,
+     "regions": [
+      "CMH",
+      "MNN"
+     ]
+    },
+    {
+     "time": "19:09",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "Lilygo tdeck few months",
+     "months": null,
+     "hops": 0,
+     "observers": 4,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:09",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "station g3 +- a month",
+     "months": null,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "CVG"
+     ]
+    },
+    {
+     "time": "19:10",
+     "code": "KOXD",
+     "place": "Miami University Airport",
+     "city": "Oxford",
+     "state": "OH",
+     "lat": 39.5023,
+     "lon": -84.7844,
+     "device": "Heltec T1",
+     "months": 12.0,
+     "hops": 0,
+     "observers": 50,
+     "regions": [
+      "CLU",
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "day": "Thu",
    "start": "2026-12-03T18:57:00-05:00",
