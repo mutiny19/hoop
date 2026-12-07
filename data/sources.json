@@ -283,6 +283,14 @@
     "words": 226,
     "sim": "1716013b0f0480de"
    }
+  },
+  {
+   "id": "g-ima",
+   "label": "Indiana Mesh Alliance",
+   "url": "https://indianamesh.org",
+   "used_on": [
+    "meshcore/"
+   ]
   }
  ],
  "checked": "2026-12-03"
