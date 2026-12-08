@@ -269,6 +269,14 @@
    "changed": "2026-12-03"
   },
   {
+   "id": "g-fwa",
+   "label": "FWA Mesh",
+   "url": "https://fwamesh.net",
+   "used_on": [
+    "live/"
+   ]
+  },
+  {
    "id": "g-evv",
    "label": "EVVmesh",
    "url": "https://evvmesh.org",
