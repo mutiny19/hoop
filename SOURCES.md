@@ -226,3 +226,7 @@ Links the pages draw from data, such as each net's own site and each project.
 - [RTL-SDR Blog V4L with antenna kit](https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/)
 - [SignalStick](https://signalstuff.com/products/st-sma-f/)
 - [Heltec Mesh Node T096](https://store.rokland.com/collections/heltec-products/products/heltec-mesh-node-t096-nrf52840-gps-lora-node-meshtastic-meshcore-and-lorawan)
+
+### Pages watched for changes (`data/sources.json`)
+
+- [FWA Mesh](https://fwamesh.net)
