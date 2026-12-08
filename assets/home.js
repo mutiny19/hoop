@@ -252,7 +252,7 @@
         "<div class=\"hd\"><b>" + esc(n.name) + (n.unverified ? " *" : "") + "</b><span class=\"st\" style=\"color:" + color + "\">" + st + "</span></div><small>" + esc((n.freq.indexOf(n.type) >= 0 ? "" : n.type + " · ") + n.freq + (n.access ? " · " + n.access : "") + (where ? " · " + where : "") + (n.minutes ? " · " + n.minutes + " min" : "")) + (n.checkin ? "<br>Check in: " + esc(n.checkin) : "") + (n.brief ? "<br>" + esc(n.brief) : "") +
         '</small></div>' + netLink(n) + "</div>";
     }).join("") || '<div class="empty">No nets on the schedule this week.</div>';
-    if (focusKey) { var f = $("netlist").querySelector('[data-key="' + focusKey.replace(/"/g, '\\"') + '"]'); if (f) f.focus(); }
+    if (focusKey) { var f = $("netlist").querySelector('[data-key="' + focusKey.replace(/"/g, '\\"') + '"]'); if (f) f.focus({ preventScroll: true }); }   // the list is rebuilt every second: keep keyboard focus on the picked net without scrolling the page back to it
     netShown = {}; shown.forEach(function (o) { netShown[o.net.name + "|" + o.start.toISOString()] = o; });
     if (netSel && !netShown[netSel]) { netSel = null; drawNet(null); }   // its slot ended: clear the circle
     var a = live.length, b = next.filter(function (o) { return o.start - now <= 3600000; }).length;
