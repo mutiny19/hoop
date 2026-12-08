@@ -280,19 +280,6 @@
   }
   renderTiles();
 
-  /* ---------- phones: side panel behind a toggle ---------- */
-  (function () {
-    var t = $("sideToggle"), panel = $("sidePanel"), mq = window.matchMedia("(max-width: 860px)");
-    function apply() { var small = mq.matches; t.hidden = !small; if (small && t.getAttribute("aria-expanded") !== "true") panel.hidden = true; else panel.hidden = false; }
-    t.addEventListener("click", function () {
-      var open = t.getAttribute("aria-expanded") === "true";
-      t.setAttribute("aria-expanded", String(!open)); panel.hidden = open;
-      t.textContent = open ? "Show alerts, nets, and propagation" : "Hide alerts, nets, and propagation";
-    });
-    mq.addEventListener ? mq.addEventListener("change", apply) : mq.addListener(apply);
-    apply();
-  })();
-
   /* ---------- layers ---------- */
   document.querySelectorAll(".layer[data-layer]").forEach(function (b) {
     b.addEventListener("click", function () {

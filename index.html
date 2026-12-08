@@ -99,8 +99,6 @@ p { margin: 0; }
 /* The legend sits under the map, never on it, so it cannot cover any part of the state. */
 .legend { background: var(--map-bg); color: var(--map-muted); border-top: 1px solid var(--map-line); padding: 10px 14px; font-size: 12.5px; line-height: 1.7; }
 .legend a { color: #FFD566; }
-.side-toggle { display: none; width: 100%; font: 600 15px/1 var(--body); border: 2px solid #4F5A70; background: transparent; color: var(--map-fg); border-radius: 8px; padding: 12px 16px; min-height: 44px; cursor: pointer; }
-.side-toggle[aria-expanded="true"] { border-color: var(--beacon); }
 .side { height: 0; min-height: 100%; overflow-y: auto; background: var(--map-panel); border: 1px solid var(--map-line); border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .side .h { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; }
 .side .h:first-child { margin-top: 0; }
@@ -329,8 +327,6 @@ p { margin: 0; }
 
 @media (max-width: 860px) { .bg-chirps { opacity: .28; } .bg-mesh { opacity: .6; }
   /* Phones: the legend sits under the map instead of over it, and the source badge stays out of the way. */
-  .side-toggle { display: block; }
-  .side[hidden] { display: none; }
   .proto .intro .btn { width: 100%; justify-content: center; }
   .srcbadge { font-size: 10.5px; letter-spacing: 0; }
   .paths { grid-template-columns: 1fr; }
@@ -523,7 +519,6 @@ p { margin: 0; }
         </div>
       </div>
 
-      <button type="button" class="side-toggle" id="sideToggle" aria-expanded="false" aria-controls="sidePanel" hidden>Show alerts, nets, and propagation</button>
       <aside class="side" id="sidePanel" aria-label="Alerts, nets, and propagation">
         <div class="h"><b>Active alerts</b><span class="tag live">NWS · LIVE</span></div>
         <div id="alerts"><div class="empty">Loading National Weather Service alerts…</div></div>
@@ -574,7 +569,7 @@ p { margin: 0; }
 
 <script>(function(){try{if(window.matchMedia("(min-width: 861px)").matches)["reportFold","layerFold"].forEach(function(i){var d=document.getElementById(i);if(d)d.open=true;});}catch(e){}})();</script>
 <script src="assets/nets.js?v=20261201a"></script>
-<script src="assets/home.js?v=20261207a"></script>
+<script src="assets/home.js?v=20261207b"></script>
 <script src="assets/chirps.js?v=20261111t"></script>
 <script src="assets/site.js?v=20261112c"></script>
 </body>
