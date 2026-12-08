@@ -9,7 +9,7 @@ HOOP is a signpost, not an authority: each of these is the authority for what it
 
 Feeds fetched by the scheduled jobs or by a visitor's browser. The README says how often each refreshes.
 
-- <https://api.meshcore.nz/api/v1/config> (read by `assets/home.js`, `meshcore/index.html`)
+- <https://api.meshcore.nz/api/v1/config> (read by `assets/home.js`)
 - <https://api.open-meteo.com/v1/forecast> (read by `assets/home.js`)
 - <https://api.weather.gov/zones> (read by `tools/update_zones.py`)
 - <https://api.weather.gov/zones/forecast/> (read by `tools/update_zones.py`)
@@ -32,6 +32,9 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [ARRL: getting licensed](https://www.arrl.org/getting-licensed)
 - [Find an Indiana club](https://www.arrl.org/find-a-club)
 - [Ask on the Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
+- [Indiana Mesh Alliance's hosting guide](https://docs.indianamesh.org/books/repeater-hosting)
+- [Repeater checklist and naming](https://docs.indianamesh.org/books/repeater-hosting/page/repeater-operator-checklist)
+- [Setup walkthrough](https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time)
 - [Add your repeater to the map](https://docs.meshcore.io/faq/#512-q-how-do-i-add-a-node-to-the-meshcore-map)
 - [Official docs and FAQ](https://docs.meshcore.io/)
 - [Hepburn tropo maps](https://www.dxinfocentre.com/tropo.html)
@@ -58,20 +61,21 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 
 ### MeshCore start page
 
-- [web](https://app.meshcore.nz/)
-- [iPhone](https://apps.apple.com/nz/app/meshcore/id6742354151)
 - [Btown Mesh](https://btownmesh.org)
 - [Chicagoland Mesh](https://chicagolandmesh.org)
 - [Central Indiana Mesh Network](https://www.cimesh.net)
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
-- [advert](https://docs.meshcore.io/faq/#24-q-what-is-an-advert-in-meshcore)
+- [first-radio page](https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio)
+- [hosting guide](https://docs.indianamesh.org/books/repeater-hosting)
+- [Join the mesh in 5 steps](https://docs.indianamesh.org/books/getting-started/page/join-the-mesh-in-5-steps)
+- [naming convention](https://docs.indianamesh.org/books/repeater-hosting/page/repeater-naming-convention)
+- [operator checklist](https://docs.indianamesh.org/books/repeater-hosting/page/repeater-operator-checklist)
+- [Set up your companion](https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time)
 - [CLI](https://docs.meshcore.io/cli_commands/)
-- [how to change it](https://docs.meshcore.io/faq/#393-q-how-do-i-change-my-companions-path-hash-size)
+- [FAQ](https://docs.meshcore.io/faq/)
 - [MeshCore docs](https://docs.meshcore.io/)
-- [MeshCore FAQ](https://docs.meshcore.io/faq/)
-- [what you need to start](https://docs.meshcore.io/faq/#12-q-what-do-you-need-to-start-using-meshcore)
 - [EVVmesh](https://evvmesh.org)
-- [MeshCore flasher](https://flasher.meshcore.io/)
+- [flasher](https://flasher.meshcore.io/)
 - [Indiana Mesh Alliance](https://indianamesh.org)
 - [MichMesh](https://michmesh.com)
 - [NashMesh](https://nashme.sh)
@@ -79,7 +83,6 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [NEO Mesh](https://neome.sh)
 - [NWO Mesh](https://nwomesh.com)
 - [OKI Mesh](https://okimesh.org)
-- [Android](https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android)
 - [TennMesh](https://tennmesh.carrd.co)
 
 ### #meshnet
@@ -110,6 +113,8 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Open the analyzer](https://analyzer.letsmesh.net)
 - [Chicagoland Mesh](https://chicagolandmesh.org/guides/meshcore/mqtt/)
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
+- [Guide](https://docs.indianamesh.org/books/maps-tools/page/corescope-reading-the-mesh-in-real-time)
+- [Guide](https://docs.indianamesh.org/books/maps-tools/page/getting-started-with-meshmapper)
 - [MeshCore's observer guide](https://docs.meshcore.io/faq/#38-q-how-do-i-make-my-repeater-an-observer-on-the-mesh)
 - [Broker settings](https://docs.okimesh.org/books/meshcore-I9o/page/mqtt-broker-settings)
 - [Node map](https://evvmesh.org/map)
@@ -131,6 +136,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 ### Gift guide
 
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
+- [first-radio page](https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio)
 
 ### For agencies
 
