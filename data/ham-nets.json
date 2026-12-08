@@ -3,8 +3,8 @@
  "source_url": "https://indianahamradio.com/nets/schedule/",
  "data_url": "https://indianahamradio.com/data/nets.json",
  "terms": "Published for reuse by its maintainers. Corrections to these nets go to them.",
- "source_generated": "2026-12-02",
- "fetched": "2026-12-02",
+ "source_generated": "2026-12-07",
+ "fetched": "2026-12-08",
  "note": "Times are US Eastern (Central-time nets are converted). Written by tools/update_ham_nets.py; do not edit by hand.",
  "unscheduled": 54,
  "weekly": [
@@ -199,6 +199,16 @@
    "day": "Mon"
   },
   {
+   "time": "19:15",
+   "name": "BRVARS Rush and Shelby DMR Net",
+   "freq": "TG 314293",
+   "access": "DMR",
+   "type": "Digital",
+   "county": "Rush",
+   "link": "https://brvars.com/",
+   "day": "Mon"
+  },
+  {
    "time": "19:30",
    "name": "Monroe County ARES Net",
    "freq": "146.640",
@@ -236,6 +246,16 @@
    "type": "Ham",
    "county": "Crawford",
    "link": "https://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3318",
+   "day": "Mon"
+  },
+  {
+   "time": "20:00",
+   "name": "Crossroads DMR Net",
+   "freq": "441.488",
+   "access": "DMR",
+   "type": "Digital",
+   "county": "Shelby",
+   "link": "https://brvars.com/2015/02/426/",
    "day": "Mon"
   },
   {
@@ -326,16 +346,6 @@
    "type": "Ham",
    "county": "Tippecanoe",
    "link": "https://brvars.com/area-radio-nets/",
-   "day": "Mon"
-  },
-  {
-   "time": "20:30",
-   "name": "Sullivan County ARES Net",
-   "freq": "146.775",
-   "access": "PL 136.5",
-   "type": "Ham",
-   "county": "Sullivan",
-   "link": "https://www.w9uuu.org/nets.php",
    "day": "Mon"
   },
   {
@@ -464,7 +474,7 @@
    "access": "PL 103.5",
    "type": "Ham",
    "county": "Jennings",
-   "link": "https://www.jcara.club/",
+   "link": "https://www.jcara.club/repeaters/",
    "day": "Tue"
   },
   {
@@ -495,16 +505,6 @@
    "type": "Ham",
    "county": "Miami",
    "link": "http://k9zev.org/pages/nets-on-k9zev-repeater.php",
-   "day": "Tue"
-  },
-  {
-   "time": "20:00",
-   "name": "Parke/Vermillion County ARES Net",
-   "freq": "146.715",
-   "access": "",
-   "type": "Ham",
-   "county": "Parke",
-   "link": "https://www.w9uuu.org/nets.php",
    "day": "Tue"
   },
   {
@@ -1284,16 +1284,6 @@
    "when": "Mon/Tue/Thu/Fri/Sat, 7:00 PM"
   },
   {
-   "time": "20:30",
-   "name": "Vigo County ARES Net",
-   "freq": "146.685",
-   "access": "PL 151.4",
-   "type": "Ham",
-   "county": "Vigo",
-   "link": "https://www.w9uuu.org/nets.php",
-   "when": "1st Sunday of the month, 8:30 PM"
-  },
-  {
    "time": "20:00",
    "name": "West Central Indiana Amateur Radio Sunday Night Net",
    "freq": "444.725 / 444.825 / 443.675",
@@ -1522,10 +1512,6 @@
    39.313,
    -86.838
   ],
-  "Parke": [
-   39.773,
-   -87.206
-  ],
   "Pike": [
    38.399,
    -87.232
@@ -1565,10 +1551,6 @@
   "Steuben": [
    41.644,
    -85.001
-  ],
-  "Sullivan": [
-   39.089,
-   -87.415
   ],
   "Tippecanoe": [
    40.389,
