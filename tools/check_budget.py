@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # page -> most words visible on load. None = exempt, with the reason.
 BUDGETS = {
     "index.html": 486,
-    "meshcore/index.html": 716,
+    "meshcore/index.html": 600,
     "meshnet/index.html": 736,
     "live/index.html": 446,
     "channels/index.html": 636,

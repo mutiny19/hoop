@@ -291,6 +291,30 @@
    "used_on": [
     "meshcore/"
    ]
+  },
+  {
+   "id": "ima-join",
+   "label": "Indiana Mesh Alliance: Join the Mesh in 5 Steps",
+   "url": "https://docs.indianamesh.org/books/getting-started/page/join-the-mesh-in-5-steps",
+   "used_on": [
+    "meshcore/"
+   ]
+  },
+  {
+   "id": "ima-setup",
+   "label": "Indiana Mesh Alliance: companion setup",
+   "url": "https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time",
+   "used_on": [
+    "meshcore/"
+   ]
+  },
+  {
+   "id": "ima-hosting",
+   "label": "Indiana Mesh Alliance: Repeater Hosting",
+   "url": "https://docs.indianamesh.org/books/repeater-hosting",
+   "used_on": [
+    "meshcore/"
+   ]
   }
  ],
  "checked": "2026-12-03"

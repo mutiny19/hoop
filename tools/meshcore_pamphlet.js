@@ -3,7 +3,7 @@
 //     node tools/meshcore_pamphlet.js
 // Raise VERSION when the wording changes, and set DATE to the day the settings were last checked against
 // MeshCore's own preset list and the home page's MeshCore card. The QR code is assets/hoop-qr.svg.
-const VERSION = 'v1.7', DATE = 'Dec 1, 2026';
+const VERSION = 'v1.8', DATE = 'Dec 7, 2026';
 const { chromium } = require('playwright'); const fs = require('fs'); const path = require('path');
 (async () => {
   const repo = path.resolve(__dirname, '..'), tmp = path.join(require('os').tmpdir(), 'hoop-meshcore-pamphlet.html');

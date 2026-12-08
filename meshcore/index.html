@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <script src="../assets/theme.js?v=20261111t"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="New radio to first MeshCore message in Indiana in five steps: which radio, the USA preset, channels people use, and the groups near you. No license, about $30.">
-<title>Get on MeshCore in Indiana: Five Steps | HOOP</title>
+<meta name="description" content="Getting on MeshCore in Indiana: where the step-by-step guides are, the words this site uses, the channels people use, and the groups near you.">
+<title>Get on MeshCore in Indiana | HOOP</title>
 <link rel="icon" href="../assets/favicon.svg?v=20261111t" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOOP · Hoosier Off-Grid Open Playbook">
-<meta property="og:title" content="Get on MeshCore in Indiana: five steps">
-<meta property="og:description" content="New radio to first MeshCore message in Indiana in five steps: which radio, the USA preset, channels people use, and the groups near you. No license, about $30.">
+<meta property="og:title" content="Get on MeshCore in Indiana">
+<meta property="og:description" content="Getting on MeshCore in Indiana: where the step-by-step guides are, the words this site uses, the channels people use, and the groups near you.">
 <meta property="og:url" content="https://mutiny19.github.io/hoop/meshcore/">
 <meta property="og:image" content="https://mutiny19.github.io/hoop/assets/social.png?v=2">
 <meta property="og:image:width" content="1200">
@@ -22,11 +22,11 @@
 <meta name="geo.placename" content="Indiana">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:alt" content="HOOP: Hoosier Off-Grid Open Playbook">
-<meta name="twitter:title" content="Get on MeshCore in Indiana: five steps">
-<meta name="twitter:description" content="New radio to first MeshCore message in Indiana in five steps: which radio, the USA preset, channels people use, and the groups near you. No license, about $30.">
+<meta name="twitter:title" content="Get on MeshCore in Indiana">
+<meta name="twitter:description" content="Getting on MeshCore in Indiana: where the step-by-step guides are, the words this site uses, the channels people use, and the groups near you.">
 <meta name="twitter:image" content="https://mutiny19.github.io/hoop/assets/social.png?v=2">
 <meta name="twitter:image:alt" content="HOOP: Hoosier Off-Grid Open Playbook">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Get on MeshCore in Indiana", "description": "From a new radio to your first MeshCore message in five steps, each linked to MeshCore's own instructions.", "step": [{"@type": "HowToStep", "name": "Get a radio", "text": "Any device on the MeshCore flasher list, in the US 915 MHz version."}, {"@type": "HowToStep", "name": "Install Companion firmware", "text": "Use the MeshCore web flasher and choose Companion."}, {"@type": "HowToStep", "name": "Install the app and pair", "text": "Get the MeshCore app and connect to your radio."}, {"@type": "HowToStep", "name": "Match the radio settings", "text": "Pick the USA preset. Most Indiana repeaters run a 2-byte path hash; match the repeaters near you."}, {"@type": "HowToStep", "name": "Say hello", "text": "Send an advert so nearby repeaters learn about you, then post in Public or #test."}], "isPartOf": {"@id": "https://mutiny19.github.io/hoop/#website"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Get on MeshCore in Indiana", "description": "Getting on MeshCore in Indiana: where the step-by-step guides are, the words this site uses, the channels people use, and the groups near you.", "url": "https://mutiny19.github.io/hoop/meshcore/", "isPartOf": {"@id": "https://mutiny19.github.io/hoop/#website"}}</script>
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#16223C">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
@@ -135,11 +135,6 @@ details.depth[open] { padding-bottom: 18px; }
 .border-box ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
 .addons { width: 100%; min-width: 0; }
 .addons td, .addons th { padding: 9px 10px; }
-@media print { .wrap > section:not(#start), .wrap > details, .wrap > footer, .progress { display: none !important; } .step { break-inside: avoid; } }
-.progress { display: flex; flex-wrap: wrap; gap: 8px; }
-.progress a { font: 600 .85rem/1 var(--body); padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); text-decoration: none; }
-.progress a b { color: var(--signal); margin-right: 4px; }
-.progress a:hover { border-color: var(--link); }
 .step { scroll-margin-top: 16px; }
 .step .alt { color: var(--muted); margin-top: 6px; }
 .flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
@@ -185,45 +180,27 @@ details.depth[open] { padding-bottom: 18px; }
   <header>
     <span class="eyebrow">MeshCore · Indiana · Start here</span>
     <h1>Get on MeshCore in Indiana</h1>
-    <p class="lead">Five steps from a new radio to your first message. Each one links to MeshCore's own instructions; this page only adds what is particular to Indiana.</p>
-    <nav class="progress" aria-label="The five steps"><a href="#s1"><b>1</b> Radio</a><a href="#s2"><b>2</b> Firmware</a><a href="#s3"><b>3</b> App</a><a href="#s4"><b>4</b> Settings</a><a href="#s5"><b>5</b> Hello</a></nav>
+    <p class="lead">Indiana Mesh Alliance's docs walk a new radio to its first message. This page links there, then lists the channels people use and the groups near you.</p>
   </header>
 
   <section id="start" aria-labelledby="start-h">
     <h2 id="start-h">First radio to first message</h2>
     <div class="start">
-      <div class="step" id="s1"><div>
-        <h3>Get a radio</h3>
-        <p>Any device on the <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore flasher</a> list, in the <strong>US 915 MHz</strong> version. The MeshCore FAQ covers <a href="https://docs.meshcore.io/faq/#12-q-what-do-you-need-to-start-using-meshcore" target="_blank" rel="noopener">what you need to start</a>.</p>
-        <p class="note">Not sure which? The <a href="../gifts/">gift guide</a> has a few examples, or ask in the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a> what people would buy today.</p>
+      <div class="step"><div>
+        <h3><a href="https://docs.indianamesh.org/books/getting-started/page/join-the-mesh-in-5-steps" target="_blank" rel="noopener">Join the mesh in 5 steps</a></h3>
+        <p>Indiana Mesh Alliance's short version: a radio, the firmware, the app, the preset, and a first hello.</p>
+        <p class="note">Not sure which radio? Their <a href="https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio" target="_blank" rel="noopener">first-radio page</a> explains the choice, and the <a href="../gifts/">gift guide</a> has examples with prices.</p>
       </div></div>
-      <div class="step" id="s2"><div>
-        <h3>Install Companion firmware</h3>
-        <p>Open the <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore flasher</a> and choose <strong>Companion</strong>, the kind you carry and run from your phone.</p>
+      <div class="step"><div>
+        <h3><a href="https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time" target="_blank" rel="noopener">Set up your companion</a></h3>
+        <p>Their full walkthrough: pairing, the radio settings to match, the first advert, channels, and troubleshooting.</p>
       </div></div>
-      <div class="step" id="s3"><div>
-        <h3>Install the app and pair</h3>
-        <p>Get the MeshCore app for <a href="https://apps.apple.com/nz/app/meshcore/id6742354151" target="_blank" rel="noopener">iPhone</a>, <a href="https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android" target="_blank" rel="noopener">Android</a>, or the <a href="https://app.meshcore.nz/" target="_blank" rel="noopener">web</a>, and connect to your radio.</p>
-      </div></div>
-      <div class="step" id="s4"><div>
-        <h3>Match the radio settings</h3>
-        <p>Pick the <strong id="pn">USA</strong> preset. It must match these, or you'll hear nothing:</p>
-        <div class="radio">
-          <div><span>Frequency</span><b id="pf">910.525 MHz</b></div>
-          <div><span>Bandwidth</span><b id="pb">62.5 kHz</b></div>
-          <div><span>Spreading</span><b id="ps">SF7</b></div>
-          <div><span>Coding rate</span><b id="pc">CR5</b></div>
-        </div>
-        <p class="warn">New radios often ship on the European 869 MHz setting. Always check this step.</p>
-        <p>Then set <strong>Path hash size</strong> to <strong id="ph">2 bytes</strong>, which most Indiana repeaters run; where the group near you differs, match theirs. The MeshCore FAQ shows <a href="https://docs.meshcore.io/faq/#393-q-how-do-i-change-my-companions-path-hash-size" target="_blank" rel="noopener">how to change it</a>.</p>
-      </div></div>
-      <div class="step" id="s5"><div>
-        <h3>Say hello</h3>
-        <p>Send an <a href="https://docs.meshcore.io/faq/#24-q-what-is-an-advert-in-meshcore" target="_blank" rel="noopener">advert</a> so nearby repeaters learn about you, then post in <strong>Public</strong> or <code>#test</code>.</p>
-        <p class="note"><strong>Hear nothing?</strong> The fix is almost always height and a nearby repeater, not a different radio. Recheck step 4, put the radio in a window or upstairs, then ask in the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a> where the nearest repeater is.</p>
+      <div class="step"><div>
+        <h3>Check the settings at a glance</h3>
+        <p>The <a href="../#protocols">MeshCore card on the home page</a> shows the preset, read from MeshCore itself, and the path hash size. For the protocol itself, MeshCore's own <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher</a> and <a href="https://docs.meshcore.io/faq/" target="_blank" rel="noopener">FAQ</a> are the source.</p>
       </div></div>
     </div>
-    <p class="note">Tip: add this page to your phone's home screen (Share, then Add to Home Screen) and it opens with no signal. <button type="button" class="btn ghost noprint" id="printStart">Print these five steps</button></p>
+    <p class="note"><strong>Hear nothing?</strong> Height and a nearby repeater are usually the fix. Ask in the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a> where the nearest one is.</p>
   </section>
 
   <details class="depth" id="glossary">
@@ -273,7 +250,7 @@ details.depth[open] { padding-bottom: 18px; }
 
   <section aria-labelledby="owner-h">
     <h2 id="owner-h">Running a repeater?</h2>
-    <p class="owner-intro">Companion users need nothing beyond the steps above. Repeater owners: the official <a href="https://docs.meshcore.io/" target="_blank" rel="noopener">MeshCore docs</a> cover setup and the <a href="https://docs.meshcore.io/cli_commands/" target="_blank" rel="noopener">CLI</a>. Neighboring groups publish their own region names; follow theirs exactly where your repeater can hear them.</p>
+    <p class="owner-intro">Indiana Mesh Alliance has a <a href="https://docs.indianamesh.org/books/repeater-hosting" target="_blank" rel="noopener">hosting guide</a>, an <a href="https://docs.indianamesh.org/books/repeater-hosting/page/repeater-operator-checklist" target="_blank" rel="noopener">operator checklist</a>, and a <a href="https://docs.indianamesh.org/books/repeater-hosting/page/repeater-naming-convention" target="_blank" rel="noopener">naming convention</a>. The official <a href="https://docs.meshcore.io/" target="_blank" rel="noopener">MeshCore docs</a> cover setup and the <a href="https://docs.meshcore.io/cli_commands/" target="_blank" rel="noopener">CLI</a>. Neighboring groups publish their own region names; follow theirs exactly where your repeater can hear them.</p>
   </section>
 
   <footer>
@@ -287,19 +264,6 @@ details.depth[open] { padding-bottom: 18px; }
   <span>HOOP, the Hoosier Off-Grid Open Playbook. Informational only; represents no network, collective, or organization, and has no connection to the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a>, which is still the statewide place to ask questions. <a href="../#about">About this site</a> · <a href="https://github.com/mutiny19/hoop" target="_blank" rel="noopener">Source</a> · <a href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">Open an issue</a></span>
 <span class="foot-links"><a href="../channels/">Channels and nets</a> · <a href="../#report">Report</a> · <a href="../#support">Support</a> · <a href="https://github.com/mutiny19/hoop" target="_blank" rel="noopener">GitHub</a> · <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Join the Indiana Mesh Discord</a></span>
 </div></footer>
-<script>
-/* Radio values are read live from MeshCore's official preset list (the same one the app shows). */
-fetch("https://api.meshcore.nz/api/v1/config").then(function (r) { return r.json(); }).then(function (c) {
-var d = (c.config && c.config.suggested_radio_settings && c.config.suggested_radio_settings.entries || []).filter(function (x) { return x.title === "USA"; })[0];
-  if (!d || !d.frequency) return;
-  document.getElementById("pn").textContent = d.title;
-  document.getElementById("pf").textContent = d.frequency + " MHz";
-  document.getElementById("pb").textContent = d.bandwidth + " kHz";
-  document.getElementById("ps").textContent = "SF" + d.spreading_factor;
-  document.getElementById("pc").textContent = "CR" + d.coding_rate;
-}).catch(function () {});
-</script>
-<script>document.getElementById("printStart").addEventListener("click",function(){window.print()});</script>
 <script src="../assets/site.js?v=20261112c"></script>
 <script>
 /* Each outside source this page relies on, with when it was last checked and last seen to change (data/sources.json, weekly). */
