@@ -166,6 +166,40 @@
    "archived": false,
    "image": "assets/projects/corescope.webp",
    "title": "OKI Mesh CoreScope"
+  },
+  {
+   "url": "https://chatters.io/",
+   "kind": "site",
+   "name": "Blackout Comms",
+   "title": "Blackout Comms",
+   "description": "Your own private off-grid texting & tracking network.",
+   "license": null,
+   "archived": false,
+   "category": "Mesh firmware",
+   "indiana": "made",
+   "added": "2026-12-08"
+  },
+  {
+   "url": "https://www.printables.com/model/1417431-t-deck-encrypted-off-grid-text-tracker-for-blackou",
+   "name": "T-Deck Encrypted Off-Grid Text & Tracker for Blackout Comms",
+   "description": "",
+   "license": null,
+   "updated": "",
+   "archived": false,
+   "category": "Enclosures and 3D prints",
+   "indiana": "made",
+   "added": "2026-12-08"
+  },
+  {
+   "url": "https://www.printables.com/model/1400710-heltec-vision-master-e290-enclosure-for-blackout-c",
+   "name": "Heltec Vision Master e290 Enclosure for Blackout Comms",
+   "description": "",
+   "license": null,
+   "updated": "",
+   "archived": false,
+   "category": "Enclosures and 3D prints",
+   "indiana": "made",
+   "added": "2026-12-08"
   }
  ]
 }
