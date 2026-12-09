@@ -198,6 +198,7 @@ Links the pages draw from data, such as each net's own site and each project.
 
 ### Projects (`data/projects.json`)
 
+- [Blackout Comms](https://chatters.io/)
 - [CHIRP](https://github.com/kk7ds/chirp)
 - [CoreScope](https://github.com/Kpa-clawbot/CoreScope)
 - [FWA Mesh](https://github.com/Bgilsing/fwamesh)
@@ -210,6 +211,8 @@ Links the pages draw from data, such as each net's own site and each project.
 - [OKI Mesh CoreScope](https://github.com/OKI-Mesh/CoreScope)
 - [Porchlight](https://github.com/mutiny19/porchlight-openhop-plugin)
 - [BIRDHOUSE.DRZ](https://makerworld.com/en/models/3635220-birdhouse-drz)
+- [Heltec Vision Master e290 Enclosure for Blackout Comms](https://www.printables.com/model/1400710-heltec-vision-master-e290-enclosure-for-blackout-c)
+- [T-Deck Encrypted Off-Grid Text & Tracker for Blackout Comms](https://www.printables.com/model/1417431-t-deck-encrypted-off-grid-text-tracker-for-blackou)
 
 ### Gift guide (`data/gifts.json`)
 
