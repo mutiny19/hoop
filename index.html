@@ -264,6 +264,8 @@ p { margin: 0; }
 .intro-band .wrap { padding-block: 28px 18px; }
 .intro-band .hero { padding-bottom: 0; }
 .maph { margin-top: 0; }
+.mapwhat { margin: 0 0 14px; max-width: 72ch; font-size: 1.02rem; color: var(--map-muted); }
+.mapwhat a { color: #FFD566; font-weight: 600; }
 .band .onair { margin: 0 0 14px; }
 .settings.wrap, section.settings { padding-top: 28px; }
 @media (max-width: 700px) {
@@ -375,7 +377,7 @@ p { margin: 0; }
     <div class="band-top">
       <div id="hero">
         <h1>Off-grid Indiana, on one map</h1>
-        <p class="sub"><strong>A signpost for Indiana off-grid radio. Not an authority.</strong> Text and talk without cell service. See who is on the air below, then pick a system.</p>
+        <p class="sub"><strong>A signpost for Indiana off-grid radio. Not an authority.</strong> Text and talk without cell service.</p>
       </div>
     </div>
     </div>
@@ -386,8 +388,9 @@ p { margin: 0; }
 <section id="map" class="band" aria-label="Statewide map">
   <div class="wrap">
     <h2 class="rowh maph">Indiana on the map</h2>
+    <p class="mapwhat">MeshCore repeaters heard lately, live weather alerts, and upcoming radio nets across Indiana. Getting on the air? Advice starts further down: <a href="#protocols">Pick a radio system</a>.</p>
     <div class="onair"><b class="pill" id="pillCount">Indiana MeshCore repeaters</b><span id="pillSub">heard in the last 30 days</span><a href="https://docs.meshcore.io/faq/#512-q-how-do-i-add-a-node-to-the-meshcore-map" target="_blank" rel="noopener">Add your repeater to the map</a></div>
-    <div class="layerbar" id="layerFold"><span class="lb" id="layerLb">On the map: tap to turn on or off</span>
+    <div class="layerbar" id="layerFold"><span class="lb" id="layerLb">Tap to turn on or off</span>
     <div class="layers" role="group" aria-labelledby="layerLb">
       <button type="button" class="layer" data-layer="meshcore" aria-pressed="true">✓ MeshCore repeaters</button>
       <button type="button" class="layer" data-layer="weather" aria-pressed="true">✓ Weather alerts</button>
@@ -543,9 +546,9 @@ p { margin: 0; }
 <section id="report" class="wrap reportlite" aria-labelledby="rep-h">
   <h2 id="rep-h">Report or ask</h2>
   <div class="rtwo">
-    <div><b>Something on this site is wrong or missing</b><p>A setting, repeater, net, link, or project. No addresses or personal details, please.</p><a class="rbtn" href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">Open a GitHub issue</a></div>
+    <div><b>Something here is wrong or missing</b><p>A setting, repeater, net, link, or project. No addresses or personal details, please.</p><a class="rbtn" href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">Open a GitHub issue</a></div>
     <div><b>Everything else</b><p>Questions, outages, and help on the air. No GitHub account? Post site fixes here too.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Ask on the Indiana Mesh Discord</a></div>
-    <div><b>Events and meetups</b><p>Classes, meetups, and tower days live on the Discord. Post yours in <b class="chan">#event-discussions</b>.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Open the Indiana Mesh Discord</a><a class="rmore" href="https://support.discord.com/hc/en-us/articles/4409494125719-Scheduled-Events" target="_blank" rel="noopener">Discord's guide to adding an event</a></div>
+    <div><b>Events and meetups</b><p>Post classes, meetups, and tower days in <b class="chan">#event-discussions</b>.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Open the Indiana Mesh Discord</a></div>
   </div>
 </section>
 
