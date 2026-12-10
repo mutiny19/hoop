@@ -131,7 +131,7 @@ document.querySelectorAll("button.copy[data-copy]").forEach(function (btn) {
 (function () {
   function openFold() {
     var el = null; try { el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) {}
-    var d = el && el.closest("details"); if (!d) return;
+    var d = el && (el.closest("details") || el.querySelector(":scope > details")); if (!d) return;   // the id may sit on the section that holds the fold
     while (d) { d.open = true; d = d.parentElement && d.parentElement.closest("details"); }
     el.scrollIntoView();
   }
