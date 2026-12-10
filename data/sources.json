@@ -11,7 +11,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "7625e166804d53939a81",
     "words": 44,
@@ -27,7 +27,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "c2a423a9f9cb0a177360",
     "words": 6881,
@@ -44,7 +44,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "2fa148707f40796740cf",
     "words": 4129,
@@ -60,7 +60,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "023c7121cad15dd79989",
     "words": 93,
@@ -75,7 +75,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "8df308964fc7bb1c4c62",
     "words": 457,
@@ -90,7 +90,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "46eb61e4071072523803",
     "words": 379,
@@ -106,12 +106,13 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
-    "hash": "1c2ab03180c35dee2d8b",
-    "words": 261,
-    "sim": "b20525399720c95f"
-   }
+    "hash": "81697c70d3a0e50c5506",
+    "words": 432,
+    "sim": "bb152571d740885e"
+   },
+   "changed": "2026-12-10"
   },
   {
    "id": "g-mich",
@@ -121,7 +122,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "9e774f8508b62bb762f1",
     "words": 386,
@@ -136,7 +137,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "6aab61bc3e8c02f9a949",
     "words": 116,
@@ -151,7 +152,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "1fb0a6b6a84a67d55568",
     "words": 259,
@@ -167,7 +168,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "2d4c4e4f224705e6dc77",
     "words": 51,
@@ -182,7 +183,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "fe2f63c98305e3edfb99",
     "words": 142,
@@ -197,7 +198,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "d4a1dc195f3c50659dca",
     "words": 222,
@@ -245,7 +246,7 @@
     "channels/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "273219069d332857ae9d",
     "words": 2276,
@@ -260,7 +261,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
     "hash": "606188e85cf80920cc92",
     "words": 387,
@@ -274,7 +275,14 @@
    "url": "https://fwamesh.net",
    "used_on": [
     "live/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-10",
+   "fp": {
+    "hash": "8f93c66e5844fe5b4c0d",
+    "words": 1055,
+    "sim": "2857013dc5449d5b"
+   }
   },
   {
    "id": "g-evv",
@@ -285,12 +293,13 @@
     "live/"
    ],
    "fails": 0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-10",
    "fp": {
-    "hash": "7369bf598648819eb2d4",
+    "hash": "f7d9bfa7dcfb75c90513",
     "words": 226,
-    "sim": "1716013b0f0480de"
-   }
+    "sim": "1616011b0d0480de"
+   },
+   "changed": "2026-12-10"
   },
   {
    "id": "g-ima",
@@ -298,7 +307,14 @@
    "url": "https://indianamesh.org",
    "used_on": [
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-10",
+   "fp": {
+    "hash": "daf896e434eb200ccf19",
+    "words": 583,
+    "sim": "2005293dafe4d8de"
+   }
   },
   {
    "id": "ima-join",
@@ -306,7 +322,14 @@
    "url": "https://docs.indianamesh.org/books/getting-started/page/join-the-mesh-in-5-steps",
    "used_on": [
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-10",
+   "fp": {
+    "hash": "cd26b818763158050f90",
+    "words": 181,
+    "sim": "a2102d7dcd6d889a"
+   }
   },
   {
    "id": "ima-setup",
@@ -314,7 +337,14 @@
    "url": "https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time",
    "used_on": [
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-10",
+   "fp": {
+    "hash": "c5ac91a09df250c2c537",
+    "words": 889,
+    "sim": "a8024d7dc765099a"
+   }
   },
   {
    "id": "ima-hosting",
@@ -322,8 +352,15 @@
    "url": "https://docs.indianamesh.org/books/repeater-hosting",
    "used_on": [
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-10",
+   "fp": {
+    "hash": "62e4f51947a43cddfdd0",
+    "words": 96,
+    "sim": "c830a9351561839e"
+   }
   }
  ],
- "checked": "2026-12-03"
+ "checked": "2026-12-10"
 }
