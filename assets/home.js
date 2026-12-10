@@ -27,8 +27,7 @@
       el("title", {}, c).textContent = r.name + " · last advert " + ago(r.seen) + " ago";
     });
     var date = d.generated.slice(0, 10);
-    $("pillCount").textContent = stats.in_repeaters_30d + " Indiana MeshCore repeaters";
-    $("pillSub").textContent = "heard in the last 30 days · map feed " + date;
+    $("pillCount").textContent = " (" + stats.in_repeaters_30d + " in Indiana, map feed " + date + ")";
     var stale = Date.now() - Date.parse(d.generated) > 3 * 86400000;   // the nightly job should never be this far behind
     $("srcbadge").textContent = "REPEATERS: MAP.MESHCORE.IO, " + date + (stale ? " (STALE: NIGHTLY UPDATE HAS STOPPED)" : "") + " · ALERTS: NWS, LIVE";
     if (stale) { $("srcbadge").style.background = "#FFA8A8"; $("srcbadge").innerHTML += ' · <a href="https://github.com/mutiny19/hoop/actions" target="_blank" rel="noopener" style="color:#16223C">check the nightly job</a>'; }
@@ -43,8 +42,7 @@
     renderTiles();
     HOOP.repeaters = d.repeaters; HOOP.counties = d.counties; HOOP.project = P; window.dispatchEvent(new Event("hoop:repeaters"));
   }).catch(function () {
-    $("pillCount").textContent = "Indiana MeshCore repeaters";
-    $("pillSub").textContent = "map data unavailable right now";
+    $("pillCount").textContent = " (map data unavailable right now)";
   });
 
   /* ---------- NWS alerts, live (map: Indiana + neighbors; list: Indiana) ---------- */

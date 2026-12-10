@@ -67,10 +67,6 @@ p { margin: 0; }
 .band-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 16px; }
 .band h1 { font-size: clamp(30px, 4.4vw, 40px); font-weight: 800; }
 .band .sub { margin-top: 8px; color: var(--map-muted); font-size: 17px; }
-.onair { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 14px; font: 400 14.5px/1.3 var(--body); }
-.onair .pill { background: var(--map-fg); color: #16223C; padding: 6px 10px; border-radius: 4px; font-weight: 500; }
-.onair span { color: var(--map-muted); }
-.onair a { color: #FFD566; }
 .layers { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .layer { font: 600 14px/1 var(--body); border-radius: 999px; padding: 10px 16px; min-height: 44px; cursor: pointer; background: transparent; color: var(--map-fg); border: 2px solid #4F5A70; }
 .layer[aria-pressed="true"] { background: var(--beacon); color: #16223C; border-color: var(--beacon); }
@@ -268,7 +264,6 @@ p { margin: 0; }
 .maph { margin-top: 0; }
 .mapwhat { margin: 0 0 14px; max-width: 72ch; font-size: 1.02rem; color: var(--map-muted); }
 .mapwhat a { color: #FFD566; font-weight: 600; }
-.band .onair { margin: 0 0 14px; }
 .settings.wrap, section.settings { padding-top: 28px; }
 @media (max-width: 700px) {
   .proto > button[aria-expanded="false"] .tg { display: none; }
@@ -395,14 +390,13 @@ p { margin: 0; }
 <section id="map" class="band" aria-label="Statewide map">
   <div class="wrap">
     <h2 class="rowh maph">Indiana on the map</h2>
-    <p class="mapwhat">MeshCore repeaters heard lately, live weather alerts, and upcoming radio nets across Indiana. Getting on the air? Advice starts further down: <a href="#protocols">Pick a radio system</a>.</p>
-    <div class="onair"><b class="pill" id="pillCount">Indiana MeshCore repeaters</b><span id="pillSub">heard in the last 30 days</span><a href="https://docs.meshcore.io/faq/#512-q-how-do-i-add-a-node-to-the-meshcore-map" target="_blank" rel="noopener">Add your repeater to the map</a></div>
+    <p class="mapwhat">A ducting estimate, MeshCore repeaters, radio nets, and live weather alerts across Indiana. Getting on the air? Advice starts further down: <a href="#protocols">Pick a radio system</a>.</p>
     <div class="layerbar" id="layerFold"><span class="lb" id="layerLb">Tap to turn on or off</span>
     <div class="layers" role="group" aria-labelledby="layerLb">
-      <button type="button" class="layer" data-layer="meshcore" aria-pressed="true">✓ MeshCore repeaters</button>
-      <button type="button" class="layer" data-layer="weather" aria-pressed="true">✓ Weather alerts</button>
-      <button type="button" class="layer" data-layer="nets" aria-pressed="true">✓ Nets</button>
       <button type="button" class="layer" data-layer="tropo" aria-pressed="true">✓ Ducting estimate</button>
+      <button type="button" class="layer" data-layer="meshcore" aria-pressed="true">✓ MeshCore repeaters</button>
+      <button type="button" class="layer" data-layer="nets" aria-pressed="true">✓ Nets</button>
+      <button type="button" class="layer" data-layer="weather" aria-pressed="true">✓ Weather alerts</button>
     </div>
     </div>
 
@@ -454,7 +448,7 @@ p { margin: 0; }
           <g id="lyr-nets"></g>
         </svg>
         <div class="legend">
-          <div><span style="color:#F2B500">●</span> MeshCore repeater, heard in 30 days · <span style="color:#F2B500">○</span> quiet 30+ days · owner-registered on the <a href="https://map.meshcore.io" target="_blank" rel="noopener">MeshCore Map</a></div>
+          <div><span style="color:#F2B500">●</span> MeshCore repeater, heard in 30 days<span id="pillCount"></span> · <span style="color:#F2B500">○</span> quiet 30+ days · owner-registered on the <a href="https://map.meshcore.io" target="_blank" rel="noopener">MeshCore Map</a> · <a href="https://docs.meshcore.io/faq/#512-q-how-do-i-add-a-node-to-the-meshcore-map" target="_blank" rel="noopener">Add yours</a></div>
           <div><span style="color:#FF6B6B">▭</span> Tornado · <span style="color:#FFA94D">▭</span> Severe T-storm · <span style="color:#40C057">▭</span> Flood · <span style="color:#74C0FC">▭</span> Winter · <span style="color:#B197FC">▭</span> Other · outlined: storm-based warning · soft fill: watch or advisory</div>
         </div>
       </div>
@@ -556,7 +550,7 @@ p { margin: 0; }
   <div class="rtwo">
     <div><b>Something here is wrong or missing</b><p>A setting, repeater, net, link, or project. No addresses or personal details, please.</p><a class="rbtn" href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">Open a GitHub issue</a></div>
     <div><b>Everything else</b><p>Questions, outages, and help on the air. No GitHub account? Post site fixes here too.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Ask on the Indiana Mesh Discord</a></div>
-    <div><b>Events and meetups</b><p>Post classes, meetups, and tower days in <b class="chan">#event-discussions</b>.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Open the Indiana Mesh Discord</a></div>
+    <div><b>Events and meetups</b><p>Post classes, meetups, and tower days in <b class="chan">#event-discussions</b>.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Open the Indiana Mesh Discord</a><a class="rmore" href="https://support.discord.com/hc/en-us/articles/4409494125719-Scheduled-Events" target="_blank" rel="noopener">Discord's guide to adding an event</a></div>
   </div>
 </section>
 
@@ -574,7 +568,7 @@ p { margin: 0; }
 
 <script>(function(){try{if(window.matchMedia("(min-width: 861px)").matches)["reportFold","layerFold"].forEach(function(i){var d=document.getElementById(i);if(d)d.open=true;});}catch(e){}})();</script>
 <script src="assets/nets.js?v=20261201a"></script>
-<script src="assets/home.js?v=20261210a"></script>
+<script src="assets/home.js?v=20261210b"></script>
 <script src="assets/chirps.js?v=20261111t"></script>
 <script src="assets/site.js?v=20261210a"></script>
 </body>
