@@ -287,7 +287,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
 
   <section aria-labelledby="load-h" id="meshnetload">
     <details class="fold big"><summary><h2 id="load-h">Optional: the #meshnetload bot</h2></summary>
-    <p class="lead">An optional second channel where small bots add numbered background traffic during the same ten minutes, so the people on #meshnet can see how their messages cope on a busy mesh. Guidance only. Nobody owns #meshnet or #meshnetload.</p>
+    <p class="lead">An optional second channel where small bots add numbered background traffic during the same ten minutes, so the people on #meshnet can see how their messages cope on a busy mesh. Guidance only. Nobody owns #meshnet or #meshnetload, and any mesh group, anywhere, can pick this up and run it as its own.</p>
     <p>The two are kept apart on purpose. #meshnet stays readable for people. The load goes on a channel with a known name, so anyone can see how much there was, when, and from where. Every bot message is numbered: if a bot says it sent 60 and an observer logged 41, the mesh lost 19 on the way to that observer, and the numbers say which ones, how big they were, and when.</p>
 
     <h3>When and where</h3>
@@ -296,6 +296,12 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
       <li>MeshCore hashtag channel <span class="mono">#meshnetload</span>, all lowercase.</li>
       <li>Not during severe weather or any emergency on the mesh. Emergency traffic always comes first.</li>
     </ul>
+
+    <h3>Same everywhere, and yours</h3>
+    <dl class="parts">
+      <div><dt>Same everywhere</dt><dd>The channel name, the ten-minute window, and the ML1 message format and plan below. That is what lets one group's numbers line up with another's.</dd></div>
+      <div><dt>Yours</dt><dd>Who runs bots and how many, your own hold file, where you capture the data, and what you report. Nothing here depends on this site.</dd></div>
+    </dl>
 
     <h3>Ground rules</h3>
     <p class="note">These are what make the data usable and keep the test from becoming the problem.</p>
@@ -313,9 +319,9 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
     <p class="note">Any one of these silences a bot for the rest of the night.</p>
     <dl class="parts">
       <div><dt>From the mesh</dt><dd>Send <span class="mono">ML1 STOP</span> on #meshnetload. Anyone can. Every bot that hears it stops within a second and answers once with <span class="mono">ML1 STOPPED</span>, so you can see who got the message. A radio message only reaches the mesh it is on, so this stops the bots near you, not everywhere.</dd></div>
-      <div><dt>Weather</dt><dd>Each bot asks the US National Weather Service about its own airport before the net and every minute during it. Any warning, any emergency message, or any alert rated Severe or Extreme stops it. Watches and advisories do not.</dd></div>
-      <div><dt>Hold file</dt><dd>A small text file on the web that starts with the word <span class="mono">HOLD</span> stops every bot that can reach the internet, on any mesh. A bot checks one address before the net and every minute during it.</dd></div>
-      <div><dt>No internet, no run</dt><dd>A bot that cannot make those two checks does not start. If it loses the connection for two checks in a row during the net, it stops.</dd></div>
+      <div><dt>Weather</dt><dd>Each bot asks the US National Weather Service about its own airport before the net and every minute during it. Any warning, any emergency message, or any alert rated Severe or Extreme stops it. Watches and advisories do not. Outside the US, a group swaps in its own weather service.</dd></div>
+      <div><dt>Hold file</dt><dd>A small text file on the web that starts with the word <span class="mono">HOLD</span> stops every bot that checks it. Each group publishes its own, anywhere it likes, and tells its bot operators the address; a bot checks it before the net and every minute during it. A bot with no hold file still has the other stops.</dd></div>
+      <div><dt>No internet, no run</dt><dd>A bot that cannot make its checks does not start. If it loses the connection for two checks in a row during the net, it stops.</dd></div>
       <div><dt>By hand</dt><dd>Ctrl-C.</dd></div>
     </dl>
 
@@ -355,6 +361,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
 How I connect to my MeshCore companion radio: [serial port / TCP host and port / Bluetooth / other: fill this in]
 Language I want: [Python with the "meshcore" package unless I say otherwise]
 My bot id: [nearest airport code, dash, one lowercase letter or digit, like KUMP-a]
+My group's hold file address: [a web address my group gave me, or "none"]
 
 Hard limits. Build these in so they cannot be switched off by a setting:
 - Send only on the MeshCore hashtag channel "#meshnetload" (the channel key is the first 16 bytes of SHA-256 of that name). Never send on any other channel.
@@ -364,8 +371,8 @@ Hard limits. Build these in so they cannot be switched off by a setting:
 - One optional test mode that sends exactly 3 messages starting with "ML1T" and exits.
 - Listen to incoming channel messages the whole time. If any message's text, after the "name: " prefix, starts with "ML1 STOP" (any letter case), stop sending for the rest of the night and send exactly one message: "ML1 STOPPED &lt;bot&gt; &lt;last seq sent&gt;/&lt;total&gt; mesh".
 - Before the window opens and once a minute during it, check two things over the internet, and stand down if either says so:
-  1. GET https://mutiny19.github.io/hoop/data/meshnetload-hold.txt. If the body starts with "HOLD", stop. A 404 means no hold.
-  2. US National Weather Service: get my point from https://api.weather.gov/stations/&lt;airport code&gt; (geometry.coordinates is [lon, lat]), then GET https://api.weather.gov/alerts/active?point=&lt;lat&gt;,&lt;lon&gt;. Stop if any alert has status "Actual" and either severity "Severe" or "Extreme", or an event name that ends in "Warning" or contains "Emergency". Send a User-Agent header on these requests.
+  1. GET my group's hold file address. If the body starts with "HOLD", stop. A 404 means no hold. If I wrote "none", skip this check.
+  2. US National Weather Service: get my point from https://api.weather.gov/stations/&lt;airport code&gt; (geometry.coordinates is [lon, lat]), then GET https://api.weather.gov/alerts/active?point=&lt;lat&gt;,&lt;lon&gt;. Stop if any alert has status "Actual" and either severity "Severe" or "Extreme", or an event name that ends in "Warning" or contains "Emergency". Send a User-Agent header on these requests. (If I am outside the US, ask me which weather service to use instead.)
   When standing down for these, send one "ML1 STOPPED &lt;bot&gt; &lt;last seq sent&gt;/&lt;total&gt; weather" (or "hold").
 - If those checks cannot be made before the window opens, do not send. If they fail twice in a row during the window, stop and send "ML1 STOPPED ... offline". Allow an explicit --offline-ok switch to skip this.
 - Stop cleanly on Ctrl-C. Print a reminder at start not to run during severe weather or any emergency on the mesh.
