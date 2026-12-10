@@ -54,7 +54,6 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Repeater directory](https://www.repeaterbook.com)
 - [Official site and manual](https://reticulum.network)
 - <https://rflab.io>
-- [Discord's guide to adding an event](https://support.discord.com/hc/en-us/articles/4409494125719-Scheduled-Events)
 - [VHF propagation map](https://vhf.dxview.org/map?center=39.8,-86.2,6)
 - [Live traffic on Waev](https://waev.app/#/live-map/@39.85,-86.30,7.00z)
 - <https://www.weather.gov/>
