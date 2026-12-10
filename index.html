@@ -129,6 +129,8 @@ p { margin: 0; }
 .nlink.add { color: var(--map-muted); }
 .net.pick:hover { border-color: #B197FC; }
 .net.sel { border-color: #B197FC; background: #1E1B2C; }
+.side .allnets { font-size: 13px; font-weight: 600; }
+.side-more { display: none; width: 100%; font: 700 15px/1 var(--body); color: #16223C; background: var(--beacon); border: 0; border-radius: 8px; padding: 13px 16px; cursor: pointer; margin-top: -2px; }
 .side .foot { margin-top: auto; font-size: 13px; color: var(--map-muted); line-height: 1.5; border-top: 1px solid var(--map-line); padding-top: 10px; }
 .dashrow { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
 .dpanel { color: var(--map-fg); background: var(--map-panel); border: 1px solid var(--map-line); border-radius: 12px; padding: 16px 18px; min-width: 0; display: grid; gap: 10px; align-content: start; }
@@ -342,6 +344,11 @@ p { margin: 0; }
   .fields { grid-template-columns: 1fr; }
   .mapgrid { grid-template-columns: 1fr; }
   .side { height: auto; min-height: 0; overflow: visible; }
+  /* phones: alerts in full, the next two nets, then a fade into a button (home.js adds .peek; without scripts everything shows) */
+  .side.peek .netlist > :nth-child(n+3), .side.peek .more { display: none; }
+  .side.peek .netlist { position: relative; }
+  .side.peek .netlist::after { content: ""; position: absolute; inset: auto 0 0 0; height: 56px; background: linear-gradient(to bottom, transparent, var(--map-panel)); pointer-events: none; }
+  .side-more:not([hidden]) { display: block; }
 }
 @media (prefers-reduced-motion: no-preference) { .pulse { animation: pulse 2s ease-in-out infinite; } }
 @keyframes pulse { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: .3; } }
@@ -455,11 +462,12 @@ p { margin: 0; }
       <aside class="side" id="sidePanel" aria-label="Alerts, nets, and propagation">
         <div class="h"><b>Active alerts</b><span class="tag live">NWS · LIVE</span></div>
         <div id="alerts"><div class="empty">Loading National Weather Service alerts…</div></div>
-        <div class="h"><b>Nets</b><span class="tag live">SCHEDULE</span></div>
+        <div class="h"><b>Nets</b><a class="allnets" href="channels/#nets">All nets, by day</a></div>
         <div id="netlist" class="netlist"><div class="empty">Loading the net schedule…</div></div>
-        <div style="font-size:13px;color:var(--map-muted)">Tap a net for its rough reach (dotted: county center, site not known) · <a href="meshnet/">#meshnet check-ins</a> · <a href="channels/#nets">All nets, by day</a> · <a href="https://github.com/mutiny19/hoop/issues/new?template=channel-listing.yml" target="_blank" rel="noopener">Add or fix a net</a></div>
-        <div class="h"><b>Propagation</b><span class="tag soon">LINKS</span></div>
-        <div class="prop">
+        <button type="button" class="side-more" id="sideMore" hidden>Show all nets and propagation</button>
+        <div class="more" style="font-size:13px;color:var(--map-muted)">Tap a net for its rough reach (dotted: county center, site not known) · <a href="meshnet/">#meshnet check-ins</a> · <a href="https://github.com/mutiny19/hoop/issues/new?template=channel-listing.yml" target="_blank" rel="noopener">Add or fix a net</a></div>
+        <div class="h more"><b>Propagation</b><span class="tag soon">LINKS</span></div>
+        <div class="prop more">
           <div class="r"><span>Now</span><span><a href="https://vhf.dxview.org/map?center=39.8,-86.2,6" target="_blank" rel="noopener">VHF propagation map</a></span></div>
           <div class="r"><span>Forecast</span><span><a href="https://www.dxinfocentre.com/tropo.html" target="_blank" rel="noopener">Hepburn tropo maps</a></span></div>
           <div class="r"><span>Mesh</span><span><a href="https://waev.app/#/live-map/@39.85,-86.30,7.00z" target="_blank" rel="noopener">Live traffic on Waev</a></span></div>
@@ -566,7 +574,7 @@ p { margin: 0; }
 
 <script>(function(){try{if(window.matchMedia("(min-width: 861px)").matches)["reportFold","layerFold"].forEach(function(i){var d=document.getElementById(i);if(d)d.open=true;});}catch(e){}})();</script>
 <script src="assets/nets.js?v=20261201a"></script>
-<script src="assets/home.js?v=20261208a"></script>
+<script src="assets/home.js?v=20261210a"></script>
 <script src="assets/chirps.js?v=20261111t"></script>
 <script src="assets/site.js?v=20261210a"></script>
 </body>

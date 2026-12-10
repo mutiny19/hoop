@@ -280,6 +280,19 @@
   }
   renderTiles();
 
+  /* ---------- phones: the panel under the map shows alerts and the next two nets, then a button for the rest ---------- */
+  (function () {
+    var side = document.getElementById("sidePanel"), btn = document.getElementById("sideMore");
+    if (!side || !btn || !window.matchMedia) return;
+    var opened = false; try { opened = localStorage.getItem("hoop-side") === "open"; } catch (e) {}
+    if (opened || !window.matchMedia("(max-width: 860px)").matches) return;   // wide screens have the panel beside the map
+    side.classList.add("peek"); btn.hidden = false;
+    btn.addEventListener("click", function () {
+      side.classList.remove("peek"); btn.hidden = true;
+      try { localStorage.setItem("hoop-side", "open"); } catch (e) {}
+    });
+  })();
+
   /* ---------- layers ---------- */
   document.querySelectorAll(".layer[data-layer]").forEach(function (b) {
     b.addEventListener("click", function () {
