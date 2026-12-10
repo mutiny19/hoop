@@ -375,7 +375,7 @@ p { margin: 0; }
     <div class="band-top">
       <div id="hero">
         <h1>Off-grid Indiana, on one map</h1>
-        <p class="sub"><strong>A signpost for Indiana off-grid radio. Not an authority.</strong> Text and talk without cell service. Pick a system, or see who is on the air below.</p>
+        <p class="sub"><strong>A signpost for Indiana off-grid radio. Not an authority.</strong> Text and talk without cell service. See who is on the air below, then pick a system.</p>
       </div>
     </div>
     </div>
@@ -383,75 +383,6 @@ p { margin: 0; }
 </section>
 
 <main>
-<section id="protocols" class="wrap settings" aria-labelledby="set-h">
-  <div class="sec-head">
-    <div><h2 id="set-h">Pick a radio system</h2><p>Each card starts with the official guide, then shows what Indiana uses. Radios only hear others on the same settings, so check with your neighbors.</p></div>
-  </div>
-  <div class="acc" id="acc"><ul class="accfb" data-fallback>
-<li><b>GMRS</b>: $35 license, no exam, voice. <a href="https://www.fcc.gov/general-mobile-radio-service-gmrs">FCC: GMRS and licensing</a></li>
-<li><b>Ham radio</b>: FCC exam, voice and data. <a href="https://www.arrl.org/getting-licensed">ARRL: getting licensed</a></li>
-<li><b>MeshCore</b>: no license, text, 915 MHz. <a href="https://docs.meshcore.io/">Official docs and FAQ</a>, then <a href="meshcore/">five steps to a first message in Indiana</a></li>
-<li><b>Meshtastic</b>: no license, text, 915 MHz. <a href="https://meshtastic.org">Official site and docs</a></li>
-<li><b>Reticulum</b>: advanced, text and files over any link. <a href="https://reticulum.network">Official site and manual</a></li>
-</ul></div>
-<div id="mcHold" hidden>
-<div id="mcExtras" class="mc-extras">
-<div class="xfold xopen"><h3 class="xh">Indiana right now</h3>
-<div class="xbody">
-<div class="tiles" id="mctiles"></div>
-<div class="dashrow" id="dashRow">
-      <section class="dpanel" style="flex: 1 1 320px" aria-label="Newest Indiana repeaters">
-        <div class="h"><b>Newest repeaters</b><span class="tag live" id="healthDate">MAP FEED</span></div>
-        <div class="health" id="health"></div>
-        <div class="note">The Indiana repeaters most recently added to the official map and heard in the last 30 days.</div>
-      </section>
-      <section class="dpanel" style="flex: 1 1 100%" aria-label="Interstate coverage">
-        <div class="h"><b>Interstate coverage in Indiana</b><span class="note"><span class="dot" style="background:#FFA8A8"></span>No repeater heard · <span class="dot" style="background:#FFD43B"></span>Repeater quiet 30+ days · <span class="dot" style="background:#8CE99A"></span>Covered · <span id="covDate">MeshCore Map, nightly</span></span></div>
-        <div class="cov" id="cov"></div>
-      </section>
-    </div>
-</div></div>
-<div class="xfold xopen"><h3 class="xh">Your county</h3>
-<div class="xbody">
-<section id="yourcounty" class="yourcounty" aria-label="Your county">
-  <div class="ccard">
-    <label>Pick it once; this device remembers it (nothing is sent anywhere).<select id="myCounty"><option value="">Choose a county</option></select></label>
-    <div id="myCountyOut" class="cout" hidden></div>
-  </div>
-</section>
-</div></div>
-<details class="xfold"><summary>Ways people contribute</summary>
-<div class="xbody">
-<section id="support" class="support" aria-label="Ways people contribute">
-  <p class="lead">Some run observers, some put up repeaters, some share the link. All of it helps.</p>
-  <div class="sup-grid">
-    <div class="needs">
-      <div class="h"><b>Counties with an active repeater</b><span id="needsDate">people per active repeater</span></div>
-      <div class="prog" id="prog"><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="92" aria-valuenow="0" aria-label="Indiana counties with an active repeater"><i id="progFill"></i></div><p id="progText">Loading…</p></div>
-      <div class="h sub"><b>People per active repeater, by county</b></div>
-      <div id="needs" class="needs-list"><div class="county"><b>Loading…</b></div></div>
-      <p style="font-size:13px;color:var(--muted)">Highest first; repeaters heard in the last 30 days. From the official MeshCore Map and the Census Bureau, nightly.</p>
-    </div>
-    <div class="ladder">
-      <h3>Things people do, in no order</h3>
-      <ul>
-        <li><b>Sharing the invite</b><span>An image and text to pass on.</span><a href="meshnet/#share-h">Get it</a></li>
-        <li><b>Running an observer</b><span>Puts an area on the live maps and the #meshnet log.</span><a href="live/#obs-h">How</a></li>
-        <li><b>Adding a project</b><span>Something made or used in Indiana.</span><a href="projects/#add">How</a></li>
-        <li><b>Hosting a repeater or offering a site</b><span>A roof, tower, or grain leg.</span><a href="https://docs.indianamesh.org/books/repeater-hosting" target="_blank" rel="noopener">Indiana Mesh Alliance's hosting guide</a> <a href="https://github.com/mutiny19/hoop/issues/new?template=listing.yml" target="_blank" rel="noopener">Offer a site</a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-</div></details>
-</div>
-</div>
-  <div class="sec-foot">
-    <span>Running something else in Indiana? <a href="https://github.com/mutiny19/hoop/issues/new?template=other.yml" target="_blank" rel="noopener">Suggest a system</a></span>
-    <span>Each preset is its maker's own; this page follows it. · <a href="https://github.com/mutiny19/hoop/commits/main/data/settings" target="_blank" rel="noopener">History of this page</a></span>
-  </div>
-</section>
-
 <section id="map" class="band" aria-label="Statewide map">
   <div class="wrap">
     <h2 class="rowh maph">Indiana on the map</h2>
@@ -540,10 +471,74 @@ p { margin: 0; }
   </div>
 </section>
 
-
-
-
-
+<section id="protocols" class="wrap settings" aria-labelledby="set-h">
+  <div class="sec-head">
+    <div><h2 id="set-h">Pick a radio system</h2><p>Each card starts with the official guide, then shows what Indiana uses. Radios only hear others on the same settings, so check with your neighbors.</p></div>
+  </div>
+  <div class="acc" id="acc"><ul class="accfb" data-fallback>
+<li><b>GMRS</b>: $35 license, no exam, voice. <a href="https://www.fcc.gov/general-mobile-radio-service-gmrs">FCC: GMRS and licensing</a></li>
+<li><b>Ham radio</b>: FCC exam, voice and data. <a href="https://www.arrl.org/getting-licensed">ARRL: getting licensed</a></li>
+<li><b>MeshCore</b>: no license, text, 915 MHz. <a href="https://docs.meshcore.io/">Official docs and FAQ</a>, then <a href="meshcore/">five steps to a first message in Indiana</a></li>
+<li><b>Meshtastic</b>: no license, text, 915 MHz. <a href="https://meshtastic.org">Official site and docs</a></li>
+<li><b>Reticulum</b>: advanced, text and files over any link. <a href="https://reticulum.network">Official site and manual</a></li>
+</ul></div>
+<div id="mcHold" hidden>
+<div id="mcExtras" class="mc-extras">
+<div class="xfold xopen"><h3 class="xh">Indiana right now</h3>
+<div class="xbody">
+<div class="tiles" id="mctiles"></div>
+<div class="dashrow" id="dashRow">
+      <section class="dpanel" style="flex: 1 1 320px" aria-label="Newest Indiana repeaters">
+        <div class="h"><b>Newest repeaters</b><span class="tag live" id="healthDate">MAP FEED</span></div>
+        <div class="health" id="health"></div>
+        <div class="note">The Indiana repeaters most recently added to the official map and heard in the last 30 days.</div>
+      </section>
+      <section class="dpanel" style="flex: 1 1 100%" aria-label="Interstate coverage">
+        <div class="h"><b>Interstate coverage in Indiana</b><span class="note"><span class="dot" style="background:#FFA8A8"></span>No repeater heard · <span class="dot" style="background:#FFD43B"></span>Repeater quiet 30+ days · <span class="dot" style="background:#8CE99A"></span>Covered · <span id="covDate">MeshCore Map, nightly</span></span></div>
+        <div class="cov" id="cov"></div>
+      </section>
+    </div>
+</div></div>
+<div class="xfold xopen"><h3 class="xh">Your county</h3>
+<div class="xbody">
+<section id="yourcounty" class="yourcounty" aria-label="Your county">
+  <div class="ccard">
+    <label>Pick it once; this device remembers it (nothing is sent anywhere).<select id="myCounty"><option value="">Choose a county</option></select></label>
+    <div id="myCountyOut" class="cout" hidden></div>
+  </div>
+</section>
+</div></div>
+<details class="xfold"><summary>Ways people contribute</summary>
+<div class="xbody">
+<section id="support" class="support" aria-label="Ways people contribute">
+  <p class="lead">Some run observers, some put up repeaters, some share the link. All of it helps.</p>
+  <div class="sup-grid">
+    <div class="needs">
+      <div class="h"><b>Counties with an active repeater</b><span id="needsDate">people per active repeater</span></div>
+      <div class="prog" id="prog"><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="92" aria-valuenow="0" aria-label="Indiana counties with an active repeater"><i id="progFill"></i></div><p id="progText">Loading…</p></div>
+      <div class="h sub"><b>People per active repeater, by county</b></div>
+      <div id="needs" class="needs-list"><div class="county"><b>Loading…</b></div></div>
+      <p style="font-size:13px;color:var(--muted)">Highest first; repeaters heard in the last 30 days. From the official MeshCore Map and the Census Bureau, nightly.</p>
+    </div>
+    <div class="ladder">
+      <h3>Things people do, in no order</h3>
+      <ul>
+        <li><b>Sharing the invite</b><span>An image and text to pass on.</span><a href="meshnet/#share-h">Get it</a></li>
+        <li><b>Running an observer</b><span>Puts an area on the live maps and the #meshnet log.</span><a href="live/#obs-h">How</a></li>
+        <li><b>Adding a project</b><span>Something made or used in Indiana.</span><a href="projects/#add">How</a></li>
+        <li><b>Hosting a repeater or offering a site</b><span>A roof, tower, or grain leg.</span><a href="https://docs.indianamesh.org/books/repeater-hosting" target="_blank" rel="noopener">Indiana Mesh Alliance's hosting guide</a> <a href="https://github.com/mutiny19/hoop/issues/new?template=listing.yml" target="_blank" rel="noopener">Offer a site</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</div></details>
+</div>
+</div>
+  <div class="sec-foot">
+    <span>Running something else in Indiana? <a href="https://github.com/mutiny19/hoop/issues/new?template=other.yml" target="_blank" rel="noopener">Suggest a system</a></span>
+    <span>Each preset is its maker's own; this page follows it. · <a href="https://github.com/mutiny19/hoop/commits/main/data/settings" target="_blank" rel="noopener">History of this page</a></span>
+  </div>
+</section>
 
 <section id="report" class="wrap reportlite" aria-labelledby="rep-h">
   <h2 id="rep-h">Report or ask</h2>
