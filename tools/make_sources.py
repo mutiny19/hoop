@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OWN = ("https://mutiny19.github.io/hoop", "https://github.com/mutiny19/hoop", "http://www.w3.org", "https://www.w3.org",
        "https://schema.org", "http://localhost", "https://fonts.g")
-PAGES = [("index.html", "Home"), ("meshcore/index.html", "MeshCore start page"), ("meshnet/index.html", "#meshnet"),
+PAGES = [("index.html", "Home"), ("meshcore/index.html", "MeshCore start page"), ("meshnet/index.html", "#meshnet"), ("meshnetload/index.html", "#meshnetload"),
          ("channels/index.html", "Channels and nets"), ("live/index.html", "Live"), ("projects/index.html", "Projects"),
          ("gifts/index.html", "Gift guide"), ("emergency/index.html", "For agencies")]
 DATA = [("data/settings/meshcore.json", "MeshCore settings"), ("data/settings/reticulum.json", "Reticulum settings"),

@@ -17,6 +17,7 @@ PAGES = [  # address under BASE, then the files whose changes count as the page 
     ("", ["index.html", "assets/home.js", "data/nets.json", "data/settings"]),
     ("meshcore/", ["meshcore/index.html"]),
     ("meshnet/", ["meshnet/index.html", "data/meshnet"]),
+    ("meshnetload/", ["meshnetload/index.html"]),
     ("channels/", ["channels/index.html", "data/channels.json", "data/nets.json", "data/ham-nets.json"]),
     ("live/", ["live/index.html"]),
     ("projects/", ["projects/index.html", "data/projects.json"]),

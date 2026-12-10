@@ -92,7 +92,6 @@ button.copy:hover { background: var(--link); color: var(--panel); }
 .invite { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
 .invite .head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
 .invite pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: .9rem/1.45 var(--body); max-height: 22rem; overflow: auto; }
-#meshnetload h3 { margin: 26px 0 8px; } #meshnetload p { margin: 0 0 10px; } #meshnetload .fold:not(.big) { margin: 14px 0 4px; } #meshnetload .fold:not(.big) > p { margin-top: 10px; }
 .spread { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
 .mono { font-family: var(--mono); }
 .format { margin: 10px 0 12px; }
@@ -181,8 +180,8 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
     <h2 id="how-h">How to check in</h2>
     <ol class="steps">
       <li>In the MeshCore app, add the hashtag channel <span class="mono">#meshnet</span>, all lowercase. New to MeshCore? <a href="../meshcore/">Start here</a>.
-        <div class="addch"><img src="../assets/meshnet-channel-qr.svg" alt="QR code that adds the #meshnet channel in the MeshCore app" width="120" height="120"><div><a class="btn primary" href="meshcore://channel/add?name=%23meshnet&amp;secret=0c975040209531454726cc939483b36b">Add #meshnet in the app</a><p class="note">On your phone, tap the button; on a computer, scan the code with the MeshCore app. Needs app version 1.47 or newer. The link uses <a href="https://docs.meshcore.io/qr_codes/" target="_blank" rel="noopener">MeshCore's channel QR format</a>.</p></div></div></li>
-      <li>Between 7:00 and 7:10 PM US Eastern, post your check-in. Send it <b>at least five times</b> over the ten minutes; the repeats are what load the mesh, and only one is logged. Testing more than one radio? Check in from each, at least five times on each; every radio is logged. Tip: type it before 7:00 and copy it, so each send is just a paste.
+        <div class="addch"><img src="../assets/meshnet-channel-qr.svg" alt="QR code that adds the #meshnet channel in the MeshCore app" width="120" height="120"><div><a class="btn primary" href="meshcore://channel/add?name=%23meshnet&amp;secret=0c975040209531454726cc939483b36b">Add #meshnet in the app</a><p class="note">On your phone, tap the button; on a computer, scan the code with the MeshCore app.</p></div></div></li>
+      <li>Between 7:00 and 7:10 PM US Eastern, post your check-in. Send it <b>at least five times</b> over the ten minutes; the repeats are what load the mesh, and only one is logged. Testing several radios? Check in from each; every radio is logged. Tip: type it before 7:00 and copy it, so each send is just a paste.
         <p class="format"><code class="ex">KUMP, Heltec V3, 4 months</code></p>
         <p class="note" style="margin-top:12px">Start with an airport code near you. The device and months are welcome in any order, and commas help but aren't required: <span class="mono">KUMP</span>, <span class="mono">KUMP Heltec V3</span>, and <span class="mono">KUMP 4 months Heltec V3</span> all count.</p>
       </li>
@@ -286,127 +285,8 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
   </section>
 
   <section aria-labelledby="load-h" id="meshnetload">
-    <details class="fold big"><summary><h2 id="load-h">Optional: the #meshnetload bot</h2></summary>
-    <p class="lead">An optional second channel where small bots add numbered background traffic during the same ten minutes, so the people on #meshnet can see how their messages cope on a busy mesh. Guidance only. Nobody owns #meshnet or #meshnetload, and any mesh group, anywhere, can pick this up and run it as its own.</p>
-    <p>The two are kept apart on purpose. #meshnet stays readable for people. The load goes on a channel with a known name, so anyone can see how much there was, when, and from where. Every bot message is numbered: if a bot says it sent 60 and an observer logged 41, the mesh lost 19 on the way to that observer, and the numbers say which ones, how big they were, and when.</p>
-
-    <h3>When and where</h3>
-    <ul class="why">
-      <li>Sundays and Thursdays, 7:00:00 to 7:10:00 PM US Eastern. Never outside that window.</li>
-      <li>MeshCore hashtag channel <span class="mono">#meshnetload</span>, all lowercase.</li>
-      <li>Not during severe weather or any emergency on the mesh. Emergency traffic always comes first.</li>
-    </ul>
-
-    <h3>Same everywhere, and yours</h3>
-    <dl class="parts">
-      <div><dt>Same everywhere</dt><dd>The channel name, the ten-minute window, and the ML1 message format and plan below. That is what lets one group's numbers line up with another's.</dd></div>
-      <div><dt>Yours</dt><dd>Who runs bots and how many, your own hold file, where you capture the data, and what you report. Nothing here depends on this site.</dd></div>
-    </dl>
-    <p class="note">This is a draft anyone can change. Copy it, modify it, or suggest a change or report a problem on <a href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.</p>
-
-    <h3>Ground rules</h3>
-    <p class="note">These are what make the data usable and keep the test from becoming the problem.</p>
-    <ol class="why">
-      <li>One bot per operator.</li>
-      <li>At most 120 messages per bot per net. The default is 60, about one every ten seconds.</li>
-      <li>Never two messages closer than 2 seconds apart.</li>
-      <li>Nothing before 7:00:00 or after 7:10:00 PM Eastern.</li>
-      <li>Bot traffic goes on #meshnetload only. No generated traffic on #meshnet, Public, or anywhere else.</li>
-      <li>Say in your local group that you are running one, and from roughly where.</li>
-      <li>If someone asks you to stop, stop.</li>
-    </ol>
-
-    <h3>Stopping the bots</h3>
-    <p class="note">Any one of these silences a bot for the rest of the night.</p>
-    <dl class="parts">
-      <div><dt>From the mesh</dt><dd>Send <span class="mono">ML1 STOP</span> on #meshnetload. Anyone can. Every bot that hears it stops within a second and answers once with <span class="mono">ML1 STOPPED</span>, so you can see who got the message. A radio message only reaches the mesh it is on, so this stops the bots near you, not everywhere.</dd></div>
-      <div><dt>Weather</dt><dd>Each bot asks the US National Weather Service about its own airport before the net and every minute during it. Any warning, any emergency message, or any alert rated Severe or Extreme stops it. Watches and advisories do not. Outside the US, a group swaps in its own weather service.</dd></div>
-      <div><dt>Hold file</dt><dd>A small text file on the web that starts with the word <span class="mono">HOLD</span> stops every bot that checks it. Each group publishes its own, anywhere it likes, and tells its bot operators the address; a bot checks it before the net and every minute during it. A bot with no hold file still has the other stops.</dd></div>
-      <div><dt>No internet, no run</dt><dd>A bot that cannot make its checks does not start. If it loses the connection for two checks in a row during the net, it stops.</dd></div>
-      <div><dt>By hand</dt><dd>Ctrl-C.</dd></div>
-    </dl>
-
-    <h3>What a message looks like</h3>
-    <div class="format"><code class="ex">ML1 KUMP-a 017/060 t1432 s096 3fa9c0...</code></div>
-    <dl class="parts">
-      <div><dt class="mono">ML1</dt><dd>Protocol name and version. <span class="mono">ML1T</span> marks a test message, which the analysis ignores.</dd></div>
-      <div><dt class="mono">KUMP-a</dt><dd>Bot id: airport code, dash, one lowercase letter or digit.</dd></div>
-      <div><dt class="mono">017/060</dt><dd>This message's number and how many the bot planned for the net.</dd></div>
-      <div><dt class="mono">t1432</dt><dd>Planned send time, in tenths of a second after 7:00:00 PM Eastern. Here, 7:02:23.2.</dd></div>
-      <div><dt class="mono">s096</dt><dd>Length of the whole message text in characters.</dd></div>
-      <div><dt>The rest</dt><dd>Padding out to that length. Its content does not matter.</dd></div>
-    </dl>
-
-    <details class="fold"><summary>How a bot decides what to send</summary>
-    <p>The plan is fixed by the date and the bot id, so nobody has to coordinate and anyone can rebuild it.</p>
-    <dl class="parts">
-      <div><dt>Random numbers</dt><dd><span class="mono">rnd(i)</span> is the first 8 bytes of SHA-256 of the text <span class="mono">ML1|YYYYMMDD|BOT|i</span>, read as a big-endian whole number and divided by 2^64. <span class="mono">YYYYMMDD</span> is the US Eastern date of the net.</dd></div>
-      <div><dt>Phases</dt><dd>The ten minutes are five 2-minute phases. Phase <span class="mono">k</span> (0 to 4) gets weight 0.5, 1, or 2, chosen by <span class="mono">floor(rnd(k) * 3)</span>. The bot's message budget is split across phases in proportion to the weights, rounded down, with leftovers going to the phases with the largest remainders (lowest phase first on a tie). So each bot is light in some phases and heavy in others, and the total from several bots rises and falls during the net.</dd></div>
-      <div><dt>Timing</dt><dd>A phase with <span class="mono">n</span> messages is cut into <span class="mono">n</span> equal slots. Message <span class="mono">j</span> in that phase goes out at <span class="mono">phase start + (j + rnd(100 + index)) * slot</span>, where <span class="mono">index</span> counts messages from 0 across the whole net. Times are rounded to a tenth of a second. Any message that would land less than 2 seconds after the one before it is pushed back to exactly 2 seconds. Any message pushed past 7:10 is dropped, and the total in every message is the count after dropping.</dd></div>
-      <div><dt>Size</dt><dd>Sizes are 32, 64, 96, and 128 characters. Messages are taken four at a time. Within each four, the sizes are ordered by <span class="mono">rnd(1000 + block start + c)</span> for <span class="mono">c</span> = 0 to 3, smallest value first. Every four messages hold each size once in a shuffled order, so size is never tied to time of night.</dd></div>
-      <div><dt>Name limit</dt><dd>The radio sends <span class="mono">name: text</span> and the two together must fit in 160 bytes. A bot whose node name is long lowers its largest size to fit and writes the real length in the <span class="mono">s</span> field.</dd></div>
-    </dl>
-    </details>
-
-    <h3>What happens to the data</h3>
-    <p>Both channels are public, so the data can be pulled from any CoreScope or packet collector site that hears them. A capture after the net reads two channels and nothing else: #meshnet and #meshnetload. For #meshnetload it keeps the numbered text and which observers heard each copy. It does not keep sender names. The log on this page still reads #meshnet only.</p>
-    <p>From that, a report works out, for each bot: how many messages any observer heard, how many each observer in range heard, how that changes with message size and with how busy the minute was, and how long messages took to arrive. Then it lines up the load minute by minute against how far #meshnet messages travelled in the same minute.</p>
-    <p class="note">A bot that follows this section exactly lets the report place even the messages nobody heard. A bot that only gets the message format right still counts, by its numbers.</p>
-
-    <h3>Paste this into your AI assistant</h3>
-    <p class="note">Copy everything in the box. Add how you connect to your radio where it says to.</p>
-    <div class="invite">
-      <div class="head"><b>Bot prompt</b><button class="copy" type="button" data-copy="load-prompt">Copy</button></div>
-      <pre id="load-prompt" tabindex="0" style="font: .82rem/1.5 var(--mono)">Write me a small program that runs a #meshnetload bot for the MeshCore #meshnet flood test, protocol ML1.
-
-How I connect to my MeshCore companion radio: [serial port / TCP host and port / Bluetooth / other: fill this in]
-Language I want: [Python with the "meshcore" package unless I say otherwise]
-My bot id: [nearest airport code, dash, one lowercase letter or digit, like KUMP-a]
-My group's hold file address: [a web address my group gave me, or "none"]
-
-Hard limits. Build these in so they cannot be switched off by a setting:
-- Send only on the MeshCore hashtag channel "#meshnetload" (the channel key is the first 16 bytes of SHA-256 of that name). Never send on any other channel.
-- Send only on Sundays and Thursdays between 19:00:00 and 19:10:00 America/New_York. If started early on a net day, wait. If started on another day or after 19:10, send nothing and say why.
-- At most 120 messages per net. Default 60. Minimum 10.
-- Never two sends less than 2 seconds apart.
-- One optional test mode that sends exactly 3 messages starting with "ML1T" and exits.
-- Listen to incoming channel messages the whole time. If any message's text, after the "name: " prefix, starts with "ML1 STOP" (any letter case), stop sending for the rest of the night and send exactly one message: "ML1 STOPPED &lt;bot&gt; &lt;last seq sent&gt;/&lt;total&gt; mesh".
-- Before the window opens and once a minute during it, check two things over the internet, and stand down if either says so:
-  1. GET my group's hold file address. If the body starts with "HOLD", stop. A 404 means no hold. If I wrote "none", skip this check.
-  2. US National Weather Service: get my point from https://api.weather.gov/stations/&lt;airport code&gt; (geometry.coordinates is [lon, lat]), then GET https://api.weather.gov/alerts/active?point=&lt;lat&gt;,&lt;lon&gt;. Stop if any alert has status "Actual" and either severity "Severe" or "Extreme", or an event name that ends in "Warning" or contains "Emergency". Send a User-Agent header on these requests. (If I am outside the US, ask me which weather service to use instead.)
-  When standing down for these, send one "ML1 STOPPED &lt;bot&gt; &lt;last seq sent&gt;/&lt;total&gt; weather" (or "hold").
-- If those checks cannot be made before the window opens, do not send. If they fail twice in a row during the window, stop and send "ML1 STOPPED ... offline". Allow an explicit --offline-ok switch to skip this.
-- Stop cleanly on Ctrl-C. Print a reminder at start not to run during severe weather or any emergency on the mesh.
-
-Message text, exactly:
-  ML1 &lt;bot&gt; &lt;seq&gt;/&lt;total&gt; t&lt;tttt&gt; s&lt;sss&gt; &lt;padding&gt;
-- &lt;seq&gt; and &lt;total&gt; are 3 digits, zero padded. &lt;seq&gt; starts at 001.
-- &lt;tttt&gt; is the planned send time in tenths of a second after 19:00:00 Eastern, 4 digits.
-- &lt;sss&gt; is the length of the whole message text in characters, 3 digits. Pad with any lowercase hex characters to reach exactly that length.
-- The radio sends "nodename: text" and that must fit in 160 bytes, so the largest text is 158 minus the byte length of my node name. If 128 does not fit, use the largest that does and write that real length in s&lt;sss&gt;.
-
-The plan, which depends only on the date and the bot id:
-- seed = "ML1|YYYYMMDD|&lt;bot&gt;" using the Eastern date. rnd(i) = first 8 bytes of SHA-256(seed + "|" + str(i)) as a big-endian integer, divided by 2^64.
-- Five phases of 120 seconds. weight[k] = [0.5, 1.0, 2.0][floor(rnd(k) * 3)] for k = 0..4. count[k] = floor(budget * weight[k] / sum(weights)); give the leftover messages one each to the phases with the largest fractional parts, lowest k first on ties.
-- Number messages with index 0, 1, 2... across the whole net in time order. For message j (from 0) of the n in phase k: t = k*120 + (j + rnd(100 + index)) * (120 / n) seconds. Round to tenths. If t is less than 2.0 seconds after the previous message, set it to previous + 2.0. Drop any message whose time is 600.0 or later; &lt;total&gt; is the count after dropping.
-- Sizes are [32, 64, 96, 128]. For each block of four consecutive indexes starting at b = index - index mod 4, order the positions c = 0..3 by rnd(1000 + b + c) ascending; the message at index uses the size at position order[index mod 4].
-- Send each message at its planned time. If the program is more than 30 seconds late for a message, skip it instead of sending late.
-
-Also write a CSV log, one row per planned message: proto, day, bot, seq, total, phase (1 to 5), size, planned time in tenths, actual UTC send time, seconds late, and result (ok, error, or skipped). No names and no message text in the log.
-
-Give me a way to print the plan for a date without a radio, so I can check it before I transmit anything. The first line for bot KUMP-a on 20261213 with a budget of 60 should be:
-  ML1 KUMP-a 001/060 t0118 s128
-followed by padding to 128 characters.</pre>
-    </div>
-
-    <h3>Honest limits</h3>
-    <ul class="why">
-      <li>A bot loads the repeaters near it first. Results near a bot say more about that bot than about the mesh.</li>
-      <li>Observers are fixed stations. A message an observer missed may still have reached a person's radio, and the other way round.</li>
-      <li>More bots is not better. A handful spread across metros tells more than a dozen in one town.</li>
-      <li>This adds traffic to a shared frequency for ten minutes. People who are not taking part still hear it.</li>
-    </ul>
-    </details>
+    <h2 id="load-h">Optional: the #meshnetload bot</h2>
+    <p>Optional bots add numbered traffic on a second channel during the net, showing how messages cope under load. <a href="../meshnetload/">How #meshnetload works</a></p>
   </section>
 
   <section aria-labelledby="mirror-h" id="mirror">

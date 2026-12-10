@@ -25,6 +25,7 @@ BUDGETS = {
     "index.html": 486,
     "meshcore/index.html": 600,
     "meshnet/index.html": 736,
+    "meshnetload/index.html": 1340,   # a protocol page: the format and plan have to be spelled out in full
     "live/index.html": 446,
     "channels/index.html": 636,
     "projects/index.html": 416,
