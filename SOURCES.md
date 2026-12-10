@@ -90,8 +90,11 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Find yours](https://www.airnav.com/airports/us/IN)
 - [Chicagoland Mesh's CoreScope](https://corescope.chicagolandmesh.org)
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
-- [MeshCore's channel QR format](https://docs.meshcore.io/qr_codes/)
 - [OKI Mesh's CoreScope](https://map.okimesh.org)
+
+### #meshnetload
+
+- [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
 
 ### Channels and nets
 
