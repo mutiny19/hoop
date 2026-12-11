@@ -111,6 +111,7 @@ button.copy:hover { background: var(--link); color: var(--panel); }
 .twoup .on circle { fill: var(--beacon); stroke: #16223C; stroke-width: 1; }
 .twoup .hit circle { fill: var(--beacon); opacity: .7; }
 .twoup .ring circle { fill: none; stroke: var(--beacon); stroke-width: 1.5; opacity: .55; }
+.kitpic { display: block; margin: 8px 0 4px; } .kitpic img { display: block; width: 180px; height: auto; border-radius: 8px; border: 1px solid var(--line); }
 .spread { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
 .mono { font-family: var(--mono); }
 .parts { margin: 0; display: grid; gap: 8px; }
@@ -339,7 +340,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
           <li>The check-in: airport code first, then device and months</li>
           <li>Postponed for severe weather or any emergency on the mesh</li>
         </ul>
-        <p class="note">The shared time is the whole point. New users find a busy channel to test against, and advanced users see the whole mesh, including the links between neighboring meshes, under load at once.</p>
+        <p class="note">The shared time is the whole point: a set time when everyone is on, and one snapshot of everyone, comparable from net to net.</p>
       </div>
       <div>
         <h3>Make it yours</h3>
@@ -348,7 +349,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
           <li>Your own log, map, and stats</li>
           <li>Your local airport finder and invite art</li>
           <li>Where and how you announce it</li>
-          <li>Extra tools on top: bots, leaderboards, a regional net script</li>
+          <li>Extra tools on top: leaderboards, a regional net script</li>
         </ul>
         <p class="note">Bring your own spin. Nothing here needs permission.</p>
       </div>
@@ -356,6 +357,8 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
     <p><b>Bring improvements back.</b> If you build something that helps every region, such as a better collector, a clearer invite, or a fix, open a pull request or an issue and it can be merged here. Everything behind this page is open source under the MIT license.</p>
     <ul class="why">
       <li><a href="https://github.com/mutiny19/hoop/blob/main/FORKING.md#meshnet-log" target="_blank" rel="noopener">The mirroring guide</a> lists what to copy and what to change.</li>
+      <li><a href="../assets/meshnet-invite-kit.png" download="meshnet-invite-kit.png">The blank invite</a> is the invite picture with no web address and an empty square for your own QR code.
+        <a class="kitpic" href="../assets/meshnet-invite-kit.png" download="meshnet-invite-kit.png"><img src="../assets/meshnet-invite-kit.png?v=1" alt="The #meshnet invite with an empty square in the corner marked for your own QR code" width="1080" height="1350" loading="lazy"></a></li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/tools/meshnet_log.py" target="_blank" rel="noopener">The collector</a> reads the <span class="mono">#meshnet</span> window from public CoreScopes and keeps one check-in per radio, with no names.</li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/.github/workflows/meshnet.yml" target="_blank" rel="noopener">The schedule</a> runs it on GitHub after each net, for free.</li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/meshnet/index.html" target="_blank" rel="noopener">This page</a> draws the map and list from <a href="https://github.com/mutiny19/hoop/blob/main/data/meshnet/log.json" target="_blank" rel="noopener">the log</a>.</li>

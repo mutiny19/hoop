@@ -19,6 +19,9 @@ const { chromium } = require('playwright'); const fs=require('fs'); const path=r
  const h = await p.evaluate(()=>document.querySelector('main').getBoundingClientRect().bottom); console.log('content bottom',Math.round(h),'of 1350');
  const out=path.join(repo,'assets','meshnet-invite.png'); await p.screenshot({path:out});
  fs.copyFileSync(out, path.join(repo,'assets','meshnet-invite-utc.png'));   // the old second filename, kept so links already shared still open
+ // The kit copy for mirrors (assets/meshnet-invite-kit.png): the same picture with no web address and an empty square where a group pastes its own QR code.
+ await p.evaluate(()=>{ document.querySelector('.url').remove(); const q=document.querySelector('.qr'); q.innerHTML='<div class="blank">YOUR<br>QR CODE<br>HERE</div><span>MORE DETAILS</span>'; });
+ await p.screenshot({path:path.join(repo,'assets','meshnet-invite-kit.png')});
  // The page's link-preview picture (1200 by 630), from tools/meshnet_social.html, with the same band. Bump the ?v= on og:image and twitter:image in meshnet/index.html after a re-render.
  const q = await b.newPage({ viewport:{width:1200,height:630}, deviceScaleFactor:1 });
  const g=path.join(S,'meshnet-social.html'); fs.writeFileSync(g, fs.readFileSync(path.join(__dirname,'meshnet_social.html'),'utf8').replaceAll('FONTS','file://'+repo+'/assets/fonts').replace('BANDIMG', band)); await q.goto('file://'+g); await q.waitForTimeout(700);
