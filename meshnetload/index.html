@@ -16,6 +16,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
 <link rel="canonical" href="https://mutiny19.github.io/hoop/meshnetload/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="geo.region" content="US-IN">
@@ -47,6 +48,7 @@ p { margin: 0; }
 .lead { font-size: 1.1rem; color: var(--muted); max-width: 64ch; }
 section { display: grid; gap: 14px; }
 .note { font-size: .92rem; color: var(--muted); }
+.hold { border-left: 4px solid var(--beacon); background: var(--panel); padding: 10px 14px; border-radius: 6px; max-width: 72ch; }
 .mono { font-family: var(--mono); }
 .why { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; font-size: 1.05rem; }
 code.ex { font: 500 1.15rem/1 var(--mono); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
@@ -88,6 +90,7 @@ button.copy:hover { background: var(--link); color: var(--panel); }
   <div class="hero">
     <span class="eyebrow">Optional · runs beside #meshnet · MeshCore</span>
     <h1>#meshnetload</h1>
+    <p class="hold"><b>Tried once, and it showed little.</b> A bot makes a mesh busy, not loaded: it only tests the spot it sends from. What shows how a mesh holds up is people checking in from many places at once. This page is kept for reference and is not part of #meshnet.</p>
     <p class="lead">An optional second channel where small bots add numbered background traffic during the same ten minutes, so the people on #meshnet can see how their messages cope on a busy mesh. Guidance only. Nobody owns #meshnet or #meshnetload, and any mesh group, anywhere, can pick this up and run it as its own.</p>
     <p>The two are kept apart on purpose. #meshnet stays readable for people. The load goes on a channel with a known name, so anyone can see how much there was, when, and from where. Every bot message is numbered: if a bot says it sent 60 and an observer logged 41, the mesh lost 19 on the way to that observer, and the numbers say which ones, how big they were, and when.</p>
     <p class="note"><a href="../meshnet/">Back to #meshnet</a>: when the net runs, how to check in, and the log.</p>
@@ -164,8 +167,6 @@ button.copy:hover { background: var(--link); color: var(--panel); }
   <section aria-labelledby="what-happens-to-the-data-h" id="what-happens-to-the-data">
     <h2 id="what-happens-to-the-data-h">What happens to the data</h2>
     <p>Both channels are public, so the data can be pulled from any CoreScope or packet collector site that hears them. A capture after the net reads two channels and nothing else: #meshnet and #meshnetload. For #meshnetload it keeps the numbered text and which observers heard each copy. It does not keep sender names. The log on this page still reads #meshnet only.</p>
-    <p>From that, a report works out, for each bot: how many messages any observer heard, how many each observer in range heard, how that changes with message size and with how busy the minute was, and how long messages took to arrive. Then it lines up the load minute by minute against how far #meshnet messages travelled in the same minute.</p>
-    <p class="note">A bot that follows this page exactly lets the report place even the messages nobody heard. A bot that only gets the message format right still counts, by its numbers.</p>
   </section>
 
   <section aria-labelledby="paste-this-into-your-ai-assistant-h" id="paste-this-into-your-ai-assistant">

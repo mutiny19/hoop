@@ -41,7 +41,7 @@
    "checkin": "airport, device, months (KUMP, Heltec V3, 4 months)",
    "note": "Ten-minute check-in net on the #meshnet channel. How to check in, and each net's check-ins, are on the #meshnet page. Postponed if there is severe weather or emergency traffic.",
    "minutes": 10,
-   "brief": "Stress test of the mesh · postponed if there's emergency traffic"
+   "brief": "A radio check for the mesh · postponed if there's emergency traffic"
   },
   {
    "day": "Sun",
@@ -276,7 +276,7 @@
    "checkin": "airport, device, months (KUMP, Heltec V3, 4 months)",
    "note": "Ten-minute check-in net on the #meshnet channel. How to check in, and each net's check-ins, are on the #meshnet page. Postponed if there is severe weather or emergency traffic.",
    "minutes": 10,
-   "brief": "Stress test of the mesh · postponed if there's emergency traffic"
+   "brief": "A radio check for the mesh · postponed if there's emergency traffic"
   },
   {
    "day": "Thu",

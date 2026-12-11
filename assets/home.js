@@ -181,7 +181,7 @@
       var live0 = o.start <= new Date(), col0 = "#F2B500";
       var st = el("path", { d: "M110 15 L173 35 L245 0 L630 0 L628 665 L613 745 L517 757 L507 815 L440 870 L402 940 L326 890 L249 952 L191 990 L96 960 L29 995 L10 965 L38 865 L96 770 L115 690 L109 602 Z", fill: col0, "fill-opacity": "0.14", stroke: col0, "stroke-width": "4", "stroke-dasharray": live0 ? "none" : "14 10" }, g);
       if (live0) st.setAttribute("class", "pulse");
-      var lines = [n.name + "  ·  " + n.freq + (n.minutes ? "  ·  " + n.minutes + " min" : ""), "Open to anyone on the mesh · stress test of the mesh", "Check in with: " + (n.checkin || ""), "Postponed if weather or another emergency is on the mesh"];
+      var lines = [n.name + "  ·  " + n.freq + (n.minutes ? "  ·  " + n.minutes + " min" : ""), "Open to anyone on the mesh · a radio check: who is on, who replies", "Check in with: " + (n.checkin || ""), "Postponed if weather or another emergency is on the mesh"];
       var w0 = Math.max.apply(null, lines.map(function (t, i) { return t.length * (i ? 9.6 : 10.5); })) + 24, lx0 = 890 - w0, ly0 = -45;
       el("rect", { x: lx0, y: ly0, width: w0, height: 98, rx: 8, fill: "#0D1320", stroke: col0, "stroke-width": "1.5" }, g);
       lines.forEach(function (t, i) {
