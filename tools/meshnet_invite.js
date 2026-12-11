@@ -14,7 +14,8 @@ const { chromium } = require('playwright'); const fs=require('fs'); const path=r
  await d.addScriptTag({ path: path.join(repo,'assets','chirps.js') }); await d.waitForTimeout(2500);
  const band = 'data:image/png;base64,' + (await d.locator('#s').screenshot()).toString('base64'); await d.close();
  const p = await b.newPage({ viewport:{width:1080,height:1350}, deviceScaleFactor:1 });
- const f=path.join(S,'meshnet-invite.html'); fs.writeFileSync(f, tpl.replace('WHENLINES', WHEN).replace('BANDIMG', band)); await p.goto('file://'+f); await p.waitForTimeout(700);
+ // QRSRC: assets/meshnet-page-qr.svg, a code that opens the #meshnet page (made with segno from the page's address)
+ const f=path.join(S,'meshnet-invite.html'); fs.writeFileSync(f, tpl.replace('WHENLINES', WHEN).replace('BANDIMG', band).replace('QRSRC', 'file://'+repo+'/assets/meshnet-page-qr.svg')); await p.goto('file://'+f); await p.waitForTimeout(700);
  const h = await p.evaluate(()=>document.querySelector('main').getBoundingClientRect().bottom); console.log('content bottom',Math.round(h),'of 1350');
  const out=path.join(repo,'assets','meshnet-invite.png'); await p.screenshot({path:out});
  fs.copyFileSync(out, path.join(repo,'assets','meshnet-invite-utc.png'));   // the old second filename, kept so links already shared still open
