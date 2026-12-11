@@ -273,7 +273,6 @@
         return '<div class="tile"><div class="k">' + t[0] + '</div><div class="v" style="color:' + t[3] + '">' + (t[1] == null ? "…" : esc(t[1])) + '</div><div class="s">' + t[2] + "</div></div>";
       }).join("");
     }
-    $("tiles").innerHTML = html([T[2], T[3]]);            // alerts and nets: not MeshCore-only, stay on the map
     $("mctiles").innerHTML = html([T[0], T[1], T[4], T[5]]);
   }
   renderTiles();
@@ -424,7 +423,7 @@
       note: "National calling frequencies. Local practice comes from Indiana clubs.",
       rows: [["2 m simplex calling", "146.520 MHz"], ["70 cm simplex calling", "446.000 MHz"], ["Repeater coordination", "Indiana Repeater Council"], ["Emergency service", "ARES, ARRL Indiana Section"]],
       links: [["ARRL: getting licensed", "arrl.org", "https://www.arrl.org/getting-licensed"], ["Indiana Ham Radio", "Made in Indiana: clubs, repeaters, nets, exams, and hamfests in all 92 counties", "https://indianahamradio.com/"], ["Find an Indiana club", "ARRL club search", "https://www.arrl.org/find-a-club"], ["ARRL Indiana Section", "arrl.org", "https://www.arrl.org/sections/view/indiana"], ["Repeater directory", "RepeaterBook", "https://www.repeaterbook.com"], ["APRS live map", "aprs.fi: packet stations on 2 m, as they report", "https://aprs.fi/#!lat=39.8&lng=-86.2&z=8"]] },
-    { id: "meshcore", name: "MeshCore", then: 'Then Indiana\'s short version: <a href="meshcore/">five steps to a first message</a>.',
+    { id: "meshcore", name: "MeshCore", then: 'Then <a href="meshcore/">where to start in Indiana</a>: step-by-step guides and the groups near you.',
       tagline: "Texts that hop repeater to repeater with no carrier, no account, no bill. The repeaters are the network.", meta: "No license · Text · 915 MHz", status: "Radio: MeshCore's own {PN} preset, unmodified",
       views: {
         companion: {

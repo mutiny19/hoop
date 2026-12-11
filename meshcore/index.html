@@ -125,6 +125,18 @@ tr:last-child td { border-bottom: 0; }
 details.depth { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 4px 18px; }
 details.depth summary { cursor: pointer; font: 600 1.35rem/1 var(--display); padding: 14px 0; }
 details.depth[open] { padding-bottom: 18px; }
+.meshpic { margin: 4px 0 14px; }
+.meshpic svg { display: block; width: 100%; max-width: 440px; height: auto; }
+.meshpic .link path { stroke: var(--beacon); stroke-width: 3; stroke-linecap: round; fill: none; }
+.meshpic .tap path { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 4 4; fill: none; }
+.meshpic .node rect { fill: var(--ink); }
+.meshpic .tower path { fill: var(--beacon); stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; }
+.meshpic .wave path { fill: none; stroke: var(--beacon); stroke-width: 2; stroke-linecap: round; }
+.meshpic .obs circle:first-child { fill: none; stroke: var(--ink); stroke-width: 2; }
+.meshpic .obs circle:last-child { fill: var(--ink); }
+.meshpic .cloud rect { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+.meshpic .lbl text { font: 600 11px var(--body); fill: var(--ink); text-anchor: middle; }
+.meshpic .lbl.dim text { font-weight: 400; fill: var(--muted); }
 .depth-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
 .depth-list li { display: grid; gap: 3px; border-top: 1px solid var(--line); padding-top: 12px; font-size: .94rem; }
 .depth-list li strong { font-weight: 600; }
@@ -197,7 +209,7 @@ details.depth[open] { padding-bottom: 18px; }
       </div></div>
       <div class="step"><div>
         <h3>Check the settings at a glance</h3>
-        <p>The <a href="../#protocols">MeshCore card on the home page</a> shows the preset, read from MeshCore itself, and the path hash size. For the protocol itself, MeshCore's own <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher</a> and <a href="https://docs.meshcore.io/faq/" target="_blank" rel="noopener">FAQ</a> are the source.</p>
+        <p>The <a href="../#protocols">MeshCore card on the home page</a> shows the preset, read from MeshCore itself, the path hash size, and the channels people use. MeshCore's own <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher</a> and <a href="https://docs.meshcore.io/faq/" target="_blank" rel="noopener">FAQ</a> are the source.</p>
       </div></div>
     </div>
     <p class="note"><strong>Hear nothing?</strong> Height and a nearby repeater are usually the fix. Ask in the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a> where the nearest one is.</p>
@@ -205,26 +217,31 @@ details.depth[open] { padding-bottom: 18px; }
 
   <details class="depth" id="glossary">
 <summary>Words this site uses</summary>
+<figure class="meshpic">
+<svg viewBox="0 0 340 196" role="img" aria-label="A message goes from your companion to a repeater, on to the next repeater, and to another companion. An observer that hears it passes a copy to the live maps over the internet.">
+  <g class="link"><path d="M52 62 H118"/><path d="M142 62 H208"/><path d="M232 62 H298"/></g>
+  <g class="tap"><path d="M175 66 V126"/><path d="M196 144 H236"/></g>
+  <g class="node"><rect x="30" y="46" width="20" height="32" rx="4"/><rect x="300" y="46" width="20" height="32" rx="4"/></g>
+  <g class="tower"><path d="M130 44 L118 80 H142 Z"/><path d="M220 44 L208 80 H232 Z"/></g>
+  <g class="wave"><path d="M122 38 A11 11 0 0 1 138 38"/><path d="M116 32 A19 19 0 0 1 144 32"/><path d="M212 38 A11 11 0 0 1 228 38"/><path d="M206 32 A19 19 0 0 1 234 32"/></g>
+  <g class="obs"><circle cx="175" cy="144" r="13"/><circle cx="175" cy="144" r="4"/></g>
+  <g class="cloud"><rect x="240" y="130" width="84" height="28" rx="14"/></g>
+  <g class="lbl"><text x="40" y="98">Companion</text><text x="130" y="98">Repeater</text><text x="220" y="98">Repeater</text><text x="300" y="98">Companion</text><text x="175" y="176">Observer</text><text x="282" y="149">Live maps</text></g>
+  <g class="lbl dim"><text x="40" y="34">you</text><text x="310" y="34">them</text><text x="175" y="190">hears it too</text></g>
+</svg>
+</figure>
 <ul class="depth-list">
 <li><strong>Companion</strong><span>A radio you carry and control from your phone.</span></li>
 <li><strong>Repeater</strong><span>A fixed radio, usually on a roof or tower, that relays everyone's messages. Volunteers run them.</span></li>
 <li><strong>Observer</strong><span>A radio connected to the internet that uploads what it hears, so the live maps show real activity.</span></li>
-<li><strong>Region / scope</strong><span>Optional tags repeater owners set so some traffic stays local. Rare in Indiana; ask your local group before setting one.</span></li>
+<li><strong>Region / scope</strong><span>Optional tags repeater owners set so some traffic stays local. Rare in Indiana; if the people near you use them, match theirs.</span></li>
 </ul>
 <p class="note">Everything else is in the <a href="https://docs.meshcore.io/faq/" target="_blank" rel="noopener">MeshCore FAQ</a>.</p>
-</details>
-<details class="depth" id="hear">
-<summary>Channels, regions, and state lines</summary>
-<ul class="depth-list">
-<li><strong>Channels</strong><span>The channels Indiana uses are in the <a href="../#protocols">MeshCore settings on the home page</a>; tap one to copy its name.</span></li>
-<li><strong>Regions</strong><span>Most people here leave region and scope unset. If the people near you use them, match theirs.</span></li>
-<li><strong>Near a state line?</strong><span>Nothing extra to set: Ohio, Kentucky, Michigan, and Illinois use the same radio settings, so you hear repeaters on both sides. Join the group on the other side too.</span></li>
-</ul>
 </details>
 
   <section aria-labelledby="nb-h">
     <h2 id="nb-h">Find people near you</h2>
-    <p class="owner-intro">Start with the Indiana Mesh Discord, a statewide community: ask where the closest repeater is and who's on the air. Near a state line, the neighboring group is worth joining too.</p>
+    <p class="owner-intro">Start with the Indiana Mesh Discord: ask where the closest repeater is and who's on the air. Near a state line, join the neighboring group too; Ohio, Kentucky, Michigan, and Illinois use the same radio settings.</p>
     <div class="tablewrap">
       <table>
         <thead><tr><th>Group</th><th>Area</th><th>Region names they publish</th><th>Status</th></tr></thead>
@@ -237,11 +254,11 @@ details.depth[open] { padding-bottom: 18px; }
           <tr><td><a href="https://btownmesh.org" target="_blank" rel="noopener">Btown Mesh</a></td><td>Bloomington. Mostly MeshCore; a few on Meshtastic</td><td>Not published</td><td><span class="status">Organizing</span></td></tr>
           <tr><td><a href="https://okimesh.org" target="_blank" rel="noopener">OKI Mesh</a></td><td>SW Ohio, SE Indiana, N Kentucky</td><td><code>oki</code> <code>us-midwest</code> <code>us-southeast</code> <code>us-oh</code> <code>us-ky</code> <code>us-in</code> + metro codes</td><td><span class="status live">Published</span></td></tr>
           <tr><td><a href="https://michmesh.com" target="_blank" rel="noopener">MichMesh</a></td><td>Michigan</td><td><code>midwest</code> <code>mi</code> <code>mi-west</code> <code>mi-central</code> <code>mi-east</code> <code>mi-north</code> <code>mi-upper</code></td><td><span class="status">Defined</span></td></tr>
-          <tr><td><a href="https://chicagolandmesh.org" target="_blank" rel="noopener">Chicagoland Mesh</a></td><td>Chicago area</td><td>Not published yet</td><td><span class="status">—</span></td></tr>
-          <tr><td><a href="https://nwomesh.com" target="_blank" rel="noopener">NWO Mesh</a></td><td>Northwest Ohio, starting in Williams, Defiance, and Paulding counties (next to Steuben, DeKalb, and Allen). Early deployment</td><td>Not published yet</td><td><span class="status">Organizing</span></td></tr>
-          <tr><td><a href="https://neome.sh" target="_blank" rel="noopener">NEO Mesh</a></td><td>NE and North Central Ohio</td><td>Not published yet</td><td><span class="status">—</span></td></tr>
+          <tr><td><a href="https://chicagolandmesh.org" target="_blank" rel="noopener">Chicagoland Mesh</a></td><td>Chicago area</td><td>Not published</td><td><span class="status">—</span></td></tr>
+          <tr><td><a href="https://nwomesh.com" target="_blank" rel="noopener">NWO Mesh</a></td><td>Northwest Ohio, starting in Williams, Defiance, and Paulding counties (next to Steuben, DeKalb, and Allen). Early deployment</td><td>Not published</td><td><span class="status">Organizing</span></td></tr>
+          <tr><td><a href="https://neome.sh" target="_blank" rel="noopener">NEO Mesh</a></td><td>NE and North Central Ohio</td><td>Not published</td><td><span class="status">—</span></td></tr>
           <tr><td><a href="https://nashme.sh" target="_blank" rel="noopener">NashMesh</a></td><td>Greater Nashville</td><td><code>us</code> <code>us-southeast</code> <code>us-tn</code> <code>us-tn-middle</code> <code>us-tn-bna</code></td><td><span class="status">Proposed</span></td></tr>
-          <tr><td><a href="https://tennmesh.carrd.co" target="_blank" rel="noopener">TennMesh</a></td><td>East Tennessee</td><td>Not published yet</td><td><span class="status">—</span></td></tr>
+          <tr><td><a href="https://tennmesh.carrd.co" target="_blank" rel="noopener">TennMesh</a></td><td>East Tennessee</td><td>Not published</td><td><span class="status">—</span></td></tr>
         </tbody>
       </table>
     </div>

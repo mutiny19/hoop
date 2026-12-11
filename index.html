@@ -224,7 +224,7 @@ p { margin: 0; }
 .reportlite { padding-block: 40px 16px; display: grid; gap: 12px; }
 .reportlite h2 { font-size: 24px; font-weight: 800; }
 .reportlite p { color: var(--muted); max-width: 70ch; }
-.rtwo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.rtwo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .rtwo .chan { font: 500 .95em var(--mono); display: inline; }
 .rmore { font-size: 14px; }
 .rtwo > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; gap: 8px; align-content: start; }
@@ -471,8 +471,6 @@ p { margin: 0; }
       </aside>
     </div>
 
-    <h2 class="rowh" id="now-h">Right now</h2>
-    <div class="tiles" id="tiles"></div>
   </div>
 </section>
 
@@ -483,7 +481,7 @@ p { margin: 0; }
   <div class="acc" id="acc"><ul class="accfb" data-fallback>
 <li><b>GMRS</b>: $35 license, no exam, voice. <a href="https://www.fcc.gov/general-mobile-radio-service-gmrs">FCC: GMRS and licensing</a></li>
 <li><b>Ham radio</b>: FCC exam, voice and data. <a href="https://www.arrl.org/getting-licensed">ARRL: getting licensed</a></li>
-<li><b>MeshCore</b>: no license, text, 915 MHz. <a href="https://docs.meshcore.io/">Official docs and FAQ</a>, then <a href="meshcore/">five steps to a first message in Indiana</a></li>
+<li><b>MeshCore</b>: no license, text, 915 MHz. <a href="https://docs.meshcore.io/">Official docs and FAQ</a>, then <a href="meshcore/">where to start in Indiana</a></li>
 <li><b>Meshtastic</b>: no license, text, 915 MHz. <a href="https://meshtastic.org">Official site and docs</a></li>
 <li><b>Reticulum</b>: advanced, text and files over any link. <a href="https://reticulum.network">Official site and manual</a></li>
 </ul></div>
@@ -549,15 +547,14 @@ p { margin: 0; }
   <h2 id="rep-h">Report or ask</h2>
   <div class="rtwo">
     <div><b>Something here is wrong or missing</b><p>A setting, repeater, net, link, or project. No addresses or personal details, please.</p><a class="rbtn" href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">Open a GitHub issue</a></div>
-    <div><b>Everything else</b><p>Questions, outages, and help on the air. No GitHub account? Post site fixes here too.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Ask on the Indiana Mesh Discord</a></div>
-    <div><b>Events and meetups</b><p>Post classes, meetups, and tower days in <b class="chan">#event-discussions</b>.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Open the Indiana Mesh Discord</a><a class="rmore" href="https://support.discord.com/hc/en-us/articles/4409494125719-Scheduled-Events" target="_blank" rel="noopener">Discord's guide to adding an event</a></div>
+    <div><b>Everything else</b><p>Questions, outages, help on the air, and events: post classes, meetups, and tower days in <b class="chan">#event-discussions</b>. No GitHub account? Post site fixes here too.</p><a class="rbtn" href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Ask on the Indiana Mesh Discord</a><a class="rmore" href="https://support.discord.com/hc/en-us/articles/4409494125719-Scheduled-Events" target="_blank" rel="noopener">Discord's guide to adding an event</a></div>
   </div>
 </section>
 
 <section id="about" class="wrap about" aria-labelledby="about-h">
   <h2 id="about-h">About this site</h2>
-  <p>HOOP is the Hoosier Off-Grid Open Playbook: plays to consider, not rules, kept open for anyone to improve. It is a signpost, with quick-glance settings and links; where an official source exists, that source is the authority. It represents no network, collective, or organization: Indiana people talk on the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a>, and corrections are welcome by <a href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">issue</a>.</p>
-  <details class="ethos"><summary>The full ethos</summary><p>HOOP is the Hoosier Off-Grid Open Playbook: plays to consider, not rules, kept open for anyone to improve. Nothing on it is concluded or complete, and where the projects and groups it links to differ from it, they win. An open-source mesh belongs to everyone who builds it; respecting that means collaboration, not ownership. It does not represent any network, collective, or organization. It exists to soften the onboarding of newcomers and the landing of advanced users, and then to point them on: the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh</a> Discord is where Indiana people talk, and groups like the Central Indiana Mesh Network and NEIMesh are regional communities with their own sites. None of them run or endorse this site. The site is a signpost, not a document repository: it keeps quick-glance settings and links, and points to the projects and groups that maintain each piece. Where an official source exists (a protocol's docs, a group's own site, an agency's page), that source is the authority and this site defers to it. It is informational only and not affiliated with the FCC, the ARRL, any protocol's developers, any agency, or any repeater owner. The soft waterfall and drifting nodes behind the map headline are drawn in the browser; they are decoration, not live traffic, and a nod to the background on <a href="https://rflab.io" target="_blank" rel="noopener">rflab.io</a>. Code and settings are open on <a href="https://github.com/mutiny19/hoop" target="_blank" rel="noopener">GitHub</a>; corrections are welcome by <a href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">issue</a> or on Discord.</p></details>
+  <p>HOOP is the Hoosier Off-Grid Open Playbook: plays to consider, not rules, kept open for anyone to improve. Corrections are welcome by <a href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">issue</a>.</p>
+  <details class="ethos"><summary>The full ethos</summary><p>Nothing on it is concluded or complete, and where the projects and groups it links to differ from it, they win. An open-source mesh belongs to everyone who builds it; respecting that means collaboration, not ownership. It does not represent any network, collective, or organization. It exists to soften the onboarding of newcomers and the landing of advanced users, and then to point them on: the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh</a> Discord is where Indiana people talk, and groups like the Central Indiana Mesh Network and NEIMesh are regional communities with their own sites. None of them run or endorse this site. The site is a signpost, not a document repository: it keeps quick-glance settings and links, and points to the projects and groups that maintain each piece. Where an official source exists (a protocol's docs, a group's own site, an agency's page), that source is the authority and this site defers to it. It is informational only and not affiliated with the FCC, the ARRL, any protocol's developers, any agency, or any repeater owner. The soft waterfall and drifting nodes behind the map headline are drawn in the browser; they are decoration, not live traffic, and a nod to the background on <a href="https://rflab.io" target="_blank" rel="noopener">rflab.io</a>. Code and settings are open on <a href="https://github.com/mutiny19/hoop" target="_blank" rel="noopener">GitHub</a>; corrections are welcome by <a href="https://github.com/mutiny19/hoop/issues/new/choose" target="_blank" rel="noopener">issue</a> or on Discord.</p></details>
 </section>
 </main>
 
@@ -568,7 +565,7 @@ p { margin: 0; }
 
 <script>(function(){try{if(window.matchMedia("(min-width: 861px)").matches)["reportFold","layerFold"].forEach(function(i){var d=document.getElementById(i);if(d)d.open=true;});}catch(e){}})();</script>
 <script src="assets/nets.js?v=20261201a"></script>
-<script src="assets/home.js?v=20261211a"></script>
+<script src="assets/home.js?v=20261211b"></script>
 <script src="assets/chirps.js?v=20261111t"></script>
 <script src="assets/site.js?v=20261210a"></script>
 </body>
