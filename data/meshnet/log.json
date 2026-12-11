@@ -7,6 +7,313 @@
  "about": "One check-in per radio heard by community observers between 6:57 and 7:13 PM US Eastern on net nights. No names, callsigns or message text are stored.",
  "nets": [
   {
+   "date": "2026-12-10",
+   "day": "Thu",
+   "start": "2026-12-10T18:57:00-05:00",
+   "end": "2026-12-10T19:12:59-05:00",
+   "logged": "2026-12-11T00:22:02Z",
+   "messages": 184,
+   "sources": [
+    "https://map.okimesh.org",
+    "https://corescope.chicagolandmesh.org"
+   ],
+   "checkins": [
+    {
+     "time": "18:57",
+     "code": "KIND",
+     "place": "Indianapolis International Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.7173,
+     "lon": -86.2944,
+     "device": "T-Deck Plus",
+     "months": 2.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KMNN",
+     "place": "Marion Municipal Airport",
+     "city": "Marion",
+     "state": "OH",
+     "lat": 40.6162,
+     "lon": -83.0635,
+     "device": "Heltec Wireless Paper",
+     "months": 2.0,
+     "hops": 0,
+     "observers": 5,
+     "regions": [
+      "CMH",
+      "MNN"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KDLZ",
+     "place": "Delaware Municipal Airport",
+     "city": "Delaware",
+     "state": "OH",
+     "lat": 40.2797,
+     "lon": -83.1148,
+     "device": "Heltec Wireless Paper",
+     "months": 0.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "heltec v4",
+     "months": 2.0,
+     "hops": 1,
+     "observers": 11,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "Seed L1",
+     "months": 12.0,
+     "hops": 0,
+     "observers": 2,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "Heltec T114",
+     "months": 4.0,
+     "hops": 0,
+     "observers": 3,
+     "regions": [
+      "CVG"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "seeed T1000e",
+     "months": 0.2,
+     "hops": 0,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "MuzziWorks H2T",
+     "months": 0.5,
+     "hops": 0,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "SEEED Pro2",
+     "months": 6.0,
+     "hops": 0,
+     "observers": 7,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "seed",
+     "months": 3.0,
+     "hops": 2,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:02",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "seeed",
+     "months": 3.0,
+     "hops": 3,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:03",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "Heltec V4",
+     "months": 0.7,
+     "hops": 3,
+     "observers": 7,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:03",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "T-Deck",
+     "months": 6.0,
+     "hops": 1,
+     "observers": 7,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:03",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "L1 Pro",
+     "months": 5.0,
+     "hops": 3,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "19:04",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "tracker l1 pro",
+     "months": 4.0,
+     "hops": 0,
+     "observers": 2,
+     "regions": [
+      "CVG"
+     ]
+    },
+    {
+     "time": "19:06",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Muzi Works R1 Neo",
+     "months": 12.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "FWA"
+     ]
+    },
+    {
+     "time": "19:07",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "Heltec V4",
+     "months": 11.0,
+     "hops": 3,
+     "observers": 46,
+     "regions": [
+      "CVG",
+      "DAY",
+      "HAO",
+      "IND"
+     ]
+    },
+    {
+     "time": "19:09",
+     "code": "KLAF",
+     "place": "Purdue University Airport",
+     "city": "West Lafayette",
+     "state": "IN",
+     "lat": 40.4129,
+     "lon": -86.9394,
+     "device": "T-Deck",
+     "months": 8.0,
+     "hops": 2,
+     "observers": 2,
+     "regions": [
+      "IND",
+      "LAF"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "day": "Sun",
    "start": "2026-12-06T18:57:00-05:00",
