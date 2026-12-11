@@ -93,10 +93,26 @@ button.copy:hover { background: var(--link); color: var(--panel); }
 .invite .head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
 .invite pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: .9rem/1.45 var(--body); max-height: 22rem; overflow: auto; }
 .whyfold > h3 { margin: 22px 0 8px; } .whyfold > p { margin: 10px 0; } .whyfold > .why { margin: 6px 0; }
+.talk { margin: 14px 0 4px 1.3em; display: grid; gap: 6px; max-width: 26rem; }
+.talk .bub { justify-self: start; background: var(--panel); border: 1px solid var(--line); border-radius: 12px 12px 12px 3px; padding: 7px 12px; font-family: var(--mono); font-size: .95rem; }
+.talk .bub.me { justify-self: end; background: var(--beacon); border-color: var(--beacon); color: #16223C; border-radius: 12px 12px 3px 12px; }
+.talk .bub small { display: block; font: 600 .7rem/1.3 var(--body); letter-spacing: .04em; opacity: .75; }
+.talk figcaption { font-size: .92rem; color: var(--muted); margin-top: 2px; }
+.loop { display: flex; align-items: center; gap: 5px; margin: 2px 0 6px; }
+.loop span { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font-size: .88rem; white-space: nowrap; }
+.loop span b { display: block; font-size: .66rem; letter-spacing: .05em; white-space: nowrap; text-transform: uppercase; color: var(--signal); }
+.loop i { font-style: normal; color: var(--muted); font-size: 1.2rem; }
+.twoup { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0; }
+.twoup figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px 12px; }
+.twoup svg { display: block; width: 100%; height: auto; max-height: 190px; }
+.twoup figcaption { font-size: .92rem; color: var(--muted); margin-top: 6px; }
+.twoup figcaption b { color: var(--ink); }
+.twoup .quiet circle { fill: var(--muted); opacity: .45; }
+.twoup .on circle { fill: var(--beacon); stroke: #16223C; stroke-width: 1; }
+.twoup .hit circle { fill: var(--beacon); opacity: .7; }
+.twoup .ring circle { fill: none; stroke: var(--beacon); stroke-width: 1.5; opacity: .55; }
 .spread { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
 .mono { font-family: var(--mono); }
-.format { margin: 10px 0 12px; }
-.format code.ex { font-size: 1.15rem; padding: 8px 12px; display: inline-block; }
 .parts { margin: 0; display: grid; gap: 8px; }
 .parts > div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 12px; padding-top: 8px; border-top: 1px solid var(--line); }
 .parts dt { font-weight: 700; }
@@ -161,7 +177,7 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
     <h1>#meshnet</h1>
     <p class="lead">A radio check for the mesh: who is on, who replies, who is new. One channel, two evenings a week, ten minutes, everyone at once. <b>Nobody owns it or runs it:</b> no net control, no sign-up, and no host city. <b>Check in. See who can hear you. Answer what you hear.</b> New? A first message here is a fine first message on the mesh.</p>
     <div class="facts">
-      <div class="fact"><b>When</b><span class="clock">7:00 to 7:10 PM US Eastern</span><span class="you" id="whenYou" hidden></span><span>Sundays and Thursdays. Ten minutes, start to finish.</span><span class="utc">00:00 to 00:10 UTC Mon and Fri in winter; 23:00 to 23:10 UTC Sun and Thu in summer</span></div>
+      <div class="fact"><b>When</b><span class="clock">7:00 to 7:10 PM US Eastern</span><span class="you" id="whenYou" hidden></span><span>Sundays and Thursdays</span></div>
       <div class="fact"><b>Where</b><span>The <span class="mono">#meshnet</span> channel on MeshCore, in every region</span><span class="utc">Meshtastic: a channel named <span class="mono">meshnet</span>, default key. Not logged.</span></div>
       <div class="fact"><b>Check in with</b><span class="mono">KUMP, Heltec V3, 4 months</span>
         <dl class="bits"><div><dt class="mono">KUMP</dt><dd>An airport code near you. A big airport's three letters (<span class="mono">IND</span>) work; your closest small airfield (<span class="mono">KUMP</span>) says more. The one part that must be there. <a href="https://www.airnav.com/airports/us/IN" target="_blank" rel="noopener">Find yours</a>.</dd></div><div><dt class="mono">Heltec V3</dt><dd>The radio you're sending from. Optional.</dd></div><div><dt class="mono">4 months</dt><dd>How long you've been on MeshCore, or "new". Optional.</dd></div></dl></div>
@@ -182,14 +198,17 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
     <ol class="steps">
       <li>In the MeshCore app, add the hashtag channel <span class="mono">#meshnet</span>, all lowercase. New to MeshCore? <a href="../meshcore/">Start here</a>.
         <div class="addch"><img src="../assets/meshnet-channel-qr.svg" alt="QR code that adds the #meshnet channel in the MeshCore app" width="120" height="120"><div><a class="btn primary" href="meshcore://channel/add?name=%23meshnet&amp;secret=0c975040209531454726cc939483b36b">Add #meshnet in the app</a><p class="note">On your phone, tap the button; on a computer, scan the code with the MeshCore app.</p></div></div></li>
-      <li>Between 7:00 and 7:10 PM US Eastern, post your check-in. Testing several radios? Check in from each; every radio is logged.
-        <p class="format"><code class="ex">KUMP, Heltec V3, 4 months</code></p>
-        <p class="note" style="margin-top:12px">Start with an airport code near you. The device and months are welcome in any order, and commas help but aren't required: <span class="mono">KUMP</span>, <span class="mono">KUMP Heltec V3</span>, and <span class="mono">KUMP 4 months Heltec V3</span> all count.</p>
-      </li>
+      <li>During the ten minutes, post your check-in. Only the airport code is required; order and commas don't matter. Testing several radios? Check in from each.</li>
       <li><b>Reply "heard" to each check-in you hear</b>, with a mention or a greeting. That reply is how people learn who they can reach.</li>
-      <li>Send yours about five times across the ten minutes, so misses can be counted. Only one is logged, and more from one radio adds nothing: the test is turnout, not volume.</li>
+      <li>Send yours about five times across the ten minutes, so misses can be counted. More than that adds nothing: the test is turnout, not volume.</li>
     </ol>
-    <p class="note">Chat on <span class="mono">#meshnet</span> before, during, and after the net is welcome. Only 6:57 to 7:13 PM is logged.</p>
+    <figure class="talk" aria-label="Example: a check-in and two replies">
+      <div class="bub me"><small>You</small>KUMP, Heltec V3, 4 months</div>
+      <div class="bub"><small>A radio near KTYQ</small>heard KUMP, welcome</div>
+      <div class="bub"><small>A radio near KIND</small>heard</div>
+      <figcaption>Each "heard" is someone you can reach.</figcaption>
+    </figure>
+    <p class="note">Chat on <span class="mono">#meshnet</span> before, during, and after the net is welcome.</p>
     <p class="spread" id="quiet"><b>Quiet where you are?</b> You only hear radios your own mesh can reach, so silence means nobody near you is on yet, not that you did it wrong. The net works where it gets talked up locally: tell a neighbor, your local group's chat, or your ham or GMRS net, <a href="#share-h">share the invite</a>, or <a href="#mirror">mirror it for your area</a>. Two or three people is a net.</p>
     <p class="hold"><b>If there is severe weather or any emergency on the mesh, the net is postponed.</b> Emergency traffic always comes first.</p>
     </section>
@@ -221,49 +240,45 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
         <div id="detail"><div class="empty">Loading the check-in log…</div></div>
       </div>
     </div>
-    <p class="note">Logged automatically on Sundays and Thursdays only, from 6:57 to 7:13 PM US Eastern (the net plus three minutes each side); nothing outside that window is recorded. Each net shows up here after it ends, usually within a few hours; during the net, the channel itself is the live view. The log reads the <span class="mono">#meshnet</span> messages community observers upload to <a href="https://map.okimesh.org" target="_blank" rel="noopener">OKI Mesh's CoreScope</a> and <a href="https://corescope.chicagolandmesh.org" target="_blank" rel="noopener">Chicagoland Mesh's CoreScope</a>, one check-in per radio. No names or callsigns are kept. A check-in shows here only if an observer heard it, so <a href="../live/">more observers</a> means a fuller map. Meshtastic check-ins are not logged.</p>
+    <p class="note">Logged from 6:57 to 7:13 PM US Eastern on net nights, and nothing outside that window. Each net shows up here after it ends; during the net, the channel is the live view. The log reads the <span class="mono">#meshnet</span> messages community observers upload to <a href="https://map.okimesh.org" target="_blank" rel="noopener">OKI Mesh's CoreScope</a> and <a href="https://corescope.chicagolandmesh.org" target="_blank" rel="noopener">Chicagoland Mesh's CoreScope</a>, one check-in per radio, with no names or callsigns. A check-in shows only if an observer heard it, so <a href="../live/">more observers</a> means a fuller map. Meshtastic check-ins are not logged.</p>
   </section>
 
   <section aria-labelledby="why-h">
     <details class="fold big whyfold"><summary><h2 id="why-h">Why check in, and where the time came from</h2></summary>
-    <p>#meshnet is a radio check for the mesh, modeled on the weekly nets that ARES, weather spotters, and emergency management groups run. The purpose is the roll call: who is on, who replies, who is new, and who needs help with settings or something bigger. You learn who your reliable people are before the day you need them. A net is also practice: when to send, how to reply, and how to keep it short on a shared channel.</p>
+    <p>#meshnet is modeled on the weekly nets that ARES, weather spotters, and emergency management groups run. The purpose is the roll call: you learn who your reliable people are before the day you need them, and who needs help with settings or something bigger. It is also practice at sharing a channel: when to send, how to reply, and how to keep it short.</p>
     <ul class="why">
-      <li><b>Who and where can I reliably reach?</b> Check in, see who replies "heard," and you have your answer.</li>
-      <li><b>Who else is out there?</b> It is a set time when everyone is on, and a reason to say hello and welcome newcomers.</li>
-      <li><b>Where is the mesh thin, and did the fix work?</b> Twice a week gives a loop: find it Thursday, fix it by Sunday, confirm the fix.</li>
+      <li><b>Who and where can I reliably reach?</b> Check in and see who replies "heard."</li>
+      <li><b>Who else is out there?</b> It is a set time when everyone is on, and a reason to welcome newcomers.</li>
+      <li><b>Where is the mesh thin, and did the fix work?</b> Twice a week makes a loop:</li>
     </ul>
+    <div class="loop" role="img" aria-label="Thursday: find it. By Sunday: fix it. Sunday: confirm the fix. Then around again."><span><b>Thursday</b>find it</span><i>→</i><span><b>By Sunday</b>fix it</span><i>→</i><span><b>Sunday</b>confirm it</span><i>↺</i></div>
     <h3>What a mesh radio adds to a net</h3>
     <ul class="why">
       <li>The airport code says where you are without saying where you live.</li>
       <li>You can check in from a suspected dead zone and find out.</li>
       <li>You can move or add a repeater and see what changed.</li>
-      <li>Sending about five times makes misses countable.</li>
       <li>Ten minutes, everyone at once, rehearses how an activation goes.</li>
     </ul>
-    <h3>Turnout, not volume</h3>
-    <p>A busy mesh is one or two radios sending a lot. A loaded mesh is everyone sending a little, from everywhere, at once. Busy costs airtime and only tests those two locations. Loaded is what exposes collisions, repeaters running out of airtime, and corners that cannot get out. One bot cannot do that. People can. The more places that check in, the more it shows.</p>
-    <p class="note">A typical net so far is under 50 stations, which is a quiet evening for a mesh, so the net does not stress it. What the shared time gives is one snapshot of everyone, comparable from net to net. The log here counts check-ins by airport and never names a station, so it cannot tell one person how far they were heard; the replies on the channel do that.</p>
-    <p class="note">Nobody here created or owns #meshnet. Its days and time are an average of nets that already run across the country, including well-attended ham and GMRS nets, so a mesh radio is one more to check on an evening people are already on the air.</p>
+    <p class="note">The days and time are an average of nets that already run across the country, including well-attended ham and GMRS nets, so a mesh radio is one more to check on an evening people are already on the air. The log counts check-ins by airport and never names a station, so it cannot tell one person how far they were heard; the replies on the channel do that.</p>
     </details>
   </section>
 
   <section aria-labelledby="bots-h" id="bots">
     <details class="fold big whyfold"><summary><h2 id="bots-h">Why not just load it with bots?</h2></summary>
-    <p>A fair question, and it was tried. For one net, a second channel, #meshnetload, carried numbered bot traffic alongside the check-ins. It showed little:</p>
-    <ul class="why">
-      <li>A bot sends from one spot, so it tests that spot and the repeaters near it, not the mesh.</li>
-      <li>Volume from one radio costs everyone airtime without showing where the mesh is thin.</li>
-      <li>The same goes for one person sending dozens of messages alone.</li>
-    </ul>
-    <p>What a bot cannot fake is many places sending a little at the same moment, and that takes people. The format and ground rules are kept as a record: <a href="../meshnetload/">the #meshnetload attempt</a>.</p>
+    <p>A busy mesh is one or two radios sending a lot. A loaded mesh is everyone sending a little, from everywhere, at once.</p>
+    <div class="twoup">
+      <figure><svg viewBox="0 0 260 150" role="img" aria-label="Busy: one radio sending many messages reaches only the repeaters near it"><g class="quiet"><circle cx="40" cy="38" r="5"/><circle cx="98" cy="24" r="5"/><circle cx="212" cy="30" r="5"/><circle cx="232" cy="84" r="5"/><circle cx="190" cy="124" r="5"/><circle cx="34" cy="112" r="5"/><circle cx="150" cy="52" r="5"/></g><g class="ring"><circle cx="92" cy="86" r="16"/><circle cx="92" cy="86" r="30"/><circle cx="92" cy="86" r="44"/><circle cx="92" cy="86" r="58"/></g><g class="on"><circle cx="92" cy="86" r="7"/></g><g class="hit"><circle cx="126" cy="104" r="5"/><circle cx="64" cy="58" r="5"/></g></svg><figcaption><b>Busy.</b> One radio, many messages. It costs airtime and tests one spot.</figcaption></figure>
+      <figure><svg viewBox="0 0 260 150" role="img" aria-label="Loaded: every radio sending one message at the same moment, across the whole mesh"><g class="ring"><circle cx="40" cy="38" r="15"/><circle cx="98" cy="24" r="15"/><circle cx="212" cy="30" r="15"/><circle cx="232" cy="84" r="15"/><circle cx="190" cy="124" r="15"/><circle cx="34" cy="112" r="15"/><circle cx="150" cy="52" r="15"/><circle cx="92" cy="86" r="15"/><circle cx="126" cy="104" r="15"/><circle cx="64" cy="58" r="15"/></g><g class="on"><circle cx="40" cy="38" r="5"/><circle cx="98" cy="24" r="5"/><circle cx="212" cy="30" r="5"/><circle cx="232" cy="84" r="5"/><circle cx="190" cy="124" r="5"/><circle cx="34" cy="112" r="5"/><circle cx="150" cy="52" r="5"/><circle cx="92" cy="86" r="5"/><circle cx="126" cy="104" r="5"/><circle cx="64" cy="58" r="5"/></g></svg><figcaption><b>Loaded.</b> Every radio, one message, at once. It shows collisions, repeaters out of airtime, and corners that cannot get out.</figcaption></figure>
+    </div>
+    <p>Bots were tried. For one net, a second channel, #meshnetload, carried numbered bot traffic alongside the check-ins, and it showed little: a bot, or one person sending dozens of messages alone, only makes the mesh busy. Loading it takes people in many places. The format and ground rules are kept as a record: <a href="../meshnetload/">the #meshnetload attempt</a>.</p>
+    <p class="note">A typical net so far is under 50 stations, a quiet evening for a mesh, so the net does not stress it either. What the shared time gives is one snapshot of everyone, comparable from net to net.</p>
     </details>
   </section>
 
 
   <section aria-labelledby="share-h">
     <details class="fold big"><summary><h2 id="share-h">Share the invite</h2></summary>
-    <p>What has worked for others is spreading the word where ham, GMRS, and off-grid people already are: Facebook groups, on-air nets, Discords, and club email lists. It also helps to reach out to the web admins and regional coordinators of the sites you frequent on this topic.</p>
-    <p>The goal is to get you connected before the mesh is most needed, and to explore and experiment with the technology.</p>
+    <p>What has worked for others is spreading the word where ham, GMRS, and off-grid people already are: Facebook groups, on-air nets, Discords, and club email lists. </p>
     <p>The image and the text each stand on their own, so use either or both.</p>
     <div class="share">
       <figure><a href="../assets/meshnet-invite.png" download="meshnet-invite.png"><img src="../assets/meshnet-invite.png?v=6" alt="#meshnet invite: Sundays and Thursdays, 7:00 to 7:10 PM US Eastern, with times for other North American zones and UTC, on the #meshnet MeshCore hashtag channel. Post an airport code near you, then device and how long on the mesh; reply heard to each check-in you hear." width="1080" height="1350" loading="lazy"></a><figcaption><a href="../assets/meshnet-invite.png" download="meshnet-invite.png">Download</a> · every time zone</figcaption></figure>
@@ -424,8 +439,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
       return "<tr><td class=\"mono\">" + clock(x.time) + "</td><td><span class=\"mono\">" + esc(x.code) + "</span>" + (x.place ? "<br><small style=\"color:var(--muted)\">" + esc(x.city || x.place) + ", " + esc(x.state) + "</small>" : "") +
         "</td><td>" + esc(x.device) + "</td><td class=\"mono\">" + months(x.months) + "</td><td class=\"mono\">" + x.hops + "</td><td class=\"mono\">" + x.observers + "</td></tr>";
     }).join("");
-    var wide = false; try { wide = window.matchMedia("(min-width: 821px)").matches; } catch (e) {}
-    detail.innerHTML = live + head + "<details class=\"fold\"" + (wide ? " open" : "") + "><summary>Show all " + c.length + " check-ins</summary><div class=\"tablewrap\" style=\"margin-top:12px\" tabindex=\"0\" role=\"region\" aria-label=\"All check-ins\"><table><thead><tr><th>Time</th><th>Airport</th><th>Device</th><th>On mesh</th><th title=\"Repeater hops when first heard\">Hops</th><th title=\"How many observers heard it\">Heard by</th></tr></thead><tbody>" +
+    detail.innerHTML = live + head + "<details class=\"fold\"><summary>Show all " + c.length + " check-ins</summary><div class=\"tablewrap\" style=\"margin-top:12px\" tabindex=\"0\" role=\"region\" aria-label=\"All check-ins\"><table><thead><tr><th>Time</th><th>Airport</th><th>Device</th><th>On mesh</th><th title=\"Repeater hops when first heard\">Hops</th><th title=\"How many observers heard it\">Heard by</th></tr></thead><tbody>" +
       rows + "</tbody></table></div><p class=\"note\" style=\"margin-top:8px\">Hops: repeaters between the sender and the first observer that heard it. Heard by: how many observers caught it.</p></details>";
   }
 
