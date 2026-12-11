@@ -53,6 +53,19 @@ def main():
             for s in names:
                 if s.lower() in low:
                     hits.append((path, n, "name", s))
+    # Commit authors and committers are published too. A pull request merged on github.com is authored by
+    # whoever pressed the button, under their own account name: list those so they are seen.
+    ok = {"HOOP", "Indiana Mesh", "github-actions[bot]", "GitHub", "Claude"}
+    try:
+        log = subprocess.run(["git", "log", "--format=%h\t%an\t%cn\t%s"], capture_output=True, text=True, check=True).stdout
+    except Exception:
+        log = ""
+    for row in log.split("\n"):
+        if row.count("\t") < 3:
+            continue
+        h, an, cn, subj = row.split("\t", 3)
+        if an not in ok or cn not in ok:
+            print("history  %s  author %r, committer %r  %s" % (h, an, cn, subj[:60]))
     for h in hits:
         print("%s:%d  %s  %s" % h)
     print("%d hit(s)" % len(hits))

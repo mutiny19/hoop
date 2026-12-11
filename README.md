@@ -7,7 +7,7 @@ Live site: <https://mutiny19.github.io/hoop/>
 HOOP gathers the settings people in Indiana use and the nets, maps, and projects around them, and links each one to its source. It covers MeshCore, Meshtastic, GMRS, ham radio, and Reticulum.
 
 - It represents no network, collective, or organization. Indiana people talk on the [Indiana Mesh Discord](https://discord.gg/2uwyceSF37), which does not run or endorse this site.
-- It decides nothing. Each radio preset is its maker's own, and the site follows it. For MeshCore that is the US preset, unmodified; the one Indiana convention on top of it is a 2-byte path hash.
+- It decides nothing. Each radio preset is its maker's own, and the site follows it. For MeshCore that is the US preset, unmodified; most Indiana repeaters run a 2-byte path hash, and a reader matches the repeaters near them.
 - It is not a document repository. Where an official source exists, that source is the authority and the site links to it.
 - Work in progress: plays to consider, not rules.
 
@@ -15,15 +15,17 @@ HOOP gathers the settings people in Indiana use and the nets, maps, and projects
 
 | Path | What |
 |---|---|
-| [`index.html`](index.html) | Home: a card per radio system (a link to the official guide, then the settings used in Indiana), and one statewide map with MeshCore repeaters, National Weather Service alerts, nets with their rough reach, and a ducting estimate |
-| [`meshcore/`](meshcore/) | Five steps from a new radio to a first message, each linking to MeshCore's own instructions, plus nearby groups |
-| [`meshnet/`](meshnet/) | #meshnet, a MeshCore check-in on the same channel, days, and time everywhere; Indiana's check-in log; how another area can mirror it |
+| [`index.html`](index.html) | Home: one statewide map with a ducting estimate, MeshCore repeaters, nets with their rough reach, and National Weather Service alerts, then a card per radio system (a link to the official guide, then the settings used in Indiana) |
+| [`meshcore/`](meshcore/) | Where to start with MeshCore in Indiana: links to Indiana Mesh Alliance's walkthroughs and MeshCore's own tools, a short glossary, and the nearby groups |
+| [`meshnet/`](meshnet/) | #meshnet, a radio check for the mesh: a MeshCore check-in on the same channel, days, and time everywhere; Indiana's check-in log; how another area can mirror it, with a blank invite to make its own |
 | [`channels/`](channels/) | Every net by day, and a listen-only channel list builder for CHIRP |
 | [`live/`](live/) | Where to watch live MeshCore traffic, and how to run an observer |
 | [`projects/`](projects/) | Off-grid projects made or used in Indiana, in each project's own words |
 | [`gifts/`](gifts/) | Seasonal gift guide: starter kits by budget, one example per kind of gear |
 | [`emergency/`](emergency/) | For agencies: how emergency groups use off-grid mesh, with citations. Written October 2026 and not kept current |
 | [`advanced/`](advanced/), [`picker/`](picker/) | Hidden (unlinked, noindex): region-tag proposals for repeater owners, kept for when the community wants them |
+| [`meshnetload/`](meshnetload/) | A record of a load-bot attempt that showed little; noindex, and linked only from the #meshnet page's "Why not just load it with bots?" |
+| [`resources/`](resources/) | Printables: the two-sided MeshCore handout and a net card |
 | [`data/`](data/) | Everything the pages show, as JSON: the repeater inventory, nets, channels, settings, projects, check-in log, and reference data |
 | [`tools/`](tools/) | The scripts the scheduled jobs run, and the checks to run before a commit |
 | [`assets/`](assets/) | Shared styles, scripts, fonts, and images |

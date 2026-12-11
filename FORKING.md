@@ -60,7 +60,7 @@ page and its workflow together.
 | Projects | `data/projects.json`, `assets/projects/` | start with an empty `projects` list; the issue form and workflow work unchanged |
 | Gift guide | `data/gifts.json` | prices go stale; re-check them or drop the page |
 | Outside pages the site points to | `data/sources.json` | the weekly source watch reads this list |
-| Nearby groups | the table and state cells on `meshcore/index.html` | each group's own site and words |
+| Nearby groups | the table on `meshcore/index.html` | each group's own site and words |
 
 ### Things that are about Indiana only
 
@@ -86,8 +86,8 @@ organization can run it for its own area, announce it under its own name, and ad
 
 **Keep the same:** the channel (`#meshnet`), the days (Sundays and Thursdays), the time (7:00 to 7:10 PM
 US Eastern, for every region), the check-in format (airport code first, then device and months), and the
-postponement for severe weather or emergencies. The shared time is the point: every region tests the whole
-mesh in the same ten minutes.
+postponement for severe weather or emergencies. The shared time is the point: a set time when everyone is on, and one
+snapshot of everyone, comparable from net to net.
 
 **Make it yours:** your page, name, and welcome; your own log, map, and stats; your airport finder and
 invite art; where you announce it; extra tools on top.
@@ -104,7 +104,7 @@ If you also want a log for your area, copy these:
 | Airports check-ins are placed at | `tools/meshnet_airports.json` | your states' public-use airports from OurAirports' open data, same fields; leave out codes with digits so nobody is placed on a private strip |
 | When it runs | `.github/workflows/meshnet.yml` | nothing, unless you move the time; GitHub starts scheduled runs late, so the script looks back 30 hours |
 | The page and map | `meshnet/index.html` | the map outline and projection, the airport-finder link, and the wording about your area |
-| Invite image | `assets/meshnet-invite.png` | edit `tools/meshnet_invite.html`, then `node tools/meshnet_invite.js` redraws it |
+| Invite image | `assets/meshnet-invite.png` | for a quick start, `assets/meshnet-invite-kit.png` has no web address and an empty square for your own QR code; to change the wording, edit `tools/meshnet_invite.html`, then `node tools/meshnet_invite.js` redraws both |
 | The log | `data/meshnet/log.json` | start it empty: `{"nets": []}` |
 
 Do not change `TZ`, `START`, or `MINUTES` at the top of `meshnet_log.py` unless every group moves
