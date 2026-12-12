@@ -33,7 +33,7 @@
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://api.weather.gov" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=20261212a">
+<link rel="stylesheet" href="assets/site.css?v=20261212b">
 <style>
 /* Home: dark map band (map + alerts, dashboard view), then settings accordion, report, support. Built from the
    front-page design (design/front-page.dc.html); simulated parts replaced by live feeds or empty states. */
@@ -57,17 +57,20 @@ p { margin: 0; }
 .hero { position: relative; padding-bottom: 14px; }
 .hero > :not(.bg-stage) { position: relative; z-index: 1; }
 .hero .layers { margin-bottom: 0; }
-.bg-stage { position: absolute; top: -28px; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); z-index: 0; pointer-events: none;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 75%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0, #000 75%, transparent 100%); }
+.heroband { position: relative; background: var(--map-bg); overflow: hidden; }
+.heroband > .band { background: none; overflow: visible; z-index: 1; }
+.bg-stage { position: absolute; top: 0; left: 0; width: 100%; height: min(620px, 100%); z-index: 0; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, rgba(0,0,0,.75) 14%, rgba(0,0,0,.3) 55%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0, rgba(0,0,0,.75) 14%, rgba(0,0,0,.3) 55%, transparent 100%); }
+html.dash .bg-stage { display: none; }
 .bg-chirps, .bg-mesh { position: absolute; inset: 0; width: 100%; height: 100%; }
 .bg-chirps { opacity: .5; image-rendering: pixelated; }
 .bg-mesh { opacity: .9; }
 :root[data-bg="off"] .bg-stage { display: none; }
 .band > .wrap { position: relative; z-index: 1; }
 .band .wrap { padding-block: 10px 40px; }
-.band-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 6px; }
-.band h1 { font-size: clamp(30px, 4.4vw, 40px); font-weight: 800; }
-.band .sub { margin-top: 6px; color: var(--map-muted); font-size: 16px; max-width: 80ch; } .band .sub a { color: #FFD566; font-weight: 600; }
+.band-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px; margin-bottom: 4px; }
+.band h1 { font-size: clamp(26px, 3.6vw, 34px); font-weight: 800; }
+.band .sub { margin: 0; color: var(--map-muted); font-size: 15px; } .band .sub a { color: #FFD566; font-weight: 600; }
 .layers { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .layer { font: 600 14px/1 var(--body); border-radius: 999px; padding: 10px 16px; min-height: 44px; cursor: pointer; background: transparent; color: var(--map-fg); border: 2px solid #4F5A70; }
 .layer[aria-pressed="true"] { background: var(--beacon); color: #16223C; border-color: var(--beacon); }
@@ -94,7 +97,7 @@ p { margin: 0; }
 .fsbtn { position: absolute; top: 8px; right: 8px; z-index: 3; font: 600 13px/1 var(--body); color: var(--map-fg); background: rgba(13,19,32,.78); border: 1px solid var(--map-line); border-radius: 6px; padding: 8px 10px; cursor: pointer; }
 .fsbtn:hover, .fsbtn:focus-visible { border-color: #FFD566; }
 /* Dashboard view (?dash): the map and its panel fill the window; everything else steps aside. */
-html.dash .site-head, html.dash .site-notice, html.dash .nextnet, html.dash .intro-band, html.dash main > :not(#map), html.dash .site-foot, html.dash .rung { display: none !important; }
+html.dash .site-head, html.dash .site-notice, html.dash .nextnet, html.dash .intro-band, html.dash main > :not(.heroband), html.dash .site-foot, html.dash .rung { display: none !important; }
 html.dash body { background: var(--map-bg); }
 html.dash #map .wrap { max-width: none; padding: 8px; }
 html.dash .mapgrid { height: calc(100dvh - 16px); grid-template-columns: minmax(0, 1fr) minmax(300px, 360px); }
@@ -276,7 +279,7 @@ html.dash .layerbar .lb { display: none; }
 .county .w { color: var(--muted); font-size: 14px; }
 .county .p { grid-column: 2; grid-row: 1 / span 2; text-align: right; font: 400 13.5px/1.5 var(--body); }
 .county .p em { font-style: normal; color: var(--signal); display: block; }
-.intro-band .wrap { padding-block: 18px 6px; }
+.intro-band .wrap { padding-block: 12px 2px; }
 .intro-band .hero { padding-bottom: 0; }
 .settings.wrap, section.settings { padding-top: 28px; }
 @media (max-width: 700px) {
@@ -386,21 +389,21 @@ html.dash .layerbar .lb { display: none; }
 </div></header>
 <div class="site-notice" role="region" aria-label="Notice"><div class="bar"><b>For consideration only.</b> A signpost, not the authority: where an official source exists, it wins. <a href="#about">About this site</a></div></div>
 
+<main>
+<div class="heroband">
+<div class="bg-stage" aria-hidden="true"><canvas id="bgChirps" class="bg-chirps"></canvas><canvas id="bgMesh" class="bg-mesh"></canvas></div>
 <section class="band intro-band" aria-label="Introduction">
   <div class="wrap">
     <div class="hero">
-    <div class="bg-stage" aria-hidden="true"><canvas id="bgChirps" class="bg-chirps"></canvas><canvas id="bgMesh" class="bg-mesh"></canvas></div>
     <div class="band-top">
       <div id="hero">
         <h1>Off-grid Indiana, on one map</h1>
-        <p class="sub"><strong>A signpost for Indiana off-grid radio. Not an authority.</strong> <a href="#protocols">Getting on the air? Pick a radio system</a>.</p>
-      </div>
+        </div>
+      <p class="sub"><strong>A signpost for Indiana off-grid radio. Not an authority.</strong> <a href="#protocols">Getting on the air? Pick a radio system</a>.</p>
     </div>
     </div>
   </div>
 </section>
-
-<main>
 <section id="map" class="band" aria-label="Statewide map">
   <div class="wrap">
     <div class="mapgrid">
@@ -485,6 +488,7 @@ html.dash .layerbar .lb { display: none; }
 
   </div>
 </section>
+</div>
 
 <section id="protocols" class="wrap settings" aria-labelledby="set-h">
   <div class="sec-head">
@@ -578,7 +582,7 @@ html.dash .layerbar .lb { display: none; }
 <script>(function(){try{if(window.matchMedia("(min-width: 861px)").matches)["reportFold","layerFold"].forEach(function(i){var d=document.getElementById(i);if(d)d.open=true;});}catch(e){}})();</script>
 <script src="assets/nets.js?v=20261201a"></script>
 <script src="assets/home.js?v=20261212a"></script>
-<script src="assets/chirps.js?v=20261212a"></script>
+<script src="assets/chirps.js?v=20261212b"></script>
 <script src="assets/site.js?v=20261212a"></script>
 </body>
 </html>
