@@ -39,7 +39,7 @@
     function fit() {
       var r = wfCanvas.getBoundingClientRect(); W = Math.round(r.width); H = Math.round(r.height);
       DW = wfCanvas.width = Math.floor(W * DPR); DH = wfCanvas.height = Math.floor(H * DPR); DROW = Math.max(1, Math.round(ROW * DPR)); ctx.setTransform(1, 0, 0, 1, 0, 0);
-      N = Math.ceil(W / BIN); floor = new Float32Array(N); vals = new Float32Array(N); buf = ctx.createImageData(DW, 1);
+      N = Math.ceil(W / BIN); floor = new Float32Array(N); vals = new Float32Array(N); buf = DW ? ctx.createImageData(DW, 1) : null;   // no width while the band is hidden (the dashboard view)
       for (var i = 0; i < N; i++) floor[i] = Math.random();
     }
     function seed() {
@@ -83,7 +83,8 @@
     function shift() { ctx.drawImage(wfCanvas, 0, 0, DW, DH, 0, DROW, DW, DH); }
     function prefill() { for (var y = 0; y < DH; y += DROW) { shift(); row(); } }
     function frame(now) {
-      if (!hidden && !off()) {
+      if (!buf || !DH) fit();   // no size while the band is hidden (the dashboard view): look again each frame
+      if (!hidden && !off() && buf && DH) {
         var dt = last ? Math.min(0.1, (now - last) / 1000) : 0; last = now; acc += dt * SPEED;
         while (acc >= 1) { shift(); row(); acc -= 1; }
       } else last = 0;

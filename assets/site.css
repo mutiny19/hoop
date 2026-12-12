@@ -38,10 +38,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 code { font-family: var(--mono); font-size: .9em; }
 
 .site-head { background: var(--ink); color: var(--ink-fg); }
-.site-head .bar { max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.site-head .bar { max-width: 1240px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
 .site-head a { color: var(--ink-fg); text-decoration: none; }
 .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 19px; }
-.brand-mark { height: 50px; width: auto; display: block; }
+.brand-mark { height: 38px; width: auto; display: block; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.05; letter-spacing: .04em; }
 .brand-text small { font-weight: 500; font-size: 11px; letter-spacing: .02em; opacity: .8; }
 .brand-mark-sm { display: none; }
@@ -95,6 +95,12 @@ a[href^="http"]:where(:not(.btn, .card, .brand, .cta, .go, .layer, .links a, .si
   .nav-more { display: none; order: 9; width: 100%; flex-wrap: wrap; gap: 14px 18px; padding: 6px 0 2px; }
   .nav-more.open { display: flex; }
   .nav-more a:not(.main), .nav-more a.main { display: inline; }
+  /* Phones: one row, the mark and a Menu button. The start button and the two toggles sit inside the open menu. */
+  .site-nav { display: contents; }
+  .nav-menu { margin-left: auto; }
+  .site-nav > .go, .site-nav > .theme-toggle { display: none; }
+  .site-nav.menu-open > .go { display: inline-flex; order: 10; }
+  .site-nav.menu-open > .theme-toggle { display: inline-flex; order: 11; }
 }
 
 /* Slim "Next #meshnet" bar under the site notice (written by assets/site.js) */

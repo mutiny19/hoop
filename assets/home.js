@@ -290,6 +290,22 @@
     });
   })();
 
+  /* ---------- dashboard view: the map and its panel fill the window (address: ?dash) ---------- */
+  (function () {
+    var btn = document.getElementById("dashBtn"), root = document.documentElement;
+    if (!btn) return;
+    function sync() { var on = root.classList.contains("dash"); btn.textContent = on ? "Exit full screen" : "Full screen"; btn.setAttribute("aria-pressed", String(on)); }
+    function set(on) {
+      root.classList.toggle("dash", on); sync();
+      try { history.replaceState(null, "", on ? "?dash" : location.pathname); } catch (e) {}
+      if (!on) { var m = document.getElementById("map"); if (m) m.scrollIntoView(); } else window.scrollTo(0, 0);
+    }
+    btn.addEventListener("click", function () { set(!root.classList.contains("dash")); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && root.classList.contains("dash")) set(false); });
+    setInterval(function () { if (root.classList.contains("dash") && navigator.onLine !== false) location.reload(); }, 60 * 60 * 1000);   // a screen left open picks up the hour's ducting read and the night's repeater list
+    sync();
+  })();
+
   /* ---------- layers ---------- */
   document.querySelectorAll(".layer[data-layer]").forEach(function (b) {
     b.addEventListener("click", function () {

@@ -1,7 +1,7 @@
 /* Shared behaviour for every page: nav menu, theme button, background toggle, and Copy buttons that carry data-copy="<id>". */
 (function () {
   var m = document.getElementById("navMenu"), more = document.getElementById("navMore");
-  if (m) m.addEventListener("click", function () { var open = m.getAttribute("aria-expanded") === "true"; m.setAttribute("aria-expanded", String(!open)); more.classList.toggle("open", !open); });
+  if (m) m.addEventListener("click", function () { var open = m.getAttribute("aria-expanded") === "true"; m.setAttribute("aria-expanded", String(!open)); more.classList.toggle("open", !open); m.parentNode.classList.toggle("menu-open", !open); });
 })();
 (function () {
   var b = document.getElementById("themeBtn"), root = document.documentElement;
