@@ -30,6 +30,7 @@ BUDGETS = {
     "channels/index.html": 636,
     "projects/index.html": 416,
     "gifts/index.html": 206,
+    "dash/index.html": 20,   # only a link: the page sends people on to the dashboard view
     "emergency/index.html": None,   # a long-form article, on purpose
     "advanced/index.html": None,    # hidden: unlinked and noindex
     "picker/index.html": None,      # hidden: unlinked and noindex
