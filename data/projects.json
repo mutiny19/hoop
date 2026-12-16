@@ -10,13 +10,25 @@
  ],
  "projects": [
   {
+   "url": "https://chatters.io/",
+   "kind": "site",
+   "name": "Blackout Comms",
+   "title": "Blackout Comms",
+   "description": "Your own private off-grid texting & tracking network.",
+   "license": null,
+   "archived": false,
+   "category": "Mesh firmware",
+   "indiana": "made",
+   "added": "2026-12-08"
+  },
+  {
    "url": "https://github.com/meshcore-dev/MeshCore",
    "category": "Mesh firmware",
    "indiana": "used",
    "name": "MeshCore",
    "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
    "license": "MIT",
-   "updated": "2026-12-08",
+   "updated": "2026-12-15",
    "archived": false,
    "image": "assets/projects/meshcore.webp"
   },
@@ -28,7 +40,7 @@
    "name": "firmware",
    "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
    "license": "GPL-3.0",
-   "updated": "2026-12-08",
+   "updated": "2026-12-16",
    "archived": false
   },
   {
@@ -36,7 +48,7 @@
    "name": "meshcore-firmware",
    "description": "A MeshCore fork with deep diagnostics and field reliability: crash-survival logging, boot and low-voltage protection, and MQTT mesh-observation publishing. Companion, observer and repeater roles on Heltec, RAK, XIAO, SenseCAP and RadioCore…",
    "license": "MIT",
-   "updated": "2026-12-08",
+   "updated": "2026-12-16",
    "archived": false,
    "title": "Offband",
    "category": "Mesh firmware",
@@ -71,7 +83,7 @@
    "name": "meshcore-client",
    "description": "Offband MeshCore: an open-source client for MeshCore LoRa mesh radios. Direct and channel chat, contact and repeater management, a live node map, and on-device message translation, over Bluetooth LE, USB serial or TCP. Android, Windows…",
    "license": "MIT",
-   "updated": "2026-12-08",
+   "updated": "2026-12-15",
    "archived": false,
    "title": "Offband MeshCore",
    "category": "Mesh apps and tools",
@@ -84,7 +96,7 @@
    "name": "porchlight-openhop-plugin",
    "description": "Porchlight: an openHop plugin that leaves the porch light on in #porchlight for anyone new to MeshCore",
    "license": "GPL-3.0",
-   "updated": "2026-12-02",
+   "updated": "2026-12-14",
    "archived": false,
    "category": "Mesh apps and tools",
    "indiana": "made",
@@ -106,6 +118,28 @@
    "image": "assets/projects/birdhouse-drz.webp"
   },
   {
+   "url": "https://www.printables.com/model/1400710-heltec-vision-master-e290-enclosure-for-blackout-c",
+   "name": "Heltec Vision Master e290 Enclosure for Blackout Comms",
+   "description": "",
+   "license": null,
+   "updated": "",
+   "archived": false,
+   "category": "Enclosures and 3D prints",
+   "indiana": "made",
+   "added": "2026-12-08"
+  },
+  {
+   "url": "https://www.printables.com/model/1417431-t-deck-encrypted-off-grid-text-tracker-for-blackou",
+   "name": "T-Deck Encrypted Off-Grid Text & Tracker for Blackout Comms",
+   "description": "",
+   "license": null,
+   "updated": "",
+   "archived": false,
+   "category": "Enclosures and 3D prints",
+   "indiana": "made",
+   "added": "2026-12-08"
+  },
+  {
    "url": "https://github.com/kk7ds/chirp",
    "category": "Ham and GMRS tools",
    "indiana": "used",
@@ -113,7 +147,7 @@
    "name": "chirp",
    "description": "Official git repo for the CHIRP project",
    "license": "GPL-3.0",
-   "updated": "2026-12-07",
+   "updated": "2026-12-15",
    "archived": false,
    "image": "assets/projects/chirp.webp"
   },
@@ -138,7 +172,7 @@
    "name": "CoreScope",
    "description": "MeshCore mesh network analyzer — live packet visualization, VCR replay, channel decryption, node health, analytics",
    "license": "GPL-3.0",
-   "updated": "2026-12-07",
+   "updated": "2026-12-15",
    "archived": false,
    "added": "2026-11-17",
    "image": "assets/projects/corescope.webp"
@@ -162,44 +196,10 @@
    "name": "CoreScope",
    "description": "MeshCore mesh network analyzer — live packet visualization, VCR replay, channel decryption, node health, analytics",
    "license": "GPL-3.0",
-   "updated": "2026-12-07",
+   "updated": "2026-12-16",
    "archived": false,
    "image": "assets/projects/corescope.webp",
    "title": "OKI Mesh CoreScope"
-  },
-  {
-   "url": "https://chatters.io/",
-   "kind": "site",
-   "name": "Blackout Comms",
-   "title": "Blackout Comms",
-   "description": "Your own private off-grid texting & tracking network.",
-   "license": null,
-   "archived": false,
-   "category": "Mesh firmware",
-   "indiana": "made",
-   "added": "2026-12-08"
-  },
-  {
-   "url": "https://www.printables.com/model/1417431-t-deck-encrypted-off-grid-text-tracker-for-blackou",
-   "name": "T-Deck Encrypted Off-Grid Text & Tracker for Blackout Comms",
-   "description": "",
-   "license": null,
-   "updated": "",
-   "archived": false,
-   "category": "Enclosures and 3D prints",
-   "indiana": "made",
-   "added": "2026-12-08"
-  },
-  {
-   "url": "https://www.printables.com/model/1400710-heltec-vision-master-e290-enclosure-for-blackout-c",
-   "name": "Heltec Vision Master e290 Enclosure for Blackout Comms",
-   "description": "",
-   "license": null,
-   "updated": "",
-   "archived": false,
-   "category": "Enclosures and 3D prints",
-   "indiana": "made",
-   "added": "2026-12-08"
   }
  ]
 }
