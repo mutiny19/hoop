@@ -3,10 +3,10 @@
  "source_url": "https://indianahamradio.com/nets/schedule/",
  "data_url": "https://indianahamradio.com/data/nets.json",
  "terms": "Published for reuse by its maintainers. Corrections to these nets go to them.",
- "source_generated": "2026-12-07",
- "fetched": "2026-12-08",
+ "source_generated": "2026-12-15",
+ "fetched": "2026-12-16",
  "note": "Times are US Eastern (Central-time nets are converted). Written by tools/update_ham_nets.py; do not edit by hand.",
- "unscheduled": 54,
+ "unscheduled": 53,
  "weekly": [
   {
    "time": "18:30",
@@ -50,6 +50,16 @@
   },
   {
    "time": "20:00",
+   "name": "ARES Net",
+   "freq": "145.450",
+   "access": "PL 107.2",
+   "type": "Ham",
+   "county": "Pike",
+   "link": "https://k9mrt.com/calendar/2026/december",
+   "day": "Sun"
+  },
+  {
+   "time": "20:00",
    "name": "ECI 6 Meter Phone Net",
    "freq": "50.140",
    "access": "SSB",
@@ -65,7 +75,7 @@
    "access": "PL 110.9",
    "type": "Ham",
    "county": "Madison",
-   "link": "http://andersonrepeater.club/",
+   "link": "https://w9vcf.org/calendar",
    "day": "Sun"
   },
   {
@@ -95,7 +105,7 @@
    "access": "PL 141.3",
    "type": "Ham",
    "county": "Grant",
-   "link": "https://www.grantarc.net/weekly-net/",
+   "link": "https://web.archive.org/web/20260721131831/https://www.grantarc.net/weekly-net/",
    "day": "Sun"
   },
   {
@@ -116,26 +126,6 @@
    "type": "Ham",
    "county": "Warrick",
    "link": "http://www.w9og.net/repeaters",
-   "day": "Sun"
-  },
-  {
-   "time": "21:00",
-   "name": "Central Indiana Amateur Radio Association (CIARA) Net",
-   "freq": "145.170 / 443.550",
-   "access": "PL 77.0",
-   "type": "Ham",
-   "county": "Hamilton",
-   "link": "https://n9eoc.org/",
-   "day": "Sun"
-  },
-  {
-   "time": "21:00",
-   "name": "Henry County Simplex Round Up",
-   "freq": "147.510",
-   "access": "Simplex",
-   "type": "Ham",
-   "county": "Henry",
-   "link": "https://www.wb9hxg.net/p/scheduled-nets-calendar.html",
    "day": "Sun"
   },
   {
@@ -260,6 +250,16 @@
   },
   {
    "time": "20:00",
+   "name": "Dugger ARC Net",
+   "freq": "146.775",
+   "access": "",
+   "type": "Ham",
+   "county": "Sullivan",
+   "link": "https://k9mrt.com/calendar/2026/december",
+   "day": "Mon"
+  },
+  {
+   "time": "20:00",
    "name": "FW224 Net",
    "freq": "224.780",
    "access": "",
@@ -275,7 +275,7 @@
    "access": "DMR",
    "type": "Digital",
    "county": "Grant",
-   "link": "https://www.grantarc.net/wp-content/uploads/2023/01/Nets-for-Grant-County-and-Surrounding-Counties.pdf",
+   "link": "https://web.archive.org/web/20240812222633/https://www.grantarc.net/wp-content/uploads/2023/01/Nets-for-Grant-County-and-Surrounding-Counties.pdf",
    "day": "Mon"
   },
   {
@@ -350,6 +350,16 @@
   },
   {
    "time": "20:30",
+   "name": "Sullivan County ARES Net",
+   "freq": "146.775",
+   "access": "PL 136.5",
+   "type": "Ham",
+   "county": "Sullivan",
+   "link": "https://k9mrt.com/calendar/2026/december",
+   "day": "Mon"
+  },
+  {
+   "time": "20:30",
    "name": "Talk Time Gathering",
    "freq": "146.730",
    "access": "",
@@ -365,7 +375,7 @@
    "access": "No tone",
    "type": "Ham",
    "county": "Clay",
-   "link": "https://www.claycountyares.org/repeater.html",
+   "link": "https://www.w9uuu.org/nets.php",
    "day": "Mon"
   },
   {
@@ -395,7 +405,7 @@
    "access": "PL 173.8",
    "type": "Ham",
    "county": "Porter",
-   "link": "https://www.wc9in.net/nets",
+   "link": "https://www.wc9in.net/nets.html",
    "day": "Mon"
   },
   {
@@ -426,6 +436,16 @@
    "type": "Ham",
    "county": "Jay",
    "link": "https://www.wb9hxg.net/p/area-nets.html",
+   "day": "Tue"
+  },
+  {
+   "time": "19:00",
+   "name": "Northwest Indiana ARC ARES Net",
+   "freq": "146.685",
+   "access": "PL 173.8",
+   "type": "Ham",
+   "county": "Porter",
+   "link": "https://k9pc.club/nets",
    "day": "Tue"
   },
   {
@@ -479,6 +499,16 @@
   },
   {
    "time": "20:00",
+   "name": "Digital Net",
+   "freq": "145.450",
+   "access": "PL 107.2",
+   "type": "Digital",
+   "county": "Pike",
+   "link": "https://k9mrt.com/calendar/2026/december",
+   "day": "Tue"
+  },
+  {
+   "time": "20:00",
    "name": "Fort Wayne Radio Club 6 Meter SSB Net",
    "freq": "50.580",
    "access": "SSB",
@@ -499,6 +529,16 @@
   },
   {
    "time": "20:00",
+   "name": "LaPorte County ARC 28.310 Rag Chew Net",
+   "freq": "28.310",
+   "access": "",
+   "type": "HF",
+   "county": "LaPorte",
+   "link": "http://lpcarc.org/ragchew.html",
+   "day": "Tue"
+  },
+  {
+   "time": "20:00",
    "name": "Ladies With a License Net",
    "freq": "147.345",
    "access": "PL 131.8",
@@ -514,7 +554,7 @@
    "access": "PL 103.5",
    "type": "Ham",
    "county": "Orange",
-   "link": "https://www.kb9ohy.org/repeaters",
+   "link": "https://www.kb9ohy.org/home",
    "day": "Tue"
   },
   {
@@ -534,7 +574,7 @@
    "access": "PL 173.8",
    "type": "Ham",
    "county": "Tippecanoe",
-   "link": "https://www.wc9in.net/nets",
+   "link": "https://www.wc9in.net/nets.html",
    "day": "Tue"
   },
   {
@@ -575,6 +615,16 @@
    "county": "Pike",
    "link": "https://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=510",
    "day": "Tue"
+  },
+  {
+   "time": "07:30",
+   "name": "Greene County Net",
+   "freq": "147.240",
+   "access": "PL 103.5",
+   "type": "Ham",
+   "county": "Greene",
+   "link": "https://k9mrt.com/calendar/2026/december",
+   "day": "Wed"
   },
   {
    "time": "19:00",
@@ -629,8 +679,8 @@
   {
    "time": "19:30",
    "name": "Owen County ARES Net",
-   "freq": "146.985 / 146.895",
-   "access": "PL 136.5",
+   "freq": "146.985",
+   "access": "",
    "type": "Ham",
    "county": "Owen",
    "link": "https://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=509",
@@ -727,6 +777,16 @@
    "day": "Wed"
   },
   {
+   "time": "20:30",
+   "name": "Northwest Indiana ARC Amateur Radio Newsline Net",
+   "freq": "146.685",
+   "access": "PL 173.8",
+   "type": "Ham",
+   "county": "Porter",
+   "link": "https://k9pc.club/nets",
+   "day": "Wed"
+  },
+  {
    "time": "21:00",
    "name": "Clark County Amateur Radio Club Net",
    "freq": "146.850",
@@ -744,6 +804,16 @@
    "type": "Ham",
    "county": "Fayette",
    "link": "https://www.wb9hxg.net/p/area-nets.html",
+   "day": "Wed"
+  },
+  {
+   "time": "21:00",
+   "name": "Lake County ARC Information Net",
+   "freq": "147.000 / 442.075",
+   "access": "",
+   "type": "Ham",
+   "county": "Lake",
+   "link": "https://w9lj.weebly.com/nets.html",
    "day": "Wed"
   },
   {
@@ -866,6 +936,16 @@
   },
   {
    "time": "20:00",
+   "name": "BRVARS Indiana Statewide D-Star Net",
+   "freq": "Reflector XLXSINB",
+   "access": "D-STAR",
+   "type": "Digital",
+   "county": "Shelby",
+   "link": "https://brvars.com/area-radio-nets/",
+   "day": "Thu"
+  },
+  {
+   "time": "20:00",
    "name": "Bloomington Amateur Radio Club Thursday Net",
    "freq": "146.640",
    "access": "PL 136.5",
@@ -895,12 +975,12 @@
   },
   {
    "time": "20:00",
-   "name": "Indiana Statewide Dstar Net",
+   "name": "Indiana Statewide D-STAR Net",
    "freq": "443.400",
    "access": "D-STAR",
    "type": "Digital",
-   "county": "Grant",
-   "link": "https://www.grantarc.net/wp-content/uploads/2023/01/Nets-for-Grant-County-and-Surrounding-Counties.pdf",
+   "county": "Statewide",
+   "link": "https://web.archive.org/web/20260207202626/https://www.grantarc.net/wp-content/uploads/2023/12/Weekly-D-Star-nets-11.pdf",
    "day": "Thu"
   },
   {
@@ -950,7 +1030,7 @@
    "access": "PL 173.8",
    "type": "Ham",
    "county": "Cass",
-   "link": "http://w9vmw.org/Membership.html",
+   "link": "http://w9vmw.org/CCARC-ARES-Net.html",
    "day": "Thu"
   },
   {
@@ -1119,7 +1199,7 @@
    "access": "PL 141.3",
    "type": "Ham",
    "county": "Huntington",
-   "link": "https://www.grantarc.net/wp-content/uploads/2023/01/Nets-for-Grant-County-and-Surrounding-Counties.pdf",
+   "link": "https://web.archive.org/web/20240812222633/https://www.grantarc.net/wp-content/uploads/2023/01/Nets-for-Grant-County-and-Surrounding-Counties.pdf",
    "day": "Sat"
   },
   {
@@ -1165,10 +1245,20 @@
    "when": "Daily, 10:00 PM"
   },
   {
+   "time": "08:50",
+   "name": "BRVARS SSTV/CW Net",
+   "freq": "144.360",
+   "access": "CW/SSTV",
+   "type": "Ham",
+   "county": "Shelby",
+   "link": "https://brvars.com/",
+   "when": "Monday, Wednesday and Friday, 8:50 AM"
+  },
+  {
    "time": "08:30",
    "name": "Evansville Rag Chewers Net",
    "freq": "146.580",
-   "access": "Simplex",
+   "access": "",
    "type": "Ham",
    "county": "Vanderburgh",
    "link": "https://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=498",
@@ -1201,7 +1291,7 @@
    "access": "PL 173.8",
    "type": "Ham",
    "county": "Tippecanoe",
-   "link": "https://www.wc9in.net/nets",
+   "link": "https://www.wc9in.net/nets.html",
    "when": "3rd Monday of the month, 8:30 PM"
   },
   {
@@ -1234,6 +1324,16 @@
    "when": "Daily, 7:00 PM"
   },
   {
+   "time": "11:30",
+   "name": "LaPorte County EMA Siren Test Net",
+   "freq": "146.970",
+   "access": "",
+   "type": "Ham",
+   "county": "LaPorte",
+   "link": "https://lpcarc.org/",
+   "when": "1st Saturday of the month, 11:30 AM"
+  },
+  {
    "time": "21:00",
    "name": "Late Night Net",
    "freq": "443.950",
@@ -1264,6 +1364,16 @@
    "when": "Weekends & holidays, 8:00 AM"
   },
   {
+   "time": "19:00",
+   "name": "Northwest Indiana ARC IDHS AuxComm Net",
+   "freq": "146.685",
+   "access": "PL 173.8",
+   "type": "Ham",
+   "county": "Porter",
+   "link": "https://k9pc.club/nets",
+   "when": "1st and 3rd Thursdays of the month, 7:00 PM"
+  },
+  {
    "time": "06:30",
    "name": "South-East Indiana Wet Net",
    "freq": "147.285",
@@ -1290,7 +1400,7 @@
    "access": "PL 173.8",
    "type": "Ham",
    "county": "Tippecanoe",
-   "link": "https://www.wc9in.net/repeaters",
+   "link": "https://www.wc9in.net/nets.html",
    "when": "1st & 3rd Sundays, 8:00 PM"
   },
   {
@@ -1464,6 +1574,14 @@
    38.688,
    -87.418
   ],
+  "LaPorte": [
+   41.549,
+   -86.743
+  ],
+  "Lake": [
+   41.473,
+   -87.376
+  ],
   "Lawrence": [
    38.841,
    -86.483
@@ -1551,6 +1669,10 @@
   "Steuben": [
    41.644,
    -85.001
+  ],
+  "Sullivan": [
+   39.089,
+   -87.415
   ],
   "Tippecanoe": [
    40.389,
