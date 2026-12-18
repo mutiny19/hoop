@@ -85,9 +85,9 @@ page and its workflow together.
 organization can run it for its own area, announce it under its own name, and add its own spin.
 
 **Keep the same:** the channel (`#meshnet`), the days (Sundays and Thursdays), the time (7:00 to 7:10 PM
-US Eastern, for every region), the check-in format (airport code first, then device and months), and the
-postponement for severe weather or emergencies. The shared time is the point: a set time when everyone is on, and one
-snapshot of everyone, comparable from net to net.
+local time, in every zone), the check-in format (airport code first, then device and months), and the
+postponement for severe weather or emergencies. The shared evening is the point: a set time when everyone near you is on, and a
+snapshot comparable from net to net.
 
 **Make it yours:** your page, name, and welcome; your own log, map, and stats; your airport finder and
 invite art; where you announce it; extra tools on top.

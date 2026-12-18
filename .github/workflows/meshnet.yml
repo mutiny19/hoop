@@ -1,7 +1,8 @@
 name: "#meshnet check-in log"
 
-# Logs the 7:00-7:10 PM Indiana window on net nights (Sundays and Thursdays), and that window alone.
-#   EDT (summer): window closes 23:13 UTC Sun/Thu.   EST (winter): window closes 00:13 UTC Mon/Fri.
+# Logs the two 7:00-7:10 PM windows on net nights (Sundays and Thursdays): US Eastern, then US Central an hour
+# later (the net is 7 PM local, and Indiana has both clocks). Those two windows alone.
+#   Summer: the second window closes 00:13 UTC Mon/Fri.   Winter: it closes 01:13 UTC Mon/Fri.
 # GitHub starts this repo's scheduled runs two to ten hours late and drops about half of them. So the schedule
 # starts hours before the net, hourly: a run that lands within five hours of the window closing waits inside the
 # job until the window is final and logs it then; one that lands earlier, or after the net is logged, does nothing.
@@ -12,7 +13,7 @@ name: "#meshnet check-in log"
 on:
   schedule:
     - cron: "13,43 14-23 * * 0,4"
-    - cron: "13,43 0-3 * * 1,5"
+    - cron: "13,43 0-4 * * 1,5"
   workflow_run:
     workflows: ["Nightly MeshCore inventory"]
     types: [completed]

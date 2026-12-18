@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <script src="../assets/theme.js?v=20261111t"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="#meshnet: a radio check for the mesh. A ten-minute MeshCore check-in open to anyone, Sundays and Thursdays at 7:00 PM US Eastern: who is on, who replies, who is new. This site logs check-ins from Indiana and its border counties on a map.">
+<meta name="description" content="#meshnet: a radio check for the mesh. A ten-minute MeshCore check-in open to anyone, Sundays and Thursdays at 7:00 PM local time: who is on, who replies, who is new. This site logs check-ins from Indiana and its border counties on a map.">
 <title>#meshnet: The Universal MeshCore Check-in Net | HOOP</title>
 <link rel="icon" href="../assets/favicon.svg?v=20261111t" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOOP · Hoosier Off-Grid Open Playbook">
-<meta property="og:title" content="#meshnet: the same check-in on every mesh, at the same time">
-<meta property="og:description" content="A radio check for the mesh: who is on, who replies, who is new. Ten minutes, Sundays and Thursdays at 7:00 PM US Eastern. Check in from anywhere and see who can hear you.">
+<meta property="og:title" content="#meshnet: the same check-in on every mesh, 7 PM where you are">
+<meta property="og:description" content="A radio check for the mesh: who is on, who replies, who is new. Ten minutes, Sundays and Thursdays at 7:00 PM local time. Check in from anywhere and see who can hear you.">
 <meta property="og:url" content="https://mutiny19.github.io/hoop/meshnet/">
-<meta property="og:image" content="https://mutiny19.github.io/hoop/assets/meshnet-social.png?v=2">
+<meta property="og:image" content="https://mutiny19.github.io/hoop/assets/meshnet-social.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,12 +21,12 @@
 <meta name="geo.region" content="US-IN">
 <meta name="geo.placename" content="Indiana">
 <meta property="og:locale" content="en_US">
-<meta property="og:image:alt" content="#meshnet: the MeshCore check-in, Sundays and Thursdays, 7:00 to 7:10 PM US Eastern. Post an airport code near you.">
-<meta name="twitter:title" content="#meshnet: the same check-in on every mesh, at the same time">
-<meta name="twitter:description" content="A radio check for the mesh: who is on, who replies, who is new. Ten minutes, Sundays and Thursdays at 7:00 PM US Eastern. Check in from anywhere and see who can hear you.">
-<meta name="twitter:image" content="https://mutiny19.github.io/hoop/assets/meshnet-social.png?v=2">
-<meta name="twitter:image:alt" content="#meshnet: the MeshCore check-in, Sundays and Thursdays, 7:00 to 7:10 PM US Eastern. Post an airport code near you.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://mutiny19.github.io/hoop/meshnet/", "name": "#meshnet: the same check-in on every mesh, at the same time", "description": "A radio check for the mesh: a ten-minute MeshCore check-in net open to anyone, Sundays and Thursdays at 7:00 PM, with check-ins from Indiana and its border counties on a map.", "isPartOf": {"@id": "https://mutiny19.github.io/hoop/#website"}}</script>
+<meta property="og:image:alt" content="#meshnet: the MeshCore check-in, Sundays and Thursdays, 7:00 to 7:10 PM local time. Post an airport code near you.">
+<meta name="twitter:title" content="#meshnet: the same check-in on every mesh, 7 PM where you are">
+<meta name="twitter:description" content="A radio check for the mesh: who is on, who replies, who is new. Ten minutes, Sundays and Thursdays at 7:00 PM local time. Check in from anywhere and see who can hear you.">
+<meta name="twitter:image" content="https://mutiny19.github.io/hoop/assets/meshnet-social.png?v=3">
+<meta name="twitter:image:alt" content="#meshnet: the MeshCore check-in, Sundays and Thursdays, 7:00 to 7:10 PM local time. Post an airport code near you.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://mutiny19.github.io/hoop/meshnet/", "name": "#meshnet: the same check-in on every mesh, 7 PM where you are", "description": "A radio check for the mesh: a ten-minute MeshCore check-in net open to anyone, Sundays and Thursdays at 7:00 PM, with check-ins from Indiana and its border counties on a map.", "isPartOf": {"@id": "https://mutiny19.github.io/hoop/#website"}}</script>
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#16223C">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
@@ -176,21 +176,15 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
   <div class="hero">
     <span class="eyebrow">Universal check-in net · MeshCore</span>
     <h1>#meshnet</h1>
-    <p class="lead">A radio check for the mesh: who is on, who replies, who is new. One channel, two evenings a week, ten minutes, everyone at once. <b>Nobody owns it or runs it:</b> no net control, no sign-up, and no host city. <b>Check in. See who can hear you. Answer what you hear.</b> New? A first message here is a fine first message on the mesh.</p>
+    <p class="lead">A radio check for the mesh: who is on, who replies, who is new. One channel, two evenings a week, ten minutes at 7:00 PM where you are. <b>Nobody owns it or runs it:</b> no net control, no sign-up, and no host city. <b>Check in. See who can hear you. Answer what you hear.</b> New? A first message here is a fine first message on the mesh.</p>
     <div class="facts">
-      <div class="fact"><b>When</b><span class="clock">7:00 to 7:10 PM US Eastern</span><span class="you" id="whenYou" hidden></span><span>Sundays and Thursdays</span></div>
+      <div class="fact"><b>When</b><span class="clock">7:00 to 7:10 PM, your local time</span><span>Sundays and Thursdays</span></div>
       <div class="fact"><b>Where</b><span>The <span class="mono">#meshnet</span> channel on MeshCore, in every region</span><span class="utc">Meshtastic: a channel named <span class="mono">meshnet</span>, default key. Not logged.</span></div>
       <div class="fact"><b>Check in with</b><span class="mono">KUMP, Heltec V3, 4 months</span>
         <dl class="bits"><div><dt class="mono">KUMP</dt><dd>An airport code near you. A big airport's three letters (<span class="mono">IND</span>) work; your closest small airfield (<span class="mono">KUMP</span>) says more. The one part that must be there. <a href="https://www.airnav.com/airports/us/IN" target="_blank" rel="noopener">Find yours</a>.</dd></div><div><dt class="mono">Heltec V3</dt><dd>The radio you're sending from. Optional.</dd></div><div><dt class="mono">4 months</dt><dd>How long you've been on MeshCore, or "new". Optional.</dd></div></dl></div>
     </div>
     <div class="zones" id="zones">
-      <p class="note"><b>The same ten minutes for everyone.</b> The net runs on US Eastern time, so check in then, not at 7:00 your time. <span id="zonesNext"></span></p>
-      <ul id="zoneList">
-        <li><b>7:00 to 7:10 PM</b><span>US Eastern</span></li>
-        <li><b>Mon and Fri 00:00 to 00:10</b><span>UTC in winter</span></li>
-        <li><b>Sun and Thu 23:00 to 23:10</b><span>UTC in summer</span></li>
-      </ul>
-      <details class="morez"><summary>More zones</summary><ul id="zoneMore"></ul></details>
+      <p class="note"><b>7:00 PM where you are.</b> Every time zone checks in at its own 7:00 PM, so the net is an evening net everywhere. Near a zone line? Join either one, or both. <span id="zonesNext"></span></p>
     </div>
   </div>
 
@@ -199,7 +193,7 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
     <ol class="steps">
       <li>In the MeshCore app, add the hashtag channel <span class="mono">#meshnet</span>, all lowercase. New to MeshCore? <a href="../meshcore/">Start here</a>.
         <div class="addch"><img src="../assets/meshnet-channel-qr.svg" alt="QR code that adds the #meshnet channel in the MeshCore app" width="120" height="120"><div><a class="btn primary" href="meshcore://channel/add?name=%23meshnet&amp;secret=0c975040209531454726cc939483b36b">Add #meshnet in the app</a><p class="note">On your phone, tap the button; on a computer, scan the code with the MeshCore app.</p></div></div></li>
-      <li>During the ten minutes, post your check-in. Only the airport code is required; order and commas don't matter. Testing several radios? Check in from each.</li>
+      <li>During the ten minutes, post your check-in from the radio you carry, wherever you are that evening. Only the airport code is required; order and commas don't matter. Testing several radios? Check in from each.</li>
       <li><b>Reply "heard" to each check-in you hear</b>, with a mention or a greeting. That reply is how people learn who they can reach.</li>
       <li>Send yours about five times across the ten minutes, so misses can be counted. More than that adds nothing: the test is turnout, not volume.</li>
     </ol>
@@ -241,7 +235,7 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
         <div id="detail"><div class="empty">Loading the check-in log…</div></div>
       </div>
     </div>
-    <p class="note">Logged from 6:57 to 7:13 PM US Eastern on net nights, and nothing outside that window. Each net shows up here after it ends; during the net, the channel is the live view. The log reads the <span class="mono">#meshnet</span> messages community observers upload to <a href="https://map.okimesh.org" target="_blank" rel="noopener">OKI Mesh's CoreScope</a> and <a href="https://corescope.chicagolandmesh.org" target="_blank" rel="noopener">Chicagoland Mesh's CoreScope</a>, one check-in per radio, with no names or callsigns. A check-in shows only if an observer heard it, so <a href="../live/">more observers</a> means a fuller map. Meshtastic check-ins are not logged.</p>
+    <p class="note">Logged from 6:57 to 7:13 PM on net nights, once on US Eastern time and once on US Central time, and nothing outside those two windows. Times in the table are US Eastern. Each net shows up here after it ends; during the net, the channel is the live view. The log reads the <span class="mono">#meshnet</span> messages community observers upload to <a href="https://map.okimesh.org" target="_blank" rel="noopener">OKI Mesh's CoreScope</a> and <a href="https://corescope.chicagolandmesh.org" target="_blank" rel="noopener">Chicagoland Mesh's CoreScope</a>, one check-in per radio, with no names or callsigns. A check-in shows only if an observer heard it, so <a href="../live/">more observers</a> means a fuller map. Meshtastic check-ins are not logged.</p>
   </section>
 
   <section aria-labelledby="why-h">
@@ -260,19 +254,22 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
       <li>You can move or add a repeater and see what changed.</li>
       <li>Ten minutes, everyone at once, rehearses how an activation goes.</li>
     </ul>
-    <p class="note">The days and time are an average of nets that already run across the country, including well-attended ham and GMRS nets, so a mesh radio is one more to check on an evening people are already on the air. The log counts check-ins by airport and never names a station, so it cannot tell one person how far they were heard; the replies on the channel do that.</p>
+    <p class="note">The days and time are an average of nets that already run across the country, including well-attended ham and GMRS nets, so a mesh radio is one more to check on an evening people are already on the air. Until December 2026 this page gave one clock time for every zone, 7:00 PM US Eastern; it now gives 7:00 PM local, which keeps the net in the evening everywhere and changes nothing in the Eastern zone. The log counts check-ins by airport and never names a station, so it cannot tell one person how far they were heard; the replies on the channel do that.</p>
     </details>
   </section>
 
   <section aria-labelledby="bots-h" id="bots">
-    <details class="fold big whyfold"><summary><h2 id="bots-h">Why not just load it with bots?</h2></summary>
+    <details class="fold big whyfold"><summary><h2 id="bots-h">Bots on #meshnet</h2></summary>
+    <p><b>Guidance from what the net has taught so far, not a rule.</b> Whether bots check in is for your local mesh to decide. Talk it over near you: whether to include them, and what use one would be. If the answer where you are is no bots, be ready to take yours off. Check-ins are meant to come from radios you use or are testing; a bot you are testing can check in once or twice, but not as your only check-in.</p>
+    <p><b>Your local #meshnet is yours.</b> Do what grows the mesh, welcomes new users, and spreads knowledge.</p>
+    <h3>Why not just load the mesh with them?</h3>
     <p>A busy mesh is one or two radios sending a lot. A loaded mesh is everyone sending a little, from everywhere, at once.</p>
     <div class="twoup">
       <figure><svg viewBox="0 0 260 150" role="img" aria-label="Busy: one radio sending many messages reaches only the repeaters near it"><g class="quiet"><circle cx="40" cy="38" r="5"/><circle cx="98" cy="24" r="5"/><circle cx="212" cy="30" r="5"/><circle cx="232" cy="84" r="5"/><circle cx="190" cy="124" r="5"/><circle cx="34" cy="112" r="5"/><circle cx="150" cy="52" r="5"/></g><g class="ring"><circle cx="92" cy="86" r="16"/><circle cx="92" cy="86" r="30"/><circle cx="92" cy="86" r="44"/><circle cx="92" cy="86" r="58"/></g><g class="on"><circle cx="92" cy="86" r="7"/></g><g class="hit"><circle cx="126" cy="104" r="5"/><circle cx="64" cy="58" r="5"/></g></svg><figcaption><b>Busy.</b> One radio, many messages. It costs airtime and tests one spot.</figcaption></figure>
       <figure><svg viewBox="0 0 260 150" role="img" aria-label="Loaded: every radio sending one message at the same moment, across the whole mesh"><g class="ring"><circle cx="40" cy="38" r="15"/><circle cx="98" cy="24" r="15"/><circle cx="212" cy="30" r="15"/><circle cx="232" cy="84" r="15"/><circle cx="190" cy="124" r="15"/><circle cx="34" cy="112" r="15"/><circle cx="150" cy="52" r="15"/><circle cx="92" cy="86" r="15"/><circle cx="126" cy="104" r="15"/><circle cx="64" cy="58" r="15"/></g><g class="on"><circle cx="40" cy="38" r="5"/><circle cx="98" cy="24" r="5"/><circle cx="212" cy="30" r="5"/><circle cx="232" cy="84" r="5"/><circle cx="190" cy="124" r="5"/><circle cx="34" cy="112" r="5"/><circle cx="150" cy="52" r="5"/><circle cx="92" cy="86" r="5"/><circle cx="126" cy="104" r="5"/><circle cx="64" cy="58" r="5"/></g></svg><figcaption><b>Loaded.</b> Every radio, one message, at once. It shows collisions, repeaters out of airtime, and corners that cannot get out.</figcaption></figure>
     </div>
     <p>Bots were tried. For one net, a second channel, #meshnetload, carried numbered bot traffic alongside the check-ins, and it showed little: a bot, or one person sending dozens of messages alone, only makes the mesh busy. Loading it takes people in many places. The format and ground rules are kept as a record: <a href="../meshnetload/">the #meshnetload attempt</a>.</p>
-    <p class="note">A typical net so far is under 50 stations, a quiet evening for a mesh, so the net does not stress it either. What the shared time gives is one snapshot of everyone, comparable from net to net.</p>
+    <p class="note">A typical net so far is under 50 stations, a quiet evening for a mesh, so the net does not stress it either. What the set time gives is a snapshot of everyone near you, comparable from net to net.</p>
     </details>
   </section>
 
@@ -282,7 +279,7 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
     <p>What has worked for others is spreading the word where ham, GMRS, and off-grid people already are: Facebook groups, on-air nets, Discords, and club email lists. </p>
     <p>The image and the text each stand on their own, so use either or both.</p>
     <div class="share">
-      <figure><a href="../assets/meshnet-invite.png" download="meshnet-invite.png"><img src="../assets/meshnet-invite.png?v=8" alt="#meshnet invite: Sundays and Thursdays, 7:00 to 7:10 PM US Eastern, with times for other North American zones and UTC, on the #meshnet MeshCore hashtag channel. Post an airport code near you, then device and how long on the mesh; reply heard to each check-in you hear. A code in the corner opens this page." width="1080" height="1350" loading="lazy"></a><figcaption><a href="../assets/meshnet-invite.png" download="meshnet-invite.png">Download</a> · every time zone</figcaption></figure>
+      <figure><a href="../assets/meshnet-invite.png" download="meshnet-invite.png"><img src="../assets/meshnet-invite.png?v=9" alt="#meshnet invite: Sundays and Thursdays, 7:00 to 7:10 PM local time, on the #meshnet MeshCore hashtag channel. Post an airport code near you, then device and how long on the mesh; reply heard to each check-in you hear. A code in the corner opens this page." width="1080" height="1350" loading="lazy"></a><figcaption><a href="../assets/meshnet-invite.png" download="meshnet-invite.png">Download</a></figcaption></figure>
     </div>
     <div class="invite">
       <div class="head"><b>Text version</b><button class="copy" type="button" data-copy="invite-text">Copy</button></div>
@@ -291,13 +288,11 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
 What it is
 A roll call, like the weekly nets that ARES, weather spotters, and emergency management groups run: who is on, who replies, who is new, and who needs a hand. Check in, see who answers "heard," and you learn who you can reach before the day you need them. New to the mesh? A first message here is a fine first message.
 
-When: Sundays and Thursdays, 7:00 to 7:10 PM US Eastern
-6:00 to 6:10 Central · 5:00 to 5:10 Mountain · 4:00 to 4:10 Pacific · 3:00 to 3:10 Alaska
-UTC: 00:00 to 00:10 Monday and Friday in winter, 23:00 to 23:10 Sunday and Thursday in summer
+When: Sundays and Thursdays, 7:00 to 7:10 PM where you are. Every time zone checks in at its own 7 PM; near a zone line, join either or both.
 
 Where: the #meshnet hashtag channel on MeshCore, all lowercase.
 
-Post: an airport code near you, then your device and how long on the mesh (those two are optional). Any nearby code works; the closest airfield says the most.
+Post: an airport code near you, then your device and how long on the mesh (those two are optional). Any nearby code works; the closest airfield says the most. Use the radio you carry, from wherever you are that evening.
 KUMP, Heltec V3, 4 months
 Reply "heard" to each check-in you hear: that is how people learn who they can reach. Send yours about 5 times across the ten minutes, so misses can be counted. Chat before and after is welcome.
 
@@ -307,7 +302,9 @@ You will only hear people your own mesh can reach. Quiet where you are? Spread t
 
 Everyone checks in. Been here a while? Answer the new ones too.
 
-It is the same everywhere. No one owns #meshnet or the idea: any mesh group can mirror it for its own area, add its own spin, and bring improvements back. Keep the channel, the days, and the time, so each net is one picture of everyone, comparable to the last. Mirror it: https://mutiny19.github.io/hoop/meshnet/#mirror
+Learned so far, as guidance: let your local mesh decide whether bots check in, and be ready to remove yours if the answer near you is no. Check in from radios you use or are testing; a bot is not your only check-in. Your local #meshnet is yours: do what grows the mesh, welcomes new users, and spreads knowledge.
+
+It is the same everywhere. No one owns #meshnet or the idea: any mesh group can mirror it for its own area, add its own spin, and bring improvements back. Keep the channel, the days, and 7 PM local, so each net is comparable to the last. Mirror it: https://mutiny19.github.io/hoop/meshnet/#mirror
 
 If there is severe weather or any emergency on the mesh, the net is postponed. Emergency traffic always comes first.
 
@@ -336,11 +333,11 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
         <ul class="why">
           <li>The channel: <span class="mono">#meshnet</span></li>
           <li>The days: Sundays and Thursdays</li>
-          <li>The time: 7:00 to 7:10 PM US Eastern, for every region</li>
+          <li>The time: 7:00 to 7:10 PM local time, in every zone</li>
           <li>The check-in: airport code first, then device and months</li>
           <li>Postponed for severe weather or any emergency on the mesh</li>
         </ul>
-        <p class="note">The shared time is the whole point: a set time when everyone is on, and one snapshot of everyone, comparable from net to net.</p>
+        <p class="note">The shared evening is the whole point: a set time when everyone near you is on, and a snapshot comparable from net to net.</p>
       </div>
       <div>
         <h3>Make it yours</h3>
@@ -358,7 +355,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
     <ul class="why">
       <li><a href="https://github.com/mutiny19/hoop/blob/main/FORKING.md#meshnet-log" target="_blank" rel="noopener">The mirroring guide</a> lists what to copy and what to change.</li>
       <li><a href="../assets/meshnet-invite-kit.png" download="meshnet-invite-kit.png">The blank invite</a> is the invite picture with no web address and an empty square for your own QR code.
-        <a class="kitpic" href="../assets/meshnet-invite-kit.png" download="meshnet-invite-kit.png"><img src="../assets/meshnet-invite-kit.png?v=2" alt="The #meshnet invite with an empty square in the corner marked for your own QR code" width="1080" height="1350" loading="lazy"></a></li>
+        <a class="kitpic" href="../assets/meshnet-invite-kit.png" download="meshnet-invite-kit.png"><img src="../assets/meshnet-invite-kit.png?v=3" alt="The #meshnet invite with an empty square in the corner marked for your own QR code" width="1080" height="1350" loading="lazy"></a></li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/tools/meshnet_log.py" target="_blank" rel="noopener">The collector</a> reads the <span class="mono">#meshnet</span> window from public CoreScopes and keeps one check-in per radio, with no names.</li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/.github/workflows/meshnet.yml" target="_blank" rel="noopener">The schedule</a> runs it on GitHub after each net, for free.</li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/meshnet/index.html" target="_blank" rel="noopener">This page</a> draws the map and list from <a href="https://github.com/mutiny19/hoop/blob/main/data/meshnet/log.json" target="_blank" rel="noopener">the log</a>.</li>
@@ -377,7 +374,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
 <span class="foot-links"><a href="../channels/">Channels and nets</a> · <a href="../#report">Report</a> · <a href="../#support">Support</a> · <a href="https://github.com/mutiny19/hoop" target="_blank" rel="noopener">GitHub</a> · <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Join the Indiana Mesh Discord</a></span>
 </div></footer>
 
-<script src="../assets/site.js?v=20261212a"></script>
+<script src="../assets/site.js?v=20261218a"></script>
 <script>
 (function () {
   var P = function (lat, lon) { return [191.3 * lon + 16854, -250 * lat + 10440]; };   /* same projection as the home map */
@@ -466,33 +463,14 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
 })();
 </script>
 <script>
-/* #meshnet time zones: the next net's start in each North American zone, computed from US Eastern time so daylight time is always right */
+/* The date of the next net, at the visitor's own 7 PM (HOOP.net, assets/site.js) */
 (function () {
-  var list = document.getElementById("zoneList"), next = document.getElementById("zonesNext");
-  if (!list || !window.Intl) return;
+  var next = document.getElementById("zonesNext");
+  if (!next || !window.Intl || !window.HOOP || !HOOP.net) return;
   try {
-    var NET = HOOP.net.tz, parts = HOOP.net.parts;
     var start = HOOP.net.next();
-    if (!start) return;
-    var Z = [["Newfoundland", "America/St_Johns"], ["Atlantic", "America/Halifax"], ["Eastern", NET], ["Central", "America/Chicago"], ["Mexico City", "America/Mexico_City"], ["Mountain", "America/Denver"], ["Arizona", "America/Phoenix"], ["Pacific", "America/Los_Angeles"], ["Alaska", "America/Anchorage"], ["Hawaii", "Pacific/Honolulu"], ["UTC", "UTC"]];
-    var end = new Date(start.getTime() + 10 * 6e4), netDay = parts(start, NET).weekday;
-    function fmt(tz, h24) { /* "Sun 7:00 to 7:10 PM": start and end of the same ten minutes */
-      function p(d) { var o = {}; new Intl.DateTimeFormat("en-US", { timeZone: tz, weekday: "short", hour: "numeric", minute: "2-digit", hourCycle: h24 ? "h23" : "h12" }).formatToParts(d).forEach(function (x) { o[x.type] = x.value; }); return o; }
-      var a = p(start), b = p(end), ta = a.hour + ":" + a.minute, tb = b.hour + ":" + b.minute;
-      var da = a.weekday !== netDay ? a.weekday + " " : "", db = b.weekday !== a.weekday ? b.weekday + " " : "";  /* name the day only where it differs */
-      if (h24) return da + ta + " to " + db + tb;
-      if (a.dayPeriod === b.dayPeriod && !db) return da + ta + " to " + tb + " " + b.dayPeriod;
-      return da + ta + " " + a.dayPeriod + " to " + db + tb + " " + b.dayPeriod;
-    }
-    var mine = null; try { mine = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) {}
-    var main = { Eastern: 1, Central: 1, UTC: 1 }, a = "", more = "";
-    Z.forEach(function (z) { var li = "<li><b>" + fmt(z[1], z[1] === "UTC") + "</b><span>" + z[0] + "</span></li>"; if (main[z[0]]) a += li; else more += li; });
-    list.innerHTML = a;
-    var mz = document.getElementById("zoneMore"); if (mz) mz.innerHTML = more;
-    var you = document.getElementById("whenYou");
-    if (you && mine && mine !== "UTC" && mine !== NET) { you.textContent = "Your time: " + fmt(mine); you.hidden = false; }
-    next.textContent = "Next net: " + new Intl.DateTimeFormat("en-US", { timeZone: NET, weekday: "long", month: "long", day: "numeric" }).format(start) + ".";
-  } catch (e) { /* keep the static times */ }
+    if (start) next.textContent = "Next net: " + new Intl.DateTimeFormat("en-US", { timeZone: HOOP.net.tz, weekday: "long", month: "long", day: "numeric" }).format(start) + ".";
+  } catch (e) {}
 })();
 
 /* Regions that run #meshnet, from data/meshnet/regions.json (added by pull request or the "List your region" form) */

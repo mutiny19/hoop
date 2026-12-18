@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Log #meshnet check-ins from the MeshCore #meshnet hashtag channel.
 
-#meshnet runs Sundays and Thursdays at 7:00 PM US Eastern (Indiana's clock) for ten minutes. This script reads only that
-window plus a 3-minute buffer each side (6:57:00 through 7:12:59) from CoreScope instances that store packets uploaded by community
+#meshnet runs Sundays and Thursdays at 7:00 PM local time for ten minutes. Indiana has two clocks, so this script reads two
+windows a night, 7:00 PM US Eastern and 7:00 PM US Central (an hour later), and merges them into one net: someone near the
+zone line who checks in at both is still one check-in per radio. Each window is read with a 3-minute buffer each side
+(6:57:00 through 7:12:59), and nothing outside the two is read, from CoreScope instances that store packets uploaded by community
 observers (OKI Mesh's map.okimesh.org by default; more can be listed in SOURCES), decrypts the public #meshnet channel itself, and keeps
 one check-in per radio (a person may check in from several).
 
@@ -35,6 +37,7 @@ AIRPORTS = os.path.join(ROOT, "tools", "meshnet_airports.json")
 SOURCES = ["https://map.okimesh.org", "https://corescope.chicagolandmesh.org"]
 CHANNEL = "#meshnet"
 TZ = ZoneInfo("America/Indiana/Indianapolis")
+ZONES = [("Eastern", TZ), ("Central", ZoneInfo("America/Chicago"))]   # one window each, in this order; times in the log stay Eastern
 NET_DAYS = {6: "Sun", 3: "Thu"}          # Python weekday numbers
 START, MINUTES = (18, 57), 16            # 6:57:00 up to, not including, 7:13:00: the 7:00-7:10 net plus 3 minutes each side
 MAX_PAGES = 6                             # a net window is ~50-500 packets; never more than 3,000 per source
@@ -167,9 +170,19 @@ def iso(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def windows_for(day):
+    """Each zone's window on that date: [(name, start, end)], earliest first."""
+    out = []
+    for name, tz in ZONES:
+        start = datetime(day.year, day.month, day.day, *START, tzinfo=tz)
+        out.append((name, start, start + timedelta(minutes=MINUTES)))
+    return out
+
+
 def window_for(day):
-    start = datetime(day.year, day.month, day.day, *START, tzinfo=TZ)
-    return start, start + timedelta(minutes=MINUTES)
+    """The whole net night: from the first window's start to the last window's end."""
+    w = windows_for(day)
+    return w[0][1].astimezone(TZ), w[-1][2].astimezone(TZ)
 
 
 def latest_window(now):
@@ -182,7 +195,7 @@ def latest_window(now):
     return None
 
 
-def collect(source, start, end, airports, check_oldest=False):
+def collect(source, start, end, airports, check_oldest=False, zone=None):
     """One request per page of the 16-minute window (normally a single page). check_oldest is only for hand-run
     backfills of an old date; it asks the source for its oldest packet, which is a heavier query."""
     if check_oldest:
@@ -231,6 +244,7 @@ def collect(source, start, end, airports, check_oldest=False):
             "hops": hops,
             "observers": p.get("observer_count") or 1,
             "regions": sorted(set(p.get("distinct_iatas") or ([p["observer_iata"]] if p.get("observer_iata") else []))),
+            **({"window": zone} if zone else {}),               # set only for a window after the first (Central)
             "_score": score,
         }
     for c in first.values():
@@ -262,7 +276,7 @@ def main():
             sys.exit("--so-far only works on a net night")
         start, end = window_for(now.date())
         if not (start <= now < end):
-            sys.exit("--so-far only works while the window is open (6:57 to 7:13 PM)")
+            sys.exit("--so-far only works on a net night between 6:57 PM Eastern and 7:13 PM Central")
         end, partial = now.replace(second=0, microsecond=0), True
     elif a.date:
         day = datetime.strptime(a.date, "%Y-%m-%d").date()
@@ -302,9 +316,17 @@ def main():
         return
     airports = json.load(open(AIRPORTS, encoding="utf-8"))["airports"]
     merged, messages, used = {}, 0, []
+    spans = [(None if i == 0 else name, max(ws, start), min(we, end)) for i, (name, ws, we) in enumerate(windows_for(start.date()))]
+    spans = [x for x in spans if x[1] < x[2]]                  # a mid-net snapshot may end before the second window opens
     for src in sources:
         try:
-            got, n = collect(src, start, end, airports, check_oldest=bool(a.date))
+            got, n = {}, 0
+            for i, (zone, ws, we) in enumerate(spans):
+                g, k = collect(src, ws, we, airports, check_oldest=bool(a.date) and i == 0, zone=zone)
+                n += k
+                for key, c in g.items():
+                    got.setdefault(key, c)                      # heard in both windows: the first one stands
+            got = fold(got)
         except (LookupError, OSError, ValueError) as e:
             print(f"skipping {src}: {e}")
             continue
@@ -343,8 +365,9 @@ def main():
     log = {
         "channel": CHANNEL,
         "sources": used,
-        "about": "One check-in per radio heard by community observers between 6:57 and 7:13 PM US Eastern on net nights. "
-                 "No names, callsigns or message text are stored.",
+        "about": "One check-in per radio heard by community observers between 6:57 and 7:13 PM on net nights, in two windows: "
+                 "US Eastern time, then US Central time. Times are US Eastern; a check-in from the second window carries "
+                 "\"window\": \"Central\". No names, callsigns or message text are stored.",
         "nets": sorted(nets, key=lambda n: n["date"], reverse=True),
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
