@@ -437,10 +437,10 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
     }
     var rows = c.map(function (x) {
       return "<tr><td class=\"mono\">" + clock(x.time) + "</td><td><span class=\"mono\">" + esc(x.code) + "</span>" + (x.place ? "<br><small style=\"color:var(--muted)\">" + esc(x.city || x.place) + ", " + esc(x.state) + "</small>" : "") +
-        "</td><td>" + esc(x.device) + "</td><td class=\"mono\">" + months(x.months) + "</td><td class=\"mono\">" + x.hops + "</td><td class=\"mono\">" + x.observers + "</td></tr>";
+        "</td><td>" + esc(x.device) + "</td><td class=\"mono\">" + months(x.months) + "</td><td class=\"mono\">" + x.hops + "</td><td class=\"mono\">" + (x.observers == null ? "–" : x.observers) + "</td></tr>";
     }).join("");
     detail.innerHTML = live + head + "<details class=\"fold\"><summary>Show all " + c.length + " check-ins</summary><div class=\"tablewrap\" style=\"margin-top:12px\" tabindex=\"0\" role=\"region\" aria-label=\"All check-ins\"><table><thead><tr><th>Time</th><th>Airport</th><th>Device</th><th>On mesh</th><th title=\"Repeater hops when first heard\">Hops</th><th title=\"How many observers heard it\">Heard by</th></tr></thead><tbody>" +
-      rows + "</tbody></table></div><p class=\"note\" style=\"margin-top:8px\">Hops: repeaters between the sender and the first observer that heard it. Heard by: how many observers caught it.</p></details>";
+      rows + "</tbody></table></div><p class=\"note\" style=\"margin-top:8px\">Hops: repeaters between the sender and the first observer that heard it. Heard by: how many observers caught it (a dash where the source did not say).</p></details>";
   }
 
   fetch("../data/meshnet/log.json?t=" + Math.floor(Date.now() / 60000), { cache: "no-cache" })

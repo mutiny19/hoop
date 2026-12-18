@@ -18,7 +18,7 @@ which is what every MeshCore app does when you join #meshnet.
   python3 tools/meshnet_log.py                 # log the net that ended most recently, if any (the workflow)
   python3 tools/meshnet_log.py --date 2026-10-25   # log one net by date, while the source still holds it
 """
-import argparse, hashlib, hmac, json, os, re, struct, sys, urllib.request
+import argparse, hashlib, hmac, json, os, re, struct, sys, urllib.parse, urllib.request
 import time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -33,7 +33,9 @@ OUT = os.path.join(ROOT, "data", "meshnet", "log.json")
 AIRPORTS = os.path.join(ROOT, "tools", "meshnet_airports.json")
 # Any CoreScope instance (same /api/packets) can be listed; check-ins are merged, one per sender across all of them.
 # OKI Mesh (Ohio, Kentucky, Indiana), Chicagoland Mesh (reaches Northwest Indiana), FWA Mesh (the Fort Wayne area),
-# and EVVmesh (the Evansville area) run open ones. A net night costs each of them two to four small requests.
+# and EVVmesh (the Evansville area) run open ones. Where a CoreScope lists #meshnet as a channel (OKI's does), a net
+# night costs it a channel list, a page or two of that channel, and one small lookup per check-in kept; elsewhere,
+# two to four requests for the windows' group-text packets, which are decrypted here.
 # LetsMesh and Waev publish no public API, so they are not read.
 SOURCES = ["https://map.okimesh.org", "https://corescope.chicagolandmesh.org", "https://map.fwamesh.net", "https://scope.evvmesh.org"]
 CHANNEL = "#meshnet"
@@ -161,14 +163,14 @@ def place(code, airports):
 
 
 # ---------- source ----------
-def get(url):
+def get(url, timeout=60, tries=2):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    for attempt in (1, 2):                                     # one more try, a minute later, if a source is slow to answer
+    for attempt in range(1, tries + 1):                        # one more try, a minute later, if a source is slow to answer
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.load(r)
         except OSError:
-            if attempt == 2:
+            if attempt == tries:
                 raise
             time.sleep(60)
 
@@ -202,9 +204,59 @@ def latest_window(now):
     return None
 
 
+_CHANNEL = {}   # per source: (messages newest first, how far back they reach), so two windows cost one read
+
+
+def channel_rows(source, start):
+    """The #meshnet messages a CoreScope already holds under that channel's name, back to `start`, or None if it
+    does not list the channel (then the caller reads the window's packets and decrypts them itself).
+    Far lighter for the source than the packet read: one channel, already decoded, about a second to answer.
+    The endpoint has no time filter, so pages run back from the newest until one reaches before the window."""
+    if source in _CHANNEL and _CHANNEL[source][1] <= iso(start):
+        return _CHANNEL[source][0]
+    names = [c.get("hash") for c in get(f"{source}/api/channels").get("channels", []) if (c.get("name") or "").lower() == CHANNEL]
+    if not names:
+        return None
+    rows, off, oldest = [], 0, "9"
+    for _ in range(MAX_PAGES):
+        page = get(f"{source}/api/channels/{urllib.parse.quote(names[0], safe='')}/messages?limit=500&offset={off}").get("messages") or []
+        rows += page
+        off += len(page)
+        if not page:
+            oldest = ""                                         # the whole channel was read
+            break
+        oldest = min(m.get("first_seen") or m.get("timestamp") or "9" for m in page)
+        if oldest < iso(start):
+            break
+    _CHANNEL[source] = (rows, oldest)
+    return rows if oldest < iso(start) or not oldest else None  # could not reach back to the window: use the packet read
+
+
+def heard_by(source, packet_hash):
+    """How many observers heard one packet, and their region codes: one small lookup per kept check-in."""
+    for pause in (5, 20, 0):                                    # three tries: these sources are slow some evenings
+        try:
+            obs = get(f"{source}/api/packets/{packet_hash}", timeout=30, tries=1).get("observations") or []
+            time.sleep(0.2)
+            return max(1, len({o.get("observer_id") for o in obs})), sorted({o["observer_iata"] for o in obs if o.get("observer_iata")})
+        except (OSError, ValueError):
+            time.sleep(pause)
+    return None, []                                             # not known: written as null, never guessed
+
+
 def collect(source, start, end, airports, check_oldest=False, zone=None):
-    """One request per page of the 16-minute window (normally a single page). check_oldest is only for hand-run
+    """A source that lists #meshnet as a channel is read by channel (see channel_rows). Otherwise: one request per
+    page of the 16-minute window (normally a single page). check_oldest is only for hand-run
     backfills of an old date; it asks the source for its oldest packet, which is a heavier query."""
+    by_channel = None
+    try:
+        by_channel = channel_rows(source, start)
+    except (OSError, ValueError, LookupError) as e:
+        print(f"{source}: channel read failed ({e}); reading the window's packets instead")
+    if by_channel is not None:
+        rows = [{"first_seen": m.get("first_seen") or m.get("timestamp"), "_msg": (str(m.get("sender") or "").strip(), str(m.get("text") or "").strip(), m.get("hops") or 0),
+                 "_hash": m.get("packetHash")} for m in by_channel if m.get("sender") and (m.get("first_seen") or m.get("timestamp"))]
+        return tally(source, rows, start, end, airports, zone)
     if check_oldest:
         oldest = get(f"{source}/api/packets?type=5&limit=1&order=asc&sort=timestamp")["packets"]
         if not oldest or oldest[0]["timestamp"] > iso(start):
@@ -223,12 +275,22 @@ def collect(source, start, end, airports, check_oldest=False, zone=None):
             break
     else:
         print(f"{source}: stopped after {MAX_PAGES} pages; the window may be incomplete")
+    return tally(source, rows, start, end, airports, zone)
+
+
+def most(a, b):
+    """The larger observer count; None (a lookup that got no answer) gives way to a number."""
+    return b if a is None else a if b is None else max(a, b)
+
+
+def tally(source, rows, start, end, airports, zone):
+    """Rows (packets, or channel messages carrying "_msg") inside the window -> one check-in per radio, and the message count."""
     first, messages = {}, 0
     for p in sorted(rows, key=lambda r: r.get("first_seen") or r["timestamp"]):
         seen = datetime.strptime(p.get("first_seen") or p["timestamp"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
         if not (start <= seen < end):
             continue
-        r = decrypt(p.get("raw_hex") or "")
+        r = p.get("_msg") or decrypt(p.get("raw_hex") or "")
         if not r:
             continue
         sender, text, hops = r
@@ -253,9 +315,13 @@ def collect(source, start, end, airports, check_oldest=False, zone=None):
             "regions": sorted(set(p.get("distinct_iatas") or ([p["observer_iata"]] if p.get("observer_iata") else []))),
             **({"window": zone} if zone else {}),               # set only for a window after the first (Central)
             "_score": score,
+            "_hash": p.get("_hash"),
         }
     for c in first.values():
         c.pop("_score", None)
+        h = c.pop("_hash", None)
+        if h:                                                   # channel messages do not say who heard them
+            c["observers"], c["regions"] = heard_by(source, h)
     return fold(first), messages
 
 
@@ -342,10 +408,10 @@ def main():
             m = merged.get(sender)
             if not m or c["time"] < m["time"]:
                 if m:
-                    c["observers"] = max(c["observers"], m["observers"]); c["regions"] = sorted(set(c["regions"]) | set(m["regions"]))
+                    c["observers"] = most(c["observers"], m["observers"]); c["regions"] = sorted(set(c["regions"]) | set(m["regions"]))
                 merged[sender] = c
             else:
-                m["observers"] = max(m["observers"], c["observers"]); m["regions"] = sorted(set(m["regions"]) | set(c["regions"]))
+                m["observers"] = most(m["observers"], c["observers"]); m["regions"] = sorted(set(m["regions"]) | set(c["regions"]))
     if not used:
         sys.exit("no source could provide that window; not writing a partial log")
     checkins = sorted(fold(merged).values(), key=lambda c: c["time"])
@@ -374,7 +440,8 @@ def main():
         "sources": used,
         "about": "One check-in per radio heard by community observers between 6:57 and 7:13 PM on net nights, in two windows: "
                  "US Eastern time, then US Central time. Times are US Eastern; a check-in from the second window carries "
-                 "\"window\": \"Central\". No names, callsigns or message text are stored.",
+                 "\"window\": \"Central\". \"observers\" is null where the source did not answer how many heard it. "
+                 "No names, callsigns or message text are stored.",
         "nets": sorted(nets, key=lambda n: n["date"], reverse=True),
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
