@@ -17,8 +17,10 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - <https://corescope.chicagolandmesh.org> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
 - <https://indianahamradio.com/data/nets.json> (read by `tools/update_ham_nets.py`)
 - <https://indianahamradio.com/nets/schedule/> (read by `tools/update_ham_nets.py`)
+- <https://map.fwamesh.net> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
 - <https://map.meshcore.io/api/v1/nodes> (read by `tools/update_nodes.py`)
 - <https://map.okimesh.org> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
+- <https://scope.evvmesh.org> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
 - <https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1/query> (read by `tools/update_reference.py`)
 - <https://www.weather.gov/source/nwr/JS/CCL.js> (read by `tools/update_nwr.py`)
 - <https://www2.census.gov/programs-surveys/popest/datasets/2020-%d/counties/totals/co-est%d-alldata.csv> (read by `tools/update_reference.py`)
@@ -88,9 +90,11 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 ### #meshnet
 
 - [Find yours](https://www.airnav.com/airports/us/IN)
-- [Chicagoland Mesh's CoreScope](https://corescope.chicagolandmesh.org)
+- [Chicagoland Mesh](https://corescope.chicagolandmesh.org)
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
-- [OKI Mesh's CoreScope](https://map.okimesh.org)
+- [FWA Mesh](https://map.fwamesh.net)
+- [OKI Mesh](https://map.okimesh.org)
+- [EVVmesh](https://scope.evvmesh.org)
 
 ### #meshnetload
 
