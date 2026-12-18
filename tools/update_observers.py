@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from update_nodes import county_of   # same point-in-county test the map uses
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-SOURCES = ["https://map.okimesh.org", "https://corescope.chicagolandmesh.org"]
+SOURCES = ["https://map.okimesh.org", "https://corescope.chicagolandmesh.org", "https://map.fwamesh.net", "https://scope.evvmesh.org"]
 UA = "HOOP-observers/1.0 (+https://github.com/mutiny19/hoop)"
 
 

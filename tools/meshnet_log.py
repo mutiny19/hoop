@@ -32,9 +32,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "meshnet", "log.json")
 AIRPORTS = os.path.join(ROOT, "tools", "meshnet_airports.json")
 # Any CoreScope instance (same /api/packets) can be listed; check-ins are merged, one per sender across all of them.
-# OKI Mesh (Ohio, Kentucky, Indiana) and Chicagoland Mesh (reaches Northwest Indiana) run open ones.
+# OKI Mesh (Ohio, Kentucky, Indiana), Chicagoland Mesh (reaches Northwest Indiana), FWA Mesh (the Fort Wayne area),
+# and EVVmesh (the Evansville area) run open ones. A net night costs each of them two to four small requests.
 # LetsMesh and Waev publish no public API, so they are not read.
-SOURCES = ["https://map.okimesh.org", "https://corescope.chicagolandmesh.org"]
+SOURCES = ["https://map.okimesh.org", "https://corescope.chicagolandmesh.org", "https://map.fwamesh.net", "https://scope.evvmesh.org"]
 CHANNEL = "#meshnet"
 TZ = ZoneInfo("America/Indiana/Indianapolis")
 ZONES = [("Eastern", TZ), ("Central", ZoneInfo("America/Chicago"))]   # one window each, in this order; times in the log stay Eastern
@@ -162,8 +163,14 @@ def place(code, airports):
 # ---------- source ----------
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    for attempt in (1, 2):                                     # one more try, a minute later, if a source is slow to answer
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except OSError:
+            if attempt == 2:
+                raise
+            time.sleep(60)
 
 
 def iso(dt):
