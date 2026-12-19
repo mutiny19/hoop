@@ -12,7 +12,7 @@
 <meta property="og:title" content="#meshnet: the same check-in on every mesh, 8 PM where you are">
 <meta property="og:description" content="A radio check for the mesh: who is on, who replies, who is new. Ten minutes, Sundays and Thursdays at 8:00 PM local time. Check in from anywhere and see who can hear you.">
 <meta property="og:url" content="https://mutiny19.github.io/hoop/meshnet/">
-<meta property="og:image" content="https://mutiny19.github.io/hoop/assets/meshnet-social.png?v=4">
+<meta property="og:image" content="https://mutiny19.github.io/hoop/assets/meshnet-social.png?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="#meshnet: the MeshCore check-in, Sundays and Thursdays, 8:00 to 8:10 PM local time. Post an airport code near you.">
 <meta name="twitter:title" content="#meshnet: the same check-in on every mesh, 8 PM where you are">
 <meta name="twitter:description" content="A radio check for the mesh: who is on, who replies, who is new. Ten minutes, Sundays and Thursdays at 8:00 PM local time. Check in from anywhere and see who can hear you.">
-<meta name="twitter:image" content="https://mutiny19.github.io/hoop/assets/meshnet-social.png?v=4">
+<meta name="twitter:image" content="https://mutiny19.github.io/hoop/assets/meshnet-social.png?v=5">
 <meta name="twitter:image:alt" content="#meshnet: the MeshCore check-in, Sundays and Thursdays, 8:00 to 8:10 PM local time. Post an airport code near you.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://mutiny19.github.io/hoop/meshnet/", "name": "#meshnet: the same check-in on every mesh, 8 PM where you are", "description": "A radio check for the mesh: a ten-minute MeshCore check-in net open to anyone, Sundays and Thursdays at 8:00 PM, with check-ins from Indiana and its border counties on a map.", "isPartOf": {"@id": "https://mutiny19.github.io/hoop/#website"}}</script>
 <link rel="manifest" href="../manifest.webmanifest">
@@ -46,6 +46,9 @@ p { margin: 0; }
 section { display: grid; gap: 14px; }
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .fact { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+/* Corner ribbon on the "When" card for the new time; take the span and this rule out once the change is old news. */
+.fact.newtime { position: relative; overflow: hidden; padding-right: 64px; }
+.fact .ribbon { position: absolute; top: 20px; right: -52px; width: 180px; transform: rotate(45deg); background: #C8102E; color: #fff; font: 800 .68rem/22px var(--body); letter-spacing: .12em; text-align: center; white-space: nowrap; overflow: hidden; }
 .fact b { display: block; font: 600 .75rem/1 var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
 .fact span { font-weight: 600; }
 .bits { margin: 8px 0 0; display: grid; gap: 6px; font-size: .88rem; }
@@ -178,7 +181,7 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
     <h1>#meshnet</h1>
     <p class="lead">A radio check for the mesh: who is on, who replies, who is new. One channel, two evenings a week, ten minutes at 8:00 PM where you are. <b>Nobody owns it or runs it:</b> no net control, no sign-up, and no host city. <b>Check in. See who can hear you. Answer what you hear.</b> New? A first message here is a fine first message on the mesh.</p>
     <div class="facts">
-      <div class="fact"><b>When</b><span class="clock">8:00 to 8:10 PM, your local time</span><span>Sundays and Thursdays</span></div>
+      <div class="fact newtime"><span class="ribbon" aria-label="New time">NEW TIME · NEW TIME · NEW TIME</span><b>When</b><span class="clock">8:00 to 8:10 PM, your local time</span><span>Sundays and Thursdays</span></div>
       <div class="fact"><b>Where</b><span>The <span class="mono">#meshnet</span> channel on MeshCore, in every region</span><span class="utc">Meshtastic: a channel named <span class="mono">meshnet</span>, default key. Not logged.</span></div>
       <div class="fact"><b>Check in with</b><span class="mono">KUMP, Heltec V3, 4 months</span>
         <dl class="bits"><div><dt class="mono">KUMP</dt><dd>An airport code near you. A big airport's three letters (<span class="mono">IND</span>) work; your closest small airfield (<span class="mono">KUMP</span>) says more. The one part that must be there. <a href="https://www.airnav.com/airports/us/IN" target="_blank" rel="noopener">Find yours</a>.</dd></div><div><dt class="mono">Heltec V3</dt><dd>The radio you're sending from. Optional.</dd></div><div><dt class="mono">4 months</dt><dd>How long you've been on MeshCore, or "new". Optional.</dd></div></dl></div>
@@ -280,7 +283,7 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
     <p>What has worked for others is spreading the word where ham, GMRS, and off-grid people already are: Facebook groups, on-air nets, Discords, and club email lists. </p>
     <p>The image and the text each stand on their own, so use either or both.</p>
     <div class="share">
-      <figure><a href="../assets/meshnet-invite.png" download="meshnet-invite.png"><img src="../assets/meshnet-invite.png?v=10" alt="#meshnet invite: Sundays and Thursdays, 8:00 to 8:10 PM local time, on the #meshnet MeshCore hashtag channel. Post an airport code near you, then device and how long on the mesh; reply heard to each check-in you hear. A code in the corner opens this page." width="1080" height="1350" loading="lazy"></a><figcaption><a href="../assets/meshnet-invite.png" download="meshnet-invite.png">Download</a></figcaption></figure>
+      <figure><a href="../assets/meshnet-invite.png" download="meshnet-invite.png"><img src="../assets/meshnet-invite.png?v=11" alt="#meshnet invite: Sundays and Thursdays, 8:00 to 8:10 PM local time, on the #meshnet MeshCore hashtag channel. Post an airport code near you, then device and how long on the mesh; reply heard to each check-in you hear. A code in the corner opens this page." width="1080" height="1350" loading="lazy"></a><figcaption><a href="../assets/meshnet-invite.png" download="meshnet-invite.png">Download</a></figcaption></figure>
     </div>
     <div class="invite">
       <div class="head"><b>Text version</b><button class="copy" type="button" data-copy="invite-text">Copy</button></div>
@@ -356,7 +359,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
     <ul class="why">
       <li><a href="https://github.com/mutiny19/hoop/blob/main/FORKING.md#meshnet-log" target="_blank" rel="noopener">The mirroring guide</a> lists what to copy and what to change.</li>
       <li><a href="../assets/meshnet-invite-kit.png" download="meshnet-invite-kit.png">The blank invite</a> is the invite picture with no web address and an empty square for your own QR code.
-        <a class="kitpic" href="../assets/meshnet-invite-kit.png" download="meshnet-invite-kit.png"><img src="../assets/meshnet-invite-kit.png?v=4" alt="The #meshnet invite with an empty square in the corner marked for your own QR code" width="1080" height="1350" loading="lazy"></a></li>
+        <a class="kitpic" href="../assets/meshnet-invite-kit.png" download="meshnet-invite-kit.png"><img src="../assets/meshnet-invite-kit.png?v=5" alt="The #meshnet invite with an empty square in the corner marked for your own QR code" width="1080" height="1350" loading="lazy"></a></li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/tools/meshnet_log.py" target="_blank" rel="noopener">The collector</a> reads the <span class="mono">#meshnet</span> window from public CoreScopes and keeps one check-in per radio, with no names.</li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/.github/workflows/meshnet.yml" target="_blank" rel="noopener">The schedule</a> runs it on GitHub after each net, for free.</li>
       <li><a href="https://github.com/mutiny19/hoop/blob/main/meshnet/index.html" target="_blank" rel="noopener">This page</a> draws the map and list from <a href="https://github.com/mutiny19/hoop/blob/main/data/meshnet/log.json" target="_blank" rel="noopener">the log</a>.</li>
