@@ -33,11 +33,11 @@ OUT = os.path.join(ROOT, "data", "meshnet", "log.json")
 AIRPORTS = os.path.join(ROOT, "tools", "meshnet_airports.json")
 # Any CoreScope instance (same /api/packets) can be listed; check-ins are merged, one per sender across all of them.
 # OKI Mesh (Ohio, Kentucky, Indiana), Chicagoland Mesh (reaches Northwest Indiana), FWA Mesh (the Fort Wayne area),
-# and EVVmesh (the Evansville area) run open ones. Where a CoreScope lists #meshnet as a channel (OKI's does), a net
+# EVVmesh (the Evansville area), and NashMesh (the Nashville area, on Central time) run open ones. Where a CoreScope lists #meshnet as a channel (OKI's does), a net
 # night costs it a channel list, a page or two of that channel, and one small lookup per check-in kept; elsewhere,
 # two to four requests for the windows' group-text packets, which are decrypted here.
 # LetsMesh and Waev publish no public API, so they are not read.
-SOURCES = ["https://map.okimesh.org", "https://corescope.chicagolandmesh.org", "https://map.fwamesh.net", "https://scope.evvmesh.org"]
+SOURCES = ["https://map.okimesh.org", "https://corescope.chicagolandmesh.org", "https://map.fwamesh.net", "https://scope.evvmesh.org", "https://analyzer.nashme.sh"]
 CHANNEL = "#meshnet"
 TZ = ZoneInfo("America/Indiana/Indianapolis")
 ZONES = [("Eastern", TZ), ("Central", ZoneInfo("America/Chicago"))]   # one window each, in this order; times in the log stay Eastern
