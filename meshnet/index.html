@@ -261,6 +261,7 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
   <section aria-labelledby="bots-h" id="bots">
     <details class="fold big whyfold"><summary><h2 id="bots-h">Bots on #meshnet</h2></summary>
     <p><b>Guidance from what the net has taught so far, not a rule.</b> Whether bots check in is for your local mesh to decide. Talk it over near you: whether to include them, and what use one would be. If the answer where you are is no bots, be ready to take yours off. Check-ins are meant to come from radios you use or are testing; a bot you are testing can check in once or twice, but not as your only check-in.</p>
+    <p>People running one have taken to marking its messages, with <code>(bot)</code> or 🤖 at the start or the end, so a newcomer knows why it does not answer. A marked check-in still logs, and the log counts it as a bot's.</p>
     <p><b>Your local #meshnet is yours.</b> Do what grows the mesh, welcomes new users, and spreads knowledge.</p>
     <h3>Why not just load the mesh with them?</h3>
     <p>A busy mesh is one or two radios sending a lot. A loaded mesh is everyone sending a little, from everywhere, at once.</p>
@@ -302,7 +303,7 @@ You will only hear people your own mesh can reach. Quiet where you are? Spread t
 
 Everyone checks in. Been here a while? Answer the new ones too.
 
-Learned so far, as guidance: let your local mesh decide whether bots check in, and be ready to remove yours if the answer near you is no. Check in from radios you use or are testing; a bot is not your only check-in. Your local #meshnet is yours: do what grows the mesh, welcomes new users, and spreads knowledge.
+Learned so far, as guidance: let your local mesh decide whether bots check in, and be ready to remove yours if the answer near you is no. Check in from radios you use or are testing; a bot is not your only check-in. If you run one, mark its messages with (bot) or 🤖 so new people know why it does not answer. Your local #meshnet is yours: do what grows the mesh, welcomes new users, and spreads knowledge.
 
 It is the same everywhere. No one owns #meshnet or the idea: any mesh group can mirror it for its own area, add its own spin, and bring improvements back. Keep the channel, the days, and 7 PM local, so each net is comparable to the last. Mirror it: https://mutiny19.github.io/hoop/meshnet/#mirror
 
@@ -424,9 +425,10 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
     var c = net.checkins, airports = {}, devices = {};
     c.forEach(function (x) { airports[x.code] = 1; if (x.device) devices[x.device.toLowerCase()] = 1; });
     var maxObs = 0; c.forEach(function (x) { if (x.observers > maxObs) maxObs = x.observers; });
+    var bots = c.filter(function (x) { return x.bot; }).length;
     var older = {}; allNets.slice(allNets.indexOf(net) + 1).forEach(function (n) { n.checkins.forEach(function (x) { older[x.code] = 1; }); });
     var firsts = allNets.indexOf(net) < allNets.length - 1 ? Object.keys(airports).filter(function (k) { return !older[k]; }) : [];
-    var sum = c.length ? "<p class=\"sumline\">" + c.length + " check-in" + (c.length === 1 ? "" : "s") + " · " + Object.keys(devices).length + " device model" + (Object.keys(devices).length === 1 ? "" : "s") + " · " +
+    var sum = c.length ? "<p class=\"sumline\">" + c.length + " check-in" + (c.length === 1 ? "" : "s") + (bots ? " (" + bots + " marked as a bot's)" : "") + " · " + Object.keys(devices).length + " device model" + (Object.keys(devices).length === 1 ? "" : "s") + " · " +
       Object.keys(airports).length + " airport" + (Object.keys(airports).length === 1 ? "" : "s") + " · heard by up to " + maxObs + " observer" + (maxObs === 1 ? "" : "s") + (firsts.length ? "<br><span style=\"font-weight:400\">First time heard: " + firsts.map(esc).join(", ") + "</span>" : "") + "</p>" : "";
     var head = sum + "<div class=\"tally\"><div><b>" + c.length + "</b><span>check-in" + (c.length === 1 ? "" : "s") + "</span></div><div><b>" + Object.keys(airports).length +
       "</b><span>airport" + (Object.keys(airports).length === 1 ? "" : "s") + "</span></div><div><b>" + Object.keys(devices).length + "</b><span>device model" + (Object.keys(devices).length === 1 ? "" : "s") + "</span></div></div>";
@@ -437,7 +439,7 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
     }
     var rows = c.map(function (x) {
       return "<tr><td class=\"mono\">" + clock(x.time) + "</td><td><span class=\"mono\">" + esc(x.code) + "</span>" + (x.place ? "<br><small style=\"color:var(--muted)\">" + esc(x.city || x.place) + ", " + esc(x.state) + "</small>" : "") +
-        "</td><td>" + esc(x.device) + "</td><td class=\"mono\">" + months(x.months) + "</td><td class=\"mono\">" + x.hops + "</td><td class=\"mono\">" + (x.observers == null ? "–" : x.observers) + "</td></tr>";
+        "</td><td>" + esc(x.device) + (x.bot ? " <small style=\"color:var(--muted)\">(bot)</small>" : "") + "</td><td class=\"mono\">" + months(x.months) + "</td><td class=\"mono\">" + x.hops + "</td><td class=\"mono\">" + (x.observers == null ? "–" : x.observers) + "</td></tr>";
     }).join("");
     detail.innerHTML = live + head + "<details class=\"fold\"><summary>Show all " + c.length + " check-ins</summary><div class=\"tablewrap\" style=\"margin-top:12px\" tabindex=\"0\" role=\"region\" aria-label=\"All check-ins\"><table><thead><tr><th>Time</th><th>Airport</th><th>Device</th><th>On mesh</th><th title=\"Repeater hops when first heard\">Hops</th><th title=\"How many observers heard it\">Heard by</th></tr></thead><tbody>" +
       rows + "</tbody></table></div><p class=\"note\" style=\"margin-top:8px\">Hops: repeaters between the sender and the first observer that heard it. Heard by: how many observers caught it (a dash where the source did not say).</p></details>";

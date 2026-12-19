@@ -102,6 +102,18 @@ def _months(s):
     return round(float(m.group(1)) * UNIT[m.group(2)[0].lower()], 1) if m else None
 
 
+# People mark a bot's check-in so a newcomer knows why it does not answer: "(bot) KFWA, ...", "[bot]", "bot:", or a
+# robot emoji, at the start or the end. The mark is taken off before the check-in is read, and kept as "bot": true.
+_BOT = r"(?:[\(\[]\s*bot\s*[\)\]]|\U0001F916)"
+BOT_MARK = re.compile(rf"^\s*(?:{_BOT}|bot\b\s*[:\-–]?)\s*[:,\-–]?\s*|\s*{_BOT}\s*$|\s*{_BOT}(?=\s*[,·|;/])", re.I)
+
+
+def unmark_bot(text):
+    """('KFWA, T-Deck, 5 months', True) for '(bot) KFWA, T-Deck, 5 months'; the text unchanged and False when unmarked."""
+    out, n = BOT_MARK.subn("", text)
+    return (out.strip(), True) if n else (text, False)
+
+
 def parse_checkin(text, airports=None):
     """'KUMP, Wio L1 E-ink, 2 months' or 'IND · Heltec V3 · 4 mo' -> (code, device, months), else None.
     Without separators ('Ind Heltec 3 months') it is accepted only when the first word is a known airport code,
@@ -295,13 +307,17 @@ def tally(source, rows, start, end, airports, zone):
             continue
         sender, text, hops = r
         messages += 1
+        text, bot = unmark_bot(text)
         c = parse_checkin(text, airports)
         if not c:
             continue
         code, device, months = c
         score = bool(device) + (months is not None)
         key = (sender, device.lower())                         # one check-in per radio: a person may test several
+        bot = bot or bool(first.get(key, {}).get("bot"))        # marked once, marked for the net
         if key in first and first[key]["_score"] >= score:
+            if bot:
+                first[key]["bot"] = True
             continue                                            # keep each radio's most complete check-in
         lid, a = place(code, airports)
         first[key] = {
@@ -314,6 +330,7 @@ def tally(source, rows, start, end, airports, zone):
             "observers": p.get("observer_count") or 1,
             "regions": sorted(set(p.get("distinct_iatas") or ([p["observer_iata"]] if p.get("observer_iata") else []))),
             **({"window": zone} if zone else {}),               # set only for a window after the first (Central)
+            **({"bot": True} if bot else {}),                   # the sender marked it as a bot's
             "_score": score,
             "_hash": p.get("_hash"),
         }
@@ -440,7 +457,7 @@ def main():
         "sources": used,
         "about": "One check-in per radio heard by community observers between 6:57 and 7:13 PM on net nights, in two windows: "
                  "US Eastern time, then US Central time. Times are US Eastern; a check-in from the second window carries "
-                 "\"window\": \"Central\". \"observers\" is null where the source did not answer how many heard it. "
+                 "\"window\": \"Central\", and one its sender marked as a bot's carries \"bot\": true. \"observers\" is null where the source did not answer how many heard it. "
                  "No names, callsigns or message text are stored.",
         "nets": sorted(nets, key=lambda n: n["date"], reverse=True),
     }
