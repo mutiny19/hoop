@@ -33,7 +33,7 @@ body:
     attributes:
       label: The same everywhere
       options:
-        - label: We use the #meshnet channel, Sundays and Thursdays, 7:00 to 7:10 PM local time.
+        - label: We use the #meshnet channel, Sundays and Thursdays, 8:00 to 8:10 PM local time.
           required: true
         - label: This listing has no personal information.
           required: true

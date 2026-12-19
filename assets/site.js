@@ -45,7 +45,7 @@ document.querySelectorAll("button.copy[data-copy]").forEach(function (btn) {
   });
 });
 
-/* #meshnet clock, written once: Sundays and Thursdays 7:00 to 7:10 PM local time, so it is worked out in the visitor's own zone
+/* #meshnet clock, written once: Sundays and Thursdays 8:00 to 8:10 PM local time, so it is worked out in the visitor's own zone
    (Indiana's if the browser will not say). Change with data/nets.json, tools/meshnet_log.py and meshnet.yml.
    HOOP.net.next is used by the #meshnet page; the slim "Next #meshnet" bar below shows on every other page. */
 (function () {
@@ -53,9 +53,9 @@ document.querySelectorAll("button.copy[data-copy]").forEach(function (btn) {
   window.HOOP = window.HOOP || {};
   function parts(d, tz) { var o = {}; new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", weekday: "short" }).formatToParts(d).forEach(function (x) { o[x.type] = x.value; }); return o; }
   try { var mine = Intl.DateTimeFormat().resolvedOptions().timeZone; if (mine) { parts(new Date(), mine); NET = mine; } } catch (e) {}
-  function at7(y, m, d) { /* the instant it is 19:00 on y-m-d where the visitor is */
+  function at7(y, m, d) { /* the instant it is 20:00 on y-m-d where the visitor is */
     var t = Date.UTC(y, m - 1, d, 24, 0);
-    for (var i = 0; i < 2; i++) { var q = parts(new Date(t), NET), seen = Date.UTC(+q.year, +q.month - 1, +q.day, +q.hour % 24, +q.minute); t += Date.UTC(y, m - 1, d, 19, 0) - seen; }
+    for (var i = 0; i < 2; i++) { var q = parts(new Date(t), NET), seen = Date.UTC(+q.year, +q.month - 1, +q.day, +q.hour % 24, +q.minute); t += Date.UTC(y, m - 1, d, 20, 0) - seen; }
     return new Date(t);
   }
   /* the net start nearest to now in direction dir (+1: the one in progress or next; -1: the latest that has ended) */
@@ -82,11 +82,11 @@ document.querySelectorAll("button.copy[data-copy]").forEach(function (btn) {
     var now = new Date(), nx = HOOP.net.next(now), t;
     if (!nx) { bar.hidden = true; return; }
     var ms = nx - now;
-    if (ms <= 0) t = "<b>#meshnet is on now</b> (7:00 to 7:10 PM your time). Check in";
+    if (ms <= 0) t = "<b>#meshnet is on now</b> (8:00 to 8:10 PM your time). Check in";
     else {
       var m = Math.round(ms / 6e4), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), mi = m % 60;
       var left = d ? d + " d " + h + " h" : h ? h + " h " + mi + " min" : mi + " min";
-      t = "<b>Next #meshnet:</b> " + dayName(nx) + " 7:00 PM your time, in " + left;
+      t = "<b>Next #meshnet:</b> " + dayName(nx) + " 8:00 PM your time, in " + left;
     }
     if (logged && ms > 0) t = "<b>#meshnet logged:</b> " + logged + (logged === 1 ? " check-in" : " check-ins") + " last time. " + t.replace("<b>Next #meshnet:</b> ", "Next: ");
     bar.innerHTML = t + ' <span aria-hidden="true">→</span>';

@@ -32,14 +32,14 @@
   },
   {
    "day": "Sun",
-   "time": "19:00",
+   "time": "20:00",
    "name": "#meshnet",
    "freq": "MeshCore + Meshtastic",
    "access": "#meshnet",
    "type": "Mesh",
    "scope": "statewide", "link": "meshnet/",
    "checkin": "airport, device, months (KUMP, Heltec V3, 4 months)",
-   "note": "Ten-minute check-in net on the #meshnet channel, at 7:00 PM local time: Indiana's Central-zone counties check in an hour after the time shown. How to check in, and each net's check-ins, are on the #meshnet page. Postponed if there is severe weather or emergency traffic.",
+   "note": "Ten-minute check-in net on the #meshnet channel, at 8:00 PM local time: Indiana's Central-zone counties check in an hour after the time shown. How to check in, and each net's check-ins, are on the #meshnet page. Postponed if there is severe weather or emergency traffic.",
    "minutes": 10,
    "brief": "A radio check for the mesh · postponed if there's emergency traffic"
   },
@@ -267,14 +267,14 @@
   },
   {
    "day": "Thu",
-   "time": "19:00",
+   "time": "20:00",
    "name": "#meshnet",
    "freq": "MeshCore + Meshtastic",
    "access": "#meshnet",
    "type": "Mesh",
    "scope": "statewide", "link": "meshnet/",
    "checkin": "airport, device, months (KUMP, Heltec V3, 4 months)",
-   "note": "Ten-minute check-in net on the #meshnet channel, at 7:00 PM local time: Indiana's Central-zone counties check in an hour after the time shown. How to check in, and each net's check-ins, are on the #meshnet page. Postponed if there is severe weather or emergency traffic.",
+   "note": "Ten-minute check-in net on the #meshnet channel, at 8:00 PM local time: Indiana's Central-zone counties check in an hour after the time shown. How to check in, and each net's check-ins, are on the #meshnet page. Postponed if there is severe weather or emergency traffic.",
    "minutes": 10,
    "brief": "A radio check for the mesh · postponed if there's emergency traffic"
   },

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Log #meshnet check-ins from the MeshCore #meshnet hashtag channel.
 
-#meshnet runs Sundays and Thursdays at 7:00 PM local time for ten minutes. Indiana has two clocks, so this script reads two
-windows a night, 7:00 PM US Eastern and 7:00 PM US Central (an hour later), and merges them into one net: someone near the
+#meshnet runs Sundays and Thursdays at 8:00 PM local time for ten minutes. Indiana has two clocks, so this script reads two
+windows a night, 8:00 PM US Eastern and 8:00 PM US Central (an hour later), and merges them into one net: someone near the
 zone line who checks in at both is still one check-in per radio. Each window is read with a 3-minute buffer each side
-(6:57:00 through 7:12:59), and nothing outside the two is read, from CoreScope instances that store packets uploaded by community
+(7:57:00 through 8:12:59), and nothing outside the two is read, from CoreScope instances that store packets uploaded by community
 observers (OKI Mesh's map.okimesh.org by default; more can be listed in SOURCES), decrypts the public #meshnet channel itself, and keeps
 one check-in per radio (a person may check in from several).
 
@@ -42,7 +42,7 @@ CHANNEL = "#meshnet"
 TZ = ZoneInfo("America/Indiana/Indianapolis")
 ZONES = [("Eastern", TZ), ("Central", ZoneInfo("America/Chicago"))]   # one window each, in this order; times in the log stay Eastern
 NET_DAYS = {6: "Sun", 3: "Thu"}          # Python weekday numbers
-START, MINUTES = (18, 57), 16            # 6:57:00 up to, not including, 7:13:00: the 7:00-7:10 net plus 3 minutes each side
+START, MINUTES = (19, 57), 16            # 7:57:00 up to, not including, 8:13:00: the 8:00-8:10 net plus 3 minutes each side
 MAX_PAGES = 6                             # a net window is ~50-500 packets; never more than 3,000 per source
 SETTLE = timedelta(minutes=8)            # observers upload within seconds; a read this long after the window is final
 WAIT_MAX = timedelta(hours=5)             # --wait: the longest a run that started early sits until tonight's window is final
@@ -366,7 +366,7 @@ def main():
             sys.exit("--so-far only works on a net night")
         start, end = window_for(now.date())
         if not (start <= now < end):
-            sys.exit("--so-far only works on a net night between 6:57 PM Eastern and 7:13 PM Central")
+            sys.exit("--so-far only works on a net night between 7:58 PM Eastern and 8:13 PM Central")
         end, partial = now.replace(second=0, microsecond=0), True
     elif a.date:
         day = datetime.strptime(a.date, "%Y-%m-%d").date()
@@ -455,7 +455,7 @@ def main():
     log = {
         "channel": CHANNEL,
         "sources": used,
-        "about": "One check-in per radio heard by community observers between 6:57 and 7:13 PM on net nights, in two windows: "
+        "about": "One check-in per radio heard by community observers between 7:57 and 8:13 PM on net nights, in two windows: "
                  "US Eastern time, then US Central time. Times are US Eastern; a check-in from the second window carries "
                  "\"window\": \"Central\", and one its sender marked as a bot's carries \"bot\": true. \"observers\" is null where the source did not answer how many heard it. "
                  "No names, callsigns or message text are stored.",

@@ -84,7 +84,7 @@ page and its workflow together.
 #meshnet is the same everywhere, and it belongs to no one. Any mesh group, club, collective, or
 organization can run it for its own area, announce it under its own name, and add its own spin.
 
-**Keep the same:** the channel (`#meshnet`), the days (Sundays and Thursdays), the time (7:00 to 7:10 PM
+**Keep the same:** the channel (`#meshnet`), the days (Sundays and Thursdays), the time (8:00 to 8:10 PM
 local time, in every zone), the check-in format (airport code first, then device and months), and the
 postponement for severe weather or emergencies. The shared evening is the point: a set time when everyone near you is on, and a
 snapshot comparable from net to net.
