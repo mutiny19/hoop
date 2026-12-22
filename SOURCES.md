@@ -87,6 +87,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [NWO Mesh](https://nwomesh.com)
 - [OKI Mesh](https://okimesh.org)
 - [TennMesh](https://tennmesh.carrd.co)
+- [Southern Indiana Network (SIN)](https://w9win.org)
 
 ### #meshnet
 
