@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Archivo; src: url(FONTS/archivo.woff2) format("woff2"); font-weight: 100 900; }
+@font-face { font-family: Plex; src: url(FONTS/plex-mono-500.woff2) format("woff2"); font-weight: 500; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1080px; height: 1350px; background: linear-gradient(180deg, #16223C 0%, #0D1320 52%); color: #F6F4EE; font-family: Archivo, sans-serif; position: relative; overflow: hidden; }
+svg.art { position: absolute; inset: 0; width: 1080px; height: 1350px; z-index: 0; }
+main { position: relative; z-index: 2; padding: 128px 72px 0; }
+.eyebrow { font-weight: 800; font-size: 31px; letter-spacing: .13em; color: #F2B500; }
+h1 { font-size: 112px; font-weight: 900; line-height: 1.02; letter-spacing: -.02em; margin-top: 4px; }
+.sub { font-size: 40px; font-weight: 700; line-height: 1.22; margin-top: 20px; width: 590px; }
+.sub2 { font-size: 30px; line-height: 1.34; margin-top: 16px; color: #D6DCEA; width: 560px; }
+.row { display: grid; grid-template-columns: 178px 1fr; border-top: 2px solid #2B3852; padding: 20px 0 22px; }
+.row.first { margin-top: 44px; }
+.k { font-weight: 800; font-size: 29px; letter-spacing: .13em; color: #F2B500; padding-top: 11px; }
+.big { font-size: 45px; font-weight: 800; color: #fff; line-height: 1.15; }
+.v p { font-size: 30px; color: #D6DCEA; line-height: 1.34; margin-top: 8px; }
+.v b { color: #fff; font-weight: 800; }
+.code { display: inline-block; background: #F6F4EE; color: #16223C; font: 500 40px/1 Plex, monospace; padding: 14px 18px; border-radius: 8px; }
+.fmt { display: block; font: 500 24px/1.2 Plex, monospace; color: #F2B500; margin-top: 10px; }
+.newtag { display: inline-block; vertical-align: middle; margin-left: 14px; padding: 5px 12px 4px; border-radius: 6px; background: #C8102E; color: #fff; font-weight: 800; font-size: 22px; letter-spacing: .12em; line-height: 1.2; position: relative; top: -4px; }
+.foot { border-top: 2px solid #2B3852; padding-top: 18px; display: flex; gap: 26px; align-items: flex-end; font-size: 27px; line-height: 1.32; color: #D6DCEA; }
+.foot > div:first-child { flex: 1; }
+.foot b { color: #fff; }
+.url { font: 500 37px/1 Plex, monospace; color: #F2B500; margin-top: 14px; white-space: nowrap; }
+.qr { flex: none; text-align: center; }
+.qr img { display: block; width: 156px; height: 156px; border-radius: 8px; }
+.qr span { display: block; margin-top: 8px; font: 800 17px/1 Archivo, sans-serif; letter-spacing: .12em; color: #F2B500; }
+</style></head><body>
+<svg class="art" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg"></svg>
+<main>
+  <div class="eyebrow">A GIFT FROM THE MESH</div>
+  <h1>#meshnet</h1>
+  <p class="sub">Ten minutes of radio.<br>No assembly required.</p>
+  <p class="sub2">Put a live map on the big TV, check in, and let the relatives ask questions.</p>
+  <div class="row first"><div class="k">WHEN</div><div class="v"><div class="big">8:00 to 8:10 PM, your time<span class="newtag">NEW</span></div><p><b>Thu Dec 24, Sun Dec 27, and Thu Dec 31.</b><br>Then every Sunday and Thursday, like leftovers.</p></div></div>
+  <div class="row"><div class="k">WHERE</div><div class="v"><div class="big">#meshnet</div><p>MeshCore hashtag channel, all lowercase</p></div></div>
+  <div class="row"><div class="k">POST</div><div class="v"><span class="code">KUMP, Heltec V3, 4 months</span><span class="fmt">airport code, device, how long on the mesh</span><p>Any airport code near you works, even Grandma’s.<br><b>Reply “heard”</b> to each check-in you hear.</p></div></div>
+  <div class="foot"><div><b>Everyone checks in.</b> New? Start here.<br>No one owns or runs it. Emergency traffic always comes first.
+    <div class="url">mutiny19.github.io/hoop/meshnet</div></div>
+    <div class="qr"><img src="QRSRC" alt=""><span>MORE DETAILS</span></div></div>
+</main>
+<script>
+// Decoration only: a string of lights, snow, and a tree drawn as a mesh of nodes. It stands for no real node or link.
+var s=document.querySelector('.art'), n=7, h='';
+function r(){ n=(n*16807)%2147483647; return n/2147483647; }
+var C=['#F2B500','#E0344B','#3FB68B','#5AA9F0'];
+for(var i=0;i<60;i++) h+='<circle cx="'+(650+r()*430)+'" cy="'+(r()*530)+'" r="'+(1+r()*2.6)+'" fill="#fff" opacity="'+(.12+r()*.35)+'"/>';
+var c=0;
+for(var k=0;k<4;k++){ var x0=-20+k*280,x1=x0+280,y=18,sag=66;
+  h+='<path d="M'+x0+' '+y+' Q'+(x0+140)+' '+(y+sag*2)+' '+x1+' '+y+'" fill="none" stroke="#3D5075" stroke-width="4"/>';
+  for(var t=.12;t<.95;t+=.19){ var px=x0+280*t, py=y+4*sag*t*(1-t); var col=C[c++%4];
+    h+='<circle cx="'+px+'" cy="'+(py+20)+'" r="27" fill="'+col+'" opacity=".2"/><rect x="'+(px-6)+'" y="'+(py-2)+'" width="12" height="10" fill="#3D5075"/><ellipse cx="'+px+'" cy="'+(py+21)+'" rx="10" ry="14" fill="'+col+'"/>'; } }
+var X=835, rows=[[250,[0]],[325,[-48,44]],[405,[-96,-8,88]],[490,[-142,-52,46,138]],[580,[-184,-94,2,98,186]]], P=[];
+rows.forEach(function(w){P.push(w[1].map(function(d){return [X+d,w[0]+(r()-.5)*18];}));});
+function L(a,b,col,o,w){return '<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+col+'" stroke-width="'+w+'" opacity="'+o+'" stroke-linecap="round"/>';}
+h+='<g transform="translate(835 190) scale(.74) translate(-835 -190)">'; h+='<rect x="'+(X-13)+'" y="585" width="26" height="62" rx="4" fill="#5B4630"/>';
+for(var i=0;i<P.length;i++) for(var j=0;j<P[i].length;j++){ if(j+1<P[i].length) h+=L(P[i][j],P[i][j+1],'#3FB68B',.75,4);
+  if(i+1<P.length){ h+=L(P[i][j],P[i+1][j],'#3FB68B',.75,4)+L(P[i][j],P[i+1][j+1],'#3FB68B',.75,4);} }
+[[0,0,1,1],[1,1,2,1],[2,1,3,1],[3,1,4,0],[2,2,3,3],[3,3,4,3]].forEach(function(e){var a=P[e[0]][e[1]],b=P[e[2]][e[3]]; h+=L(a,b,'#F2B500',.28,16)+L(a,b,'#FFE08A',1,5);});
+c=1; P.forEach(function(w,i){w.forEach(function(p){ if(!i) return; var col=C[c++%4]; h+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="24" fill="'+col+'" opacity=".22"/><circle cx="'+p[0]+'" cy="'+p[1]+'" r="12" fill="'+col+'"/>'; });});
+var T=P[0][0], st=''; for(var i=0;i<10;i++){var a=-Math.PI/2+i*Math.PI/5,q=i%2?14:33; st+=(T[0]+q*Math.cos(a))+','+(T[1]+q*Math.sin(a))+' ';}
+[56,82].forEach(function(q,i){ [[-1,0],[1,1]].forEach(function(z){ var a=.6; h+='<path d="M'+(T[0]+z[0]*q*Math.cos(a))+' '+(T[1]-q*Math.sin(a))+' A'+q+' '+q+' 0 0 '+z[1]+' '+(T[0]+z[0]*q*Math.cos(a))+' '+(T[1]+q*Math.sin(a))+'" fill="none" stroke="#F2B500" stroke-width="6" stroke-linecap="round" opacity="'+(.9-i*.4)+'"/>';});});
+h+='<polygon points="'+st+'" fill="#F2B500"/></g>';
+s.innerHTML=h;
+</script></body></html>
