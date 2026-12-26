@@ -34,10 +34,9 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [ARRL Indiana Section](https://www.arrl.org/sections/view/indiana)
 - [ARRL: getting licensed](https://www.arrl.org/getting-licensed)
 - [Find an Indiana club](https://www.arrl.org/find-a-club)
-- [Ask on the Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
-- [Indiana Mesh Alliance's hosting guide](https://docs.indianamesh.org/books/repeater-hosting)
-- [Repeater checklist and naming](https://docs.indianamesh.org/books/repeater-hosting/page/repeater-operator-checklist)
-- [Setup walkthrough](https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time)
+- [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
+- [All their guides](https://docs.indianamesh.org/)
+- [Radio standards](https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards)
 - [Add yours](https://docs.meshcore.io/faq/#512-q-how-do-i-add-a-node-to-the-meshcore-map)
 - [Official docs and FAQ](https://docs.meshcore.io/)
 - [Hepburn tropo maps](https://www.dxinfocentre.com/tropo.html)
@@ -57,7 +56,6 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Repeater directory](https://www.repeaterbook.com)
 - [Official site and manual](https://reticulum.network)
 - <https://rflab.io>
-- [Discord's guide to adding an event](https://support.discord.com/hc/en-us/articles/4409494125719-Scheduled-Events)
 - [VHF propagation map](https://vhf.dxview.org/map?center=39.8,-86.2,6)
 - [Live traffic on Waev](https://waev.app/#/live-map/@39.85,-86.30,7.00z)
 - <https://www.weather.gov/>
@@ -71,14 +69,11 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [first-radio page](https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio)
 - [hosting guide](https://docs.indianamesh.org/books/repeater-hosting)
 - [Join the mesh in 5 steps](https://docs.indianamesh.org/books/getting-started/page/join-the-mesh-in-5-steps)
-- [naming convention](https://docs.indianamesh.org/books/repeater-hosting/page/repeater-naming-convention)
-- [operator checklist](https://docs.indianamesh.org/books/repeater-hosting/page/repeater-operator-checklist)
+- [Match the radio settings](https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards)
+- [Set up a repeater](https://docs.indianamesh.org/books/getting-started/page/setting-up-your-repeater-for-the-first-time)
 - [Set up your companion](https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time)
-- [CLI](https://docs.meshcore.io/cli_commands/)
-- [FAQ](https://docs.meshcore.io/faq/)
-- [MeshCore docs](https://docs.meshcore.io/)
+- [troubleshooting guides](https://docs.indianamesh.org/books/troubleshooting)
 - [EVVmesh](https://evvmesh.org)
-- [flasher](https://flasher.meshcore.io/)
 - [Indiana Mesh Alliance](https://indianamesh.org)
 - [MichMesh](https://michmesh.com)
 - [NashMesh](https://nashme.sh)
@@ -95,6 +90,8 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [NashMesh](https://analyzer.nashme.sh)
 - [Chicagoland Mesh](https://corescope.chicagolandmesh.org)
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
+- [repeater hosting](https://docs.indianamesh.org/books/repeater-hosting)
+- [troubleshooting](https://docs.indianamesh.org/books/troubleshooting)
 - [FWA Mesh](https://map.fwamesh.net)
 - [OKI Mesh](https://map.okimesh.org)
 - [EVVmesh](https://scope.evvmesh.org)
@@ -108,6 +105,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [ARRL band plan](https://www.arrl.org/band-plan)
 - [CHIRP](https://chirpmyradio.com/)
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
+- [Indiana Mesh Alliance's radio standards](https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards)
 - [47 CFR Part 95](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95)
 - [FRS](https://www.fcc.gov/general/family-radio-service-frs)
 - [GMRS](https://www.fcc.gov/general/general-mobile-radio-service-gmrs)
@@ -125,7 +123,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
 - [Guide](https://docs.indianamesh.org/books/maps-tools/page/corescope-reading-the-mesh-in-real-time)
 - [Guide](https://docs.indianamesh.org/books/maps-tools/page/getting-started-with-meshmapper)
-- [MeshCore's observer guide](https://docs.meshcore.io/faq/#38-q-how-do-i-make-my-repeater-an-observer-on-the-mesh)
+- [Indiana Mesh Alliance's observer guide](https://docs.indianamesh.org/books/getting-started/page/setting-up-an-observer)
 - [Broker settings](https://docs.okimesh.org/books/meshcore-I9o/page/mqtt-broker-settings)
 - [Node map](https://evvmesh.org/map)
 - [Open live traffic](https://evvmesh.org/live)
@@ -148,32 +146,6 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
 - [first-radio page](https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio)
 
-### For agencies
-
-- <https://blog.meshcore.io/2026/04/04/meshcore-map>
-- <https://blog.waev.app/blog/cert-mesh-network-activation/>
-- <https://blog.waev.app/blog/ham-radio-cert-emcomm-mesh/>
-- <https://blog.waev.app/blog/what-we-choose-not-to-know/>
-- <https://buymeacoffee.com/ripplebiz/the-year-review>
-- <https://citizenportal.ai/articles/10490316/vermont/windham-county/windham/town-upgrades-from-meshtastic-to-meshcore-to-join-regional-802mesh-network>
-- [Talk to Indiana Mesh](https://discord.gg/2uwyceSF37)
-- <https://docs.fcc.gov/public/attachments/DOC-406055A1.pdf>
-- [MeshCore documentation](https://docs.meshcore.io/)
-- <https://docs.okimesh.org/books/oki-mesh-alliance/page/500khz-testing>
-- <https://emnetwork.substack.com/p/the-mesh-is-already-here>
-- <https://files.asprtracie.hhs.gov/documents/state-of-response--collaboration-and-communication-in-the-aftermath-of-hurricane-helene.pdf>
-- <https://www.gdc.govt.nz/council/news/media-releases/back-up-comms-crucial-in-emergencies>
-- <https://hackaday.com/2025/12/06/lessons-learned-after-trying-meshcore-for-off-grid-text-messaging/>
-- <https://hackaday.com/2026/09/17/fcc-ism-rules-may-shatter-lora-mesh-communities/>
-- <https://map.meshcore.io>
-- <https://nodakmesh.org/blog/meshcore-emergency-preparedness>
-- <https://pugetmesh.org/meshcore/>
-- <https://technical.ly/workforce/wpamesh-western-pa-off-grid-radio-network/>
-- <https://vashonmesh.org/mesh-tech/emcomm/>
-- <https://www.wcjb.com/2026/07/11/marion-county-residents-build-off-grid-mesh-network-emergency-messaging/>
-- <https://www.wia.org.au/newsevents/news/2026/20260702-1/index.php>
-- <https://www.wtxl.com/news/local-news/in-your-neighborhood/monticello/monticello-council-considers-new-emergency-communication-system-proposal>
-
 ## Held in the data files
 
 Links the pages draw from data, such as each net's own site and each project.
@@ -181,11 +153,7 @@ Links the pages draw from data, such as each net's own site and each project.
 ### MeshCore settings (`data/settings/meshcore.json`)
 
 - <https://api.meshcore.nz/api/v1/config (official MeshCore radio presets, read live by the site)>
-- <https://blog.meshcore.io/2026/04/17/default-scope>
-- <https://docs.meshcore.io/cli_commands/ (MeshCore region management reference)>
-- <https://docs.meshcore.io/cli_commands/#region-management-v110>
 - <https://docs.meshcore.io/radio_presets/>
-- <https://docs.okimesh.org/books/oki-mesh-alliance/page/oki-mesh-region-scopes>
 
 ### Reticulum settings (`data/settings/reticulum.json`)
 
