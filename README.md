@@ -16,19 +16,22 @@ HOOP gathers the settings people in Indiana use and the nets, maps, and projects
 | Path | What |
 |---|---|
 | [`index.html`](index.html) | Home: one statewide map with a ducting estimate, MeshCore repeaters, nets with their rough reach, and National Weather Service alerts, then a card per radio system (a link to the official guide, then the settings used in Indiana) |
-| [`meshcore/`](meshcore/) | Where to start with MeshCore in Indiana: links to Indiana Mesh Alliance's walkthroughs and MeshCore's own tools, a short glossary, and the nearby groups |
+| [`meshcore/`](meshcore/) | Where to start with MeshCore in Indiana: links to Indiana Mesh Alliance's guides, and the nearby groups |
 | [`meshnet/`](meshnet/) | #meshnet, a radio check for the mesh: a MeshCore check-in on the same channel, days, and time everywhere; Indiana's check-in log; how another area can mirror it, with a blank invite to make its own |
 | [`channels/`](channels/) | Every net by day, and a listen-only channel list builder for CHIRP |
 | [`live/`](live/) | Where to watch live MeshCore traffic, and how to run an observer |
 | [`projects/`](projects/) | Off-grid projects made or used in Indiana, in each project's own words |
 | [`gifts/`](gifts/) | Seasonal gift guide: starter kits by budget, one example per kind of gear |
-| [`emergency/`](emergency/) | For agencies: how emergency groups use off-grid mesh, with citations. Written October 2026 and not kept current |
-| [`advanced/`](advanced/), [`picker/`](picker/) | Hidden (unlinked, noindex): region-tag proposals for repeater owners, kept for when the community wants them |
+| `emergency/`, `advanced/`, `picker/` | Retired December 2026: each is a short page pointing to the archive |
 | [`meshnetload/`](meshnetload/) | A record of a load-bot attempt that showed little; noindex, and linked only from the #meshnet page's "Why not just load it with bots?" |
-| [`resources/`](resources/) | Printables: the two-sided MeshCore handout and a net card |
+| [`resources/`](resources/) | Printables: a net card |
 | [`data/`](data/) | Everything the pages show, as JSON: the repeater inventory, nets, channels, settings, projects, check-in log, and reference data |
 | [`tools/`](tools/) | The scripts the scheduled jobs run, and the checks to run before a commit |
 | [`assets/`](assets/) | Shared styles, scripts, fonts, and images |
+
+## Archive
+
+In December 2026 HOOP's MeshCore material was cut back to the basic settings, and the rest now points to [Indiana Mesh Alliance's docs](https://docs.indianamesh.org/). The full site as it was, with the channel lists, repeater settings, region proposals and picker, county figures, two-sided handout, and agencies article, is kept in the branch [`archive/2026-12-25-full-meshcore`](https://github.com/mutiny19/hoop/tree/archive/2026-12-25-full-meshcore) for anyone to reuse under the same MIT license.
 
 ## Where the data comes from
 

@@ -4,7 +4,7 @@
 Run by changelog.yml after each push (it needs the full history: fetch-depth 0).
 A page's date is the newest commit to the page itself or to the files listed
 beside it here, so a page that shows a data file is dated when that data changes.
-Hidden pages (advanced/, picker/) are left out on purpose. Add a new page here.
+Retired pages (advanced/, emergency/, picker/) are left out on purpose. Add a new page here.
 
     python3 tools/make_sitemap.py
 """
@@ -21,9 +21,7 @@ PAGES = [  # address under BASE, then the files whose changes count as the page 
     ("live/", ["live/index.html"]),
     ("projects/", ["projects/index.html", "data/projects.json"]),
     ("gifts/", ["gifts/index.html", "data/gifts.json"]),
-    ("emergency/", ["emergency/index.html"]),
     ("resources/indy-metro-net-card.pdf", ["resources/indy-metro-net-card.pdf"]),
-    ("resources/meshcore-pamphlet.pdf", ["resources/meshcore-pamphlet.pdf"]),
 ]
 
 

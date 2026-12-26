@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /advanced/
-Disallow: /picker/
 
 Sitemap: https://mutiny19.github.io/hoop/sitemap.xml

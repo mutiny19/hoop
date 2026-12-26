@@ -69,9 +69,8 @@ page and its workflow together.
 | Statewide ham nets | `tools/update_ham_nets.py`, `.github/workflows/hamnets.yml` | this reads Indiana Ham Radio's open data. Point it at an equivalent feed for your area, or delete the script, the workflow, and `data/ham-nets.json` |
 | Weather radio stations | `tools/update_nwr.py` | change the state |
 | Observer counts | `tools/update_observers.py` → `SOURCES` | the CoreScope instances your observers report to |
-| Agencies article | `emergency/index.html` | written for Indiana in October 2026; rewrite it or remove the page |
 | Printable guides | `resources/*.pdf` | made by hand for Indiana; replace or remove |
-| Region proposals | `advanced/`, `picker/` | hidden pages with Indiana's county outlines and tags; delete them unless your community wants the same thing |
+| Retired pages | `emergency/`, `advanced/`, `picker/` | short pointers to the archive branch; delete them |
 
 ### After you add or remove a data job
 

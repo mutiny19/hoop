@@ -14,7 +14,7 @@
     if (d < 60) return Math.round(d) + " d";
     return Math.round(d / 30) + " mo";
   };
-  var stats = {}, alertCount = null, lastNet = null, obs = null, netsOnAir = null, netsSoon = null;
+  var stats = {};
 
   /* ---------- MeshCore repeaters (nightly inventory) ---------- */
   fetch("data/meshcore-nodes.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
@@ -31,16 +31,7 @@
     var stale = Date.now() - Date.parse(d.generated) > 3 * 86400000;   // the nightly job should never be this far behind
     $("srcbadge").textContent = "REPEATERS: MAP.MESHCORE.IO, " + date + (stale ? " (STALE: NIGHTLY UPDATE HAS STOPPED)" : "") + " · ALERTS: NWS, LIVE";
     if (stale) { $("srcbadge").style.background = "#FFA8A8"; $("srcbadge").innerHTML += ' · <a href="https://github.com/mutiny19/hoop/actions" target="_blank" rel="noopener" style="color:#16223C">check the nightly job</a>'; }
-    $("healthDate").textContent = "MAP FEED " + date;
-    /* newest first: "added" is the day the official map first listed the repeater */
-    var newest = d.repeaters.filter(function (r) { return r.in && r.added && Date.now() - Date.parse(r.seen) < 30 * 86400000; })   /* heard lately too: the map sometimes lists an old advert as a new entry */.sort(function (a, b) { return a.added < b.added ? 1 : a.added > b.added ? -1 : 0; }).slice(0, 6);
-    $("health").innerHTML = newest.map(function (r) {
-      var days = (Date.now() - Date.parse(r.seen)) / 86400000, c = days < 2 ? "#40C057" : days < 30 ? "#FAB005" : "#FA5252";
-      return '<div><span><span class="dot" style="background:' + c + '"></span>' + esc(r.name || "(no name)") + (r.county ? ' <small style="color:var(--map-muted)">' + esc(r.county) + " Co</small>" : "") + "</span><span>added " + ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+r.added.slice(5, 7) - 1] + " " + +r.added.slice(8, 10) + "</span></div>";
-    }).join("") || '<div class="empty">The list fills in after tonight\'s update.</div>';
-    renderCoverage(d);
-    renderTiles();
-    HOOP.repeaters = d.repeaters; HOOP.counties = d.counties; HOOP.project = P; window.dispatchEvent(new Event("hoop:repeaters"));
+    HOOP.repeaters = d.repeaters; HOOP.project = P; window.dispatchEvent(new Event("hoop:repeaters"));
   }).catch(function () {
     $("pillCount").textContent = " (map data unavailable right now)";
   });
@@ -133,7 +124,6 @@
     return zone && county ? "https://forecast.weather.gov/showsigwx.php?warnzone=" + zone + "&warncounty=" + county : "https://www.weather.gov/";
   }
   function renderAlertList(feats) {
-    alertCount = feats.length;
     var box = $("alerts");
     if (!feats.length) box.innerHTML = '<div class="empty">No active National Weather Service alerts for Indiana right now.</div>';
     else {
@@ -148,15 +138,9 @@
       }).join("") + (feats.length > 6 ? '<div class="empty">' + (feats.length - 6) + ' more at <a href="https://www.weather.gov/" target="_blank" rel="noopener">weather.gov</a></div>' : "");
     }
     $("alertsTime").textContent = "Checked " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) + " · refreshes every 3 min";
-    renderTiles();
   }
   loadAlerts();
   setInterval(loadAlerts, 3 * 60 * 1000);
-
-  /* ---------- last #meshnet, from the check-in log ---------- */
-  fetch("data/meshnet/log.json").then(function (r) { return r.json(); }).then(function (d) {
-    var n = (d.nets || [])[0]; if (n) { lastNet = { n: (n.checkins || []).length, date: n.date }; renderTiles(); }
-  }).catch(function () {});
 
   /* ---------- nets (data/nets.json, US Eastern): 3-4 live or upcoming ---------- */
   var netData = null, netSel = null, netShown = {};
@@ -253,29 +237,7 @@
     if (focusKey) { var f = $("netlist").querySelector('[data-key="' + focusKey.replace(/"/g, '\\"') + '"]'); if (f) f.focus({ preventScroll: true }); }   // the list is rebuilt every second: keep keyboard focus on the picked net without scrolling the page back to it
     netShown = {}; shown.forEach(function (o) { netShown[o.net.name + "|" + o.start.toISOString()] = o; });
     if (netSel && !netShown[netSel]) { netSel = null; drawNet(null); }   // its slot ended: clear the circle
-    var a = live.length, b = next.filter(function (o) { return o.start - now <= 3600000; }).length;
-    if (a !== netsOnAir || b !== netsSoon) { netsOnAir = a; netsSoon = b; renderTiles(); }
   }
-
-  /* ---------- dashboard ---------- */
-  fetch("data/observers.json").then(function (r) { return r.json(); }).then(function (d) { obs = d; renderTiles(); }).catch(function () {});
-  function renderTiles() {
-    var T = [
-      ["Indiana repeaters, heard 30 d", stats.in_repeaters_30d, "of " + (stats.in_repeaters || "?") + " on the map", "#F4F2EC"],
-      ["Neighbor-state repeaters", stats.neighbor_repeaters_30d, "heard in 30 days, on this map", "#F4F2EC"],
-      ["Active NWS alerts", alertCount, "Indiana, live", alertCount ? "#FFA94D" : "#F4F2EC"],
-      ["Nets on air", netsOnAir, "plus starting within 1 h: " + (netsSoon == null ? "…" : netsSoon), netsOnAir ? "#FF6B6B" : "#F4F2EC"],
-      ["Indiana observers, 30 d", obs ? obs.total : null, obs ? "in " + Object.keys(obs.counties || {}).length + ' counties · <a href="live/#obs-h">add one</a>' : "feeding the live views", "#F4F2EC"],
-      ["Last #meshnet check-ins", lastNet ? lastNet.n : null, lastNet ? "net of " + lastNet.date : "from the log", "#F4F2EC"]
-    ];
-    function html(rows) {
-      return rows.map(function (t) {
-        return '<div class="tile"><div class="k">' + t[0] + '</div><div class="v" style="color:' + t[3] + '">' + (t[1] == null ? "…" : esc(t[1])) + '</div><div class="s">' + t[2] + "</div></div>";
-      }).join("");
-    }
-    $("mctiles").innerHTML = html([T[0], T[1], T[4], T[5]]);
-  }
-  renderTiles();
 
   /* ---------- phones: the panel under the map shows alerts and the next two nets, then a button for the rest ---------- */
   (function () {
@@ -389,46 +351,6 @@
       });
   }
 
-  /* ---------- interstate coverage + people per active repeater: nightly from the MeshCore Map and Census data ---------- */
-  var ROADS = [["I-64", ["Posey", "Vanderburgh", "Gibson", "Warrick", "Spencer", "Dubois", "Perry", "Crawford", "Harrison", "Floyd"]], ["I-65", ["Lake", "Jasper", "Newton", "White", "Tippecanoe", "Clinton", "Boone", "Marion", "Hendricks", "Shelby", "Johnson", "Bartholomew", "Jackson", "Scott", "Clark"]], ["I-69", ["Steuben", "DeKalb", "Allen", "Huntington", "Wells", "Grant", "Delaware", "Madison", "Hamilton", "Marion", "Monroe", "Greene", "Daviess", "Pike", "Gibson", "Warrick", "Vanderburgh"]], ["I-70", ["Vigo", "Clay", "Putnam", "Hendricks", "Morgan", "Marion", "Hancock", "Henry", "Wayne"]], ["I-74", ["Vermillion", "Fountain", "Montgomery", "Hendricks", "Boone", "Marion", "Shelby", "Decatur", "Rush", "Ripley", "Franklin", "Dearborn"]], ["I-80/90", ["Lake", "Porter", "LaPorte", "St. Joseph", "Elkhart", "LaGrange", "Steuben"]], ["I-94", ["Lake", "Porter", "LaPorte"]]];   // Indiana counties each interstate passes through (geography)
-  function renderCoverage(d) {
-    var C = d.counties || {}, cls = function (c) { var v = C[c]; return !v || !v[0] ? ["c-need", "no repeater heard"] : v[1] ? ["c-ok", "covered"] : ["c-quiet", "repeater quiet 30+ days"]; };
-    $("cov").innerHTML = ROADS.map(function (r) {
-      return '<div class="road"><span>' + r[0] + '</span><div class="cty">' + r[1].map(function (c) {
-        var k = cls(c), v = C[c] || [0, 0];
-        return '<span class="' + k[0] + '" title="' + c + ": " + k[1] + " (" + v[0] + " repeaters, " + v[1] + ' heard in 30 days)">' + c + "</span>";
-      }).join("") + "</div></div>";
-    }).join("");
-    var roadsOf = {};
-    ROADS.forEach(function (r) { r[1].forEach(function (c) { (roadsOf[c] = roadsOf[c] || []).push(r[0]); }); });
-    var rank = Object.keys(C).filter(function (k) { return C[k][2]; }).sort(function (a, b) {
-      return C[b][2] / Math.max(C[b][1], 0.5) - C[a][2] / Math.max(C[a][1], 0.5);
-    }).slice(0, 5);
-    $("needs").innerHTML = rank.map(function (k) {
-      var v = C[k];
-      return '<div class="county"><b>' + esc(k) + '</b><span class="w">' + (roadsOf[k] ? roadsOf[k].join(", ") : "No interstate") + '</span><span class="p">' +
-        v[2].toLocaleString() + " people<em>" + v[0] + " repeater" + (v[0] === 1 ? "" : "s") + ", " + v[1] + " active</em></span></div>";
-    }).join("");
-    renderProgress(Object.keys(C).length || 92, d.stats.in_counties_with_active);
-    $("covDate").textContent = $("needsDate").textContent = "MeshCore Map " + d.generated.slice(0, 10) + " · Census population";
-  }
-
-  /* counties with an active repeater; the change since last month shows only once the nightly history holds a day at least 28 days back */
-  function renderProgress(total, n) {
-    $("progFill").style.width = Math.round(100 * n / total) + "%";
-    var bar = $("progFill").parentNode; bar.setAttribute("aria-valuemax", total); bar.setAttribute("aria-valuenow", n);
-    var txt = "<b>" + n + " of " + total + "</b> Indiana counties have a repeater heard in the last 30 days.";
-    $("progText").innerHTML = txt;
-    fetch("data/meshcore-history.json").then(function (r) { return r.json(); }).then(function (h) {
-      var cut = new Date(Date.now() - 28 * 86400000).toISOString().slice(0, 10);
-      var old = h.filter(function (x) { return x.date <= cut; }).pop();
-      if (!old) return;
-      var dlt = n - old.counties;
-      $("progText").innerHTML = txt + " " + (dlt > 0 ? "+" + dlt + " since " + old.date + "." : dlt < 0 ? dlt + " since " + old.date + "." : "No change since " + old.date + ".");
-    }).catch(function () {});
-  }
-
-
   /* ---------- settings accordion ---------- */
   var PROTOS = [
     { id: "gmrs", netcard: true, name: "GMRS", tagline: "Thirty-five dollars, no exam, and a repeater on a hill: the quickest legal way to talk across a county.", meta: "$35 license, no exam · Voice", status: "Quick reference · reviewed 2026-10-15",
@@ -441,52 +363,15 @@
       links: [["ARRL: getting licensed", "arrl.org", "https://www.arrl.org/getting-licensed"], ["Indiana Ham Radio", "Made in Indiana: clubs, repeaters, nets, exams, and hamfests in all 92 counties", "https://indianahamradio.com/"], ["Find an Indiana club", "ARRL club search", "https://www.arrl.org/find-a-club"], ["ARRL Indiana Section", "arrl.org", "https://www.arrl.org/sections/view/indiana"], ["Repeater directory", "RepeaterBook", "https://www.repeaterbook.com"], ["APRS live map", "aprs.fi: packet stations on 2 m, as they report", "https://aprs.fi/#!lat=39.8&lng=-86.2&z=8"]] },
     { id: "meshcore", name: "MeshCore", then: 'Then <a href="meshcore/">where to start in Indiana</a>: step-by-step guides and the groups near you.',
       tagline: "Texts that hop repeater to repeater with no carrier, no account, no bill. The repeaters are the network.", meta: "No license · Text · 915 MHz", status: "Radio: MeshCore's own {PN} preset, unmodified",
-      views: {
-        companion: {
-          label: "Companion",
-          note: "Companions are set up in the MeshCore app; there's nothing to type in a CLI. Tap a channel to copy its name, then add it in the app.",
-          rows: [
-            ["Firmware", "Companion (Bluetooth), from the web flasher"],
-            ["Radio preset", "{PN}: {R}"],
-            ["Path hash size", "2 bytes on most Indiana repeaters; match the repeaters near you. The MeshCore FAQ shows how to change it"],
-            ["Region / scope", "Rarely used; ask your local group before setting one"],
-            ["Channels", "Public is built in. Add:", null, ["#meshnet", "#porchlight", "#emergency", "#meshcore", "#skywarn", "#weather", "#wx", "#test"]],
-            ["Area channels", "By area, named for the nearest airport (#nwi is northwest Indiana). Only #nei is confirmed, by NEIMesh for northeast Indiana; the rest are unconfirmed until a local group says so. Your local group's own list wins:", null, ["#ind", "#nei", "#sbn", "#evv", "#laf", "#bmg", "#huf", "#mie", "#nwi", "#sdf", "#cvg"]],
-            ["First thing to send", "A flood advert, so people and repeaters learn about you"]
-          ]
-        },
-        repeater: {
-          label: "Repeater",
-          note: "Radio: MeshCore's official {PN} preset, read live. The other values are a common starting point; the MeshCore CLI reference explains each one, and your local group may differ. Regions: rarely used; ask others in your area whether they use them on repeaters or companions before setting one.",
-          copyAll: "set radio {RC}\nset path.hash.mode 1\nset advert.interval 0\nset flood.advert.interval 47",
-          copyAllNote: "Copy all is for firmware 1.16 and newer; it sets no region, matching the advice above. Copy multi.acks and your name separately; edit the name first. Regions are opt-in \u2014 use an alternative below only once you\u2019ve checked with your area.",
-          alts: [
-            ["Radio on openHop", "Spaces instead of commas, then restart openHop.", "set radio {RS}"],
-            ["Path hash mode", "Firmware 1.14 or newer. Older firmware doesn't have this setting; leave it."],
-            ["Regions on firmware 1.15 and openHop", "No region def: add one region per line. Put us first (openHop matches the parent by its first letters).", "region put us\nregion put us-in us\nregion put us-oh us\nregion put us-ky us\nregion put us-mi us\nregion put us-il us"],
-            ["Regions on firmware 1.14 and older", "Same region put lines, then turn flooding on for each one.", "region allowf us\nregion allowf us-in\nregion allowf us-oh\nregion allowf us-ky\nregion allowf us-mi\nregion allowf us-il"]
-          ],
-          rows: [
-            ["Radio ({PN} preset)", "{R}", "set radio {RC}", null, true],
-            ["Path hash mode", "1 (2-byte)", "set path.hash.mode 1", null, true],
-            ["Zero-hop advert", "0 (off)", "set advert.interval 0"],
-            ["Flood advert", "every 47 h", "set flood.advert.interval 47"],
-            ["multi.acks", "1 rural · 0 urban", "set multi.acks 1"],
-            ["Regions", "Nothing required. Neighboring groups publish their own region names; the MeshCore CLI reference covers the commands"]
-          ]
-        },
-        observer: {
-          label: "Observer",
-          note: "An observer uploads the packets it hears, so Indiana shows up on the live maps and the #meshnet log. It doesn't change how messages route.",
-          rows: [
-            ["Radio preset", "{PN}: {R}, the same as everyone"],
-            ["Setup and networks", "On the Live page, under Help fill the live views"]
-          ]
-        }
-      },
-      links: [["Official docs and FAQ", "docs.meshcore.io", "https://docs.meshcore.io/"], ["Web flasher", "flasher.meshcore.io", "https://flasher.meshcore.io/"], ["Setup walkthrough", "Indiana Mesh Alliance docs", "https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time"], ["Repeater checklist and naming", "Indiana Mesh Alliance docs", "https://docs.indianamesh.org/books/repeater-hosting/page/repeater-operator-checklist"], ["MeshCore Map", "map.meshcore.io", "https://map.meshcore.io"], ["Printable handout", "What MeshCore is, on two sides (PDF)", "resources/meshcore-pamphlet.pdf"]] },
+      note: "In the MeshCore app, pick the preset; the commands are for repeaters. These match Indiana Mesh Alliance's radio standards. Channels, repeater setup, and troubleshooting are in their docs.",
+      rows: [
+        ["Radio preset", "{PN}: {R}", "set radio {RC}"],
+        ["Path hash size", "2 bytes on most Indiana repeaters; match the repeaters near you", "set path.hash.mode 1"],
+        ["Region / scope", "Leave blank"]
+      ],
+      links: [["Official docs and FAQ", "docs.meshcore.io", "https://docs.meshcore.io/"], ["Radio standards", "Indiana Mesh Alliance docs", "https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards"], ["All their guides", "Indiana Mesh Alliance docs", "https://docs.indianamesh.org/"], ["Web flasher", "flasher.meshcore.io", "https://flasher.meshcore.io/"], ["MeshCore Map", "map.meshcore.io", "https://map.meshcore.io"]] },
     { id: "meshtastic", name: "Meshtastic", tagline: "Every radio relays, so the network exists wherever a few people are standing.", meta: "No license · Text · 915 MHz · Few Indiana users today", status: "Defaults · few Indiana users",
-      note: "Few active users in Indiana right now. The stock defaults work here; if you run it, the report link below is how it gets listed here.",
+      note: "Few active users in Indiana right now. The stock defaults work here; if you run it, a GitHub issue is how it gets listed here.",
       rows: [["Region", "US"], ["Modem preset", "LongFast (default)"], ["Primary channel", "LongFast (default)"], ["#meshnet channel", "A secondary channel with this name (no #) and the default key. Separate from MeshCore's #meshnet, and not logged yet:", null, ["meshnet", "AQ=="]], ["MQTT", "Off by default"]],
       links: [["Official site and docs", "meshtastic.org", "https://meshtastic.org"], ["Source", "github.com/meshtastic", "https://github.com/meshtastic"]] },
     { id: "reticulum", name: "Reticulum", tagline: "Encrypted end to end over anything that moves bits: LoRa, Wi-Fi, packet, or the internet.", meta: "Advanced · depends on link · Text, files", status: "What early users run · no statewide network yet",
@@ -497,7 +382,7 @@
       rows: [["RNode frequency", "915.000 MHz"], ["Bandwidth", "125 kHz"], ["Spreading factor", "SF9"], ["Coding rate", "CR5"], ["TX power", "Set for your hardware"]],
       links: [["Official site and manual", "reticulum.network", "https://reticulum.network"], ["Source", "Reticulum on GitHub", "https://github.com/markqvist/Reticulum"], ["Sideband app", "Sideband on GitHub", "https://github.com/markqvist/Sideband"], ["Report a change", "GitHub", "https://github.com/mutiny19/hoop/issues/new?template=settings-change.yml"]] }
   ];
-  var open = {}, view = { meshcore: "companion" }, clips = [];
+  var open = {}, clips = [];
   function clip(text) { clips.push(text); return clips.length - 1; }
   var PRESET = { title: "USA", frequency: "910.525", bandwidth: "62.5", spreading_factor: "7", coding_rate: "5" };
   function fillP(s) {
@@ -512,31 +397,22 @@
     if (e && e.frequency) { PRESET = e; renderAcc(); }
   }).catch(function () {});
   function settingsCard(p) {
-    var v = p.views ? p.views[view[p.id]] : null, rows = (v ? v.rows : p.rows).map(function (r) { return r.map(function (x, i) { return i < 3 ? fillP(x) : x; }); }), note = fillP(v ? v.note : p.note);
-    var seg = !p.views ? "" : '<div class="seg" role="group" aria-label="Show settings for">' + Object.keys(p.views).map(function (k) {
-      return '<button type="button" data-view="' + p.id + ":" + k + '" aria-pressed="' + (view[p.id] === k) + '">' + p.views[k].label + "</button>";
-    }).join("") + "</div>";
+    var rows = p.rows.map(function (r) { return r.map(function (x, i) { return i < 3 ? fillP(x) : x; }); }), note = fillP(p.note);
     var body = rows.map(function (r) {
       var val = esc(r[1]);
       if (r[3]) val += '<span class="chips">' + r[3].map(function (c) { return '<button type="button" class="chipcopy" data-clip="' + clip(c) + '" title="Copy ' + esc(c) + '">' + esc(c) + "</button>"; }).join("") + "</span>";
       if (r[2]) val += '<span class="cmd"><code>' + esc(r[2]) + '</code><button type="button" class="mini" data-clip="' + clip(r[2]) + '" aria-label="Copy ' + esc(r[2]) + '">Copy</button></span>';
-      var mark = r[4] ? ' <span class="diff" title="Different on older firmware or openHop" aria-label="Different on older firmware or openHop">◆</span>' : "";
-      return "<div" + (r[2] ? ' class="has-cmd"' : "") + "><span>" + esc(r[0]) + mark + "</span><span>" + val + "</span></div>";
+      return "<div" + (r[2] ? ' class="has-cmd"' : "") + "><span>" + esc(r[0]) + "</span><span>" + val + "</span></div>";
     }).join("");
-    var alts = v && v.alts ? '<div class="alts"><b><span class="diff" aria-hidden="true">◆</span> Different on older firmware or openHop</b>' + v.alts.map(function (a) {
-        var cmd = fillP(a[2]);
-        return "<div><span>" + esc(a[0]) + "</span><span>" + esc(a[1]) + (cmd ? '<span class="cmd"><code>' + esc(cmd).replace(/\n/g, "<br>") + '</code><button type="button" class="mini" data-clip="' + clip(cmd) + '">Copy</button></span>' : "") + "</span></div>";
-      }).join("") + "</div>" : "";
-    var src = v && v.copyAll ? v : p.copyAll ? p : null, lbl = (src && src.copyAllLabel) || "Copy all repeater CLI";
+    var src = p.copyAll ? p : null, lbl = (src && src.copyAllLabel) || "Copy all";
     var all = src ? '<button type="button" class="btn copy" data-clip="' + clip(fillP(src.copyAll)) + '" data-label="' + lbl + '">' + lbl + '</button><div class="note">' + esc(src.copyAllNote) + "</div>" : "";
-    return '<div class="card-set"><div class="top"><b>Quick-glance settings</b><span>' + esc(fillP(p.status)) + "</span></div>" + seg +
-      '<div class="rows">' + body + "</div>" + all + alts + '<div class="note">' + esc(note) + "</div></div>";
+    return '<div class="card-set"><div class="top"><b>Quick-glance settings</b><span>' + esc(fillP(p.status)) + "</span></div>" +
+      '<div class="rows">' + body + "</div>" + all + '<div class="note">' + esc(note) + "</div></div>";
   }
   /* A link to the Channel lists page (which also carries the printable net card), shown at the top of the expanded GMRS and Ham cards. */
   var NETCARD = '<div class="net-card-box"> <div class="nc-body"> <h3>Channel lists, the net schedule, and the printable card</h3> <p>Download a listen-only channel file for CHIRP (repeaters, GMRS, MURS, weather, and more), and find the printable Indianapolis metro net card, all on one page.</p> <a class="btn ghost" href="channels/">Open Channels and nets</a> </div> </div>';
   function renderAcc() {
     clips = [];
-    var X = $("mcExtras"); if (X) $("mcHold").appendChild(X);   // park the MeshCore extras so the redraw keeps them and their state
     $("acc").innerHTML = PROTOS.map(function (p) {
       var o = !!open[p.id];
       var card = p.netcard ? NETCARD : "";
@@ -551,13 +427,11 @@
       return '<div class="proto proto-' + p.id + '"><button type="button" aria-expanded="' + o + '" aria-controls="pb-' + p.id + '" data-p="' + p.id + '"><span class="nm">' + p.name +
         '</span><span class="tl"><span class="tg">' + esc(p.tagline) + "</span><small>" + esc(p.meta) + '</small></span><span class="chev" aria-hidden="true">' + (o ? "−" : "+") + "</span></button>" + body + "</div>";
     }).join("");
-    if (X && open.meshcore) $("pb-meshcore").appendChild(X);
   }
   $("acc").addEventListener("click", function (e) {
     var b = e.target.closest("button");
     if (!b) return;
     if (b.dataset.p) { open[b.dataset.p] = !open[b.dataset.p]; renderAcc(); return; }
-    if (b.dataset.view) { var pv = b.dataset.view.split(":"); view[pv[0]] = pv[1]; renderAcc(); return; }
     if (b.dataset.clip != null) {
       var text = clips[+b.dataset.clip], label = b.dataset.label || b.textContent;
       var done = function (msg) { b.textContent = msg; setTimeout(function () { b.textContent = label; }, 1500); };
@@ -565,38 +439,5 @@
       catch (err) { done("Copy failed"); }
     }
   });
-  /* a link to something inside the MeshCore extras (#support, #yourcounty) opens the MeshCore card; site.js then opens the fold */
-  function openForHash() {
-    var el = null; try { el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) {}
-    if (el && $("mcExtras").contains(el) && !open.meshcore) { open.meshcore = true; renderAcc(); }
-  }
-  window.addEventListener("hashchange", openForHash);
-  renderAcc(); openForHash();
-
-  /* the 92 counties, for "Your county" */
-  var COUNTIES = ["Adams", "Allen", "Bartholomew", "Benton", "Blackford", "Boone", "Brown", "Carroll", "Cass", "Clark", "Clay", "Clinton", "Crawford", "Daviess", "Dearborn", "Decatur", "DeKalb", "Delaware", "Dubois", "Elkhart", "Fayette", "Floyd", "Fountain", "Franklin", "Fulton", "Gibson", "Grant", "Greene", "Hamilton", "Hancock", "Harrison", "Hendricks", "Henry", "Howard", "Huntington", "Jackson", "Jasper", "Jay", "Jefferson", "Jennings", "Johnson", "Knox", "Kosciusko", "LaGrange", "Lake", "LaPorte", "Lawrence", "Madison", "Marion", "Marshall", "Martin", "Miami", "Monroe", "Montgomery", "Morgan", "Newton", "Noble", "Ohio", "Orange", "Owen", "Parke", "Perry", "Pike", "Porter", "Posey", "Pulaski", "Putnam", "Randolph", "Ripley", "Rush", "St. Joseph", "Scott", "Shelby", "Spencer", "Starke", "Steuben", "Sullivan", "Switzerland", "Tippecanoe", "Tipton", "Union", "Vanderburgh", "Vermillion", "Vigo", "Wabash", "Warren", "Warrick", "Washington", "Wayne", "Wells", "White", "Whitley"];
-  /* ---------- "Your county": the choice stays in this browser; the numbers come from the nightly files ---------- */
-  (function () {
-    var sel = $("myCounty"), out = $("myCountyOut"); if (!sel) return;
-    sel.insertAdjacentHTML("beforeend", COUNTIES.filter(function (c) { return c !== "Other"; }).map(function (c) { return "<option>" + c + "</option>"; }).join(""));
-    var extra = null;
-    function load() { return extra || (extra = Promise.all([fetch("data/observers.json").then(function (r) { return r.json(); }), fetch("data/county-airports.json").then(function (r) { return r.json(); })]).catch(function () { return [{ counties: {} }, {}]; })); }
-    function draw() {
-      var name = sel.value; if (!name) { out.hidden = true; return; }
-      var C = HOOP.counties; if (!C || !C[name]) { out.hidden = false; out.innerHTML = '<div class="wide"><span>Loading the repeater counts…</span></div>'; return; }
-      load().then(function (x) {
-        var v = C[name], obs = (x[0].counties || {})[name] || 0, ap = x[1][name], per = v[1] ? Math.round(v[2] / v[1]).toLocaleString() : null;
-        out.hidden = false;
-        out.innerHTML = "<div><b>" + v[0] + "</b><span>repeaters on the MeshCore Map</span></div><div><b>" + v[1] + "</b><span>heard in the last 30 days</span></div>" +
-          "<div><b>" + obs + "</b><span>observer" + (obs === 1 ? "" : "s") + " uploading what they hear</span></div>" +
-          "<div><b>" + (per || "none") + "</b><span>" + (per ? "people per active repeater" : "active repeater yet, and " + v[2].toLocaleString() + " people") + "</span></div>" +
-          (ap ? '<div class="wide"><span>Start your #meshnet check-in with <b style="display:inline;font-size:1em">' + esc(ap[0]) + "</b>, the closest public airfield code to the middle of " + esc(name) + " County (" + esc(ap[1]) + ", about " + ap[2] + " mi). Your own closest one may differ.</span></div>" : "");
-      });
-    }
-    var saved = null; try { saved = localStorage.getItem("hoop-county"); } catch (e) {}
-    if (saved) sel.value = saved;
-    sel.addEventListener("change", function () { try { localStorage.setItem("hoop-county", sel.value); } catch (e) {} draw(); });
-    window.addEventListener("hoop:repeaters", draw);
-    if (HOOP.counties) draw();
-  })();
+  renderAcc();
 })();

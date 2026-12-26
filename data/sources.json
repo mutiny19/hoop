@@ -7,8 +7,7 @@
    "url": "https://docs.meshcore.io/",
    "strict": true,
    "used_on": [
-    "index.html",
-    "meshcore/"
+    "index.html"
    ],
    "fails": 0,
    "checked": "2026-12-23",
@@ -19,45 +18,11 @@
    }
   },
   {
-   "id": "mc-faq",
-   "label": "MeshCore FAQ",
-   "url": "https://docs.meshcore.io/faq/",
-   "strict": true,
-   "used_on": [
-    "meshcore/"
-   ],
-   "fails": 0,
-   "checked": "2026-12-23",
-   "fp": {
-    "hash": "c2a423a9f9cb0a177360",
-    "words": 6881,
-    "sim": "b8326d7fcf458d9a"
-   }
-  },
-  {
-   "id": "mc-cli",
-   "label": "MeshCore CLI commands",
-   "url": "https://docs.meshcore.io/cli_commands/",
-   "strict": true,
-   "used_on": [
-    "index.html",
-    "meshcore/"
-   ],
-   "fails": 0,
-   "checked": "2026-12-23",
-   "fp": {
-    "hash": "2fa148707f40796740cf",
-    "words": 4129,
-    "sim": "0af661694a7dc65c"
-   },
-   "changed": "2026-12-03"
-  },
-  {
    "id": "mc-flasher",
    "label": "MeshCore web flasher",
    "url": "https://flasher.meshcore.io/",
    "used_on": [
-    "meshcore/"
+    "index.html"
    ],
    "fails": 0,
    "checked": "2026-12-23",
@@ -364,6 +329,15 @@
     "words": 96,
     "sim": "c830a9351561839e"
    }
+  },
+  {
+   "id": "ima-standards",
+   "label": "Indiana Mesh Alliance: radio standards",
+   "url": "https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards",
+   "used_on": [
+    "index.html",
+    "meshcore/"
+   ]
   }
  ],
  "checked": "2026-12-23"

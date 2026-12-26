@@ -22,8 +22,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # page -> most words visible on load. None = exempt, with the reason.
 BUDGETS = {
-    "index.html": 486,
-    "meshcore/index.html": 600,
+    "index.html": 380,
+    "meshcore/index.html": 460,
     "meshnet/index.html": 736,
     "meshnetload/index.html": 1340,   # a protocol page: the format and plan have to be spelled out in full
     "live/index.html": 446,
@@ -31,9 +31,9 @@ BUDGETS = {
     "projects/index.html": 416,
     "gifts/index.html": 206,
     "dash/index.html": 20,   # only a link: the page sends people on to the dashboard view
-    "emergency/index.html": None,   # a long-form article, on purpose
-    "advanced/index.html": None,    # hidden: unlinked and noindex
-    "picker/index.html": None,      # hidden: unlinked and noindex
+    "emergency/index.html": 145,   # retired: a pointer to the archive
+    "advanced/index.html": 145,   # retired: a pointer to the archive
+    "picker/index.html": 145,   # retired: a pointer to the archive
 }
 SKIP = {"script", "style", "template", "pre", "svg", "select", "nav"}   # nav: the same menu on every page, not prose
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
