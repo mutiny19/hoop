@@ -23,7 +23,9 @@ official docs and to each group's own pages, and only publishes Indiana-specific
 3. **Link, don't copy.** If an official source explains it, link there, and keep our own words to a line
    or so. Every paraphrase of someone else's docs is something to maintain when they change.
 4. **MeshCore here is the basics only.** The radio preset, the 2-byte path hash, and a blank region, matching Indiana Mesh
-   Alliance's radio standards. Channels, regions, planning, repeater setup, and troubleshooting are linked, not kept.
+   Alliance's radio standards. As of December 2026 the Alliance has its 501(c)(3) status, and HOOP points to it as the
+   authority for MeshCore settings and documentation in Indiana; a dated note on `meshcore/` says so and that its mission
+   and ways to work with it are to be announced soon (update the note when they are). Channels, regions, planning, repeater setup, and troubleshooting are linked, not kept.
 5. **Nothing simulated ships.** Real data from the named sources or nothing.
 
 ## Layout

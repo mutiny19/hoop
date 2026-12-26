@@ -31,7 +31,7 @@ HOOP gathers the settings people in Indiana use and the nets, maps, and projects
 
 ## Archive
 
-In December 2026 HOOP's MeshCore material was cut back to the basic settings, and the rest now points to [Indiana Mesh Alliance's docs](https://docs.indianamesh.org/). The full site as it was, with the channel lists, repeater settings, region proposals and picker, county figures, two-sided handout, and agencies article, is kept in the branch [`archive/2026-12-25-full-meshcore`](https://github.com/mutiny19/hoop/tree/archive/2026-12-25-full-meshcore) for anyone to reuse under the same MIT license.
+As of December 2026, Indiana Mesh Alliance has its 501(c)(3) status, and HOOP points to it as the authority for the settings and documentation available to Indiana mesh contributors. In December 2026 HOOP's MeshCore material was cut back to the basic settings, and the rest now points to [Indiana Mesh Alliance's docs](https://docs.indianamesh.org/). The full site as it was, with the channel lists, repeater settings, region proposals and picker, county figures, two-sided handout, and agencies article, is kept in the branch [`archive/2026-12-25-full-meshcore`](https://github.com/mutiny19/hoop/tree/archive/2026-12-25-full-meshcore) for anyone to reuse under the same MIT license.
 
 ## Where the data comes from
 
