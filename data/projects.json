@@ -200,6 +200,66 @@
    "archived": false,
    "image": "assets/projects/corescope.webp",
    "title": "OKI Mesh CoreScope"
+  },
+  {
+   "url": "https://github.com/W9MDM/SARMesh",
+   "category": "Mesh apps and tools",
+   "indiana": "made",
+   "name": "SARMesh",
+   "description": "Search-and-rescue desktop client for Meshtastic and MeshCore - APRS bridge for CalTopo/SARTopo, accountable radio inventory with batch config on connect, firmware flashing, and team tracking on the map.",
+   "license": "GPL-3.0",
+   "updated": "2026-12-22",
+   "archived": false,
+   "added": "2026-12-27",
+   "image": "assets/projects/sarmesh.webp"
+  },
+  {
+   "url": "https://github.com/W9MDM/HopWatch",
+   "category": "Maps and monitoring",
+   "indiana": "made",
+   "name": "HopWatch",
+   "description": "See your whole Meshtastic mesh, not just what your own node hears.",
+   "license": "GPL-3.0",
+   "updated": "2026-12-26",
+   "archived": false,
+   "added": "2026-12-27",
+   "image": "assets/projects/hopwatch.webp"
+  },
+  {
+   "url": "https://github.com/W9MDM/nwimesh-ha",
+   "category": "Maps and monitoring",
+   "indiana": "made",
+   "name": "nwimesh-ha",
+   "description": "NWI Mesh (Meshtastic) for Home Assistant: HopWatch network stats + live public-channel messages",
+   "license": null,
+   "updated": "2026-10-26",
+   "archived": false,
+   "added": "2026-12-27",
+   "title": "NWI Mesh for Home Assistant"
+  },
+  {
+   "url": "https://github.com/W9MDM/DigiShack",
+   "category": "Ham and GMRS tools",
+   "indiana": "made",
+   "name": "DigiShack",
+   "description": "Self-hosted amateur radio logbook with native FT8/FT4 decoding, FlexRadio and Icom rig control, automatic operating, and LoTW/QRZ/eQSL/Club Log uploads.",
+   "license": "GPL-3.0",
+   "updated": "2026-12-24",
+   "archived": false,
+   "added": "2026-12-27",
+   "image": "assets/projects/digishack.webp"
+  },
+  {
+   "url": "https://github.com/W9MDM/Kerchunk",
+   "category": "Ham and GMRS tools",
+   "indiana": "made",
+   "name": "Kerchunk",
+   "description": "A full AllStarLink-style node in a desktop app - no radio, Pi, or VM. Native IAX2, Web Transceiver guest mode, push-to-talk. Windows / Linux / macOS.",
+   "license": null,
+   "updated": "2026-12-16",
+   "archived": false,
+   "added": "2026-12-27",
+   "image": "assets/projects/kerchunk.webp"
   }
  ]
 }
