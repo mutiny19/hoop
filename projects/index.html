@@ -57,6 +57,7 @@ section { display: grid; gap: 14px; }
 .cathead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
 .cathead a { font-size: .9rem; }
 .tag.new { border-color: var(--signal); color: var(--signal); font-weight: 700; }
+.sub { margin-top: 10px; color: var(--muted); }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 8px 14px; align-content: start; }
 .card > p, .card > .meta { grid-column: 1 / -1; }
@@ -133,7 +134,7 @@ section { display: grid; gap: 14px; }
       </div>
     </div>
     <div id="list"><p class="empty">Loading projects…</p></div>
-    <p class="note">Listed, not endorsed. In each category, projects made in Indiana come first, open source ahead of the rest, then by name. Check each project's own docs before flashing firmware or printing parts. Details refresh from each project's page every week.</p>
+    <p class="note">Listed, not endorsed. Projects made in Indiana come first, open source ahead of the rest, then by name. Check each project's own docs before flashing firmware or printing parts. Details refresh from each project's page every week.</p>
   </section>
 
   <section id="add" aria-labelledby="add-h">
@@ -214,13 +215,13 @@ Do not submit anything for me. Do not invent details about my project. If you ar
   function host(p) { return /makerworld\.com/.test(p.url) ? "MakerWorld" : p.kind === "site" ? "Website" : /printables\.com/.test(p.url) ? "Printables" : "GitHub"; }
   /* open source: a license is known and it is not a NonCommercial or NoDerivatives one */
   function open(p) { return !!p.license && !/-(NC|ND)\b/i.test(p.license); }
-  function tier(p) { return (p.indiana === "made" ? 0 : 2) + (open(p) ? 0 : 1); }   /* made in Indiana first, open source ahead of the rest */
   function card(p) {
     var meta = [];
-    meta.push('<span class="tag' + (p.indiana === "made" ? " made" : "") + '">' + (p.indiana === "made" ? "Made in Indiana" : "Used in Indiana") + "</span>");
+    if (p.indiana === "made") meta.push('<span class="tag made">Made in Indiana</span>');
     if (open(p)) meta.push('<span class="tag open">Open source</span>');
     if (p.archived) meta.push('<span class="tag old">Archived</span>');
     if (p.added && (Date.now() - Date.parse(p.added)) < 7 * 864e5) meta.unshift('<span class="tag new">New this week</span>');
+    if (p.indiana === "made") meta.push("<span>" + esc(p.category) + "</span>");   // the Used section has category headings instead
     meta.push("<span>" + host(p) + "</span>");
     if (p.license) meta.push("<span>" + esc(p.license) + "</span>");
     if (p.updated) meta.push("<span>Updated " + esc(month(p.updated)) + "</span>");
@@ -231,16 +232,18 @@ Do not submit anything for me. Do not invent details about my project. If you ar
   }
   function render() {
     var term = q.value.trim().toLowerCase(), html = "", n = 0;
-    data.categories.forEach(function (c) {
-      if (cat && c !== cat) return;
-      var ps = data.projects.filter(function (p) {
-        if (p.category !== c || (ind && p.indiana !== ind)) return false;
-        return !term || (name(p) + " " + (p.description || "") + " " + p.category).toLowerCase().indexOf(term) >= 0;
-      }).sort(function (a, b) { return tier(a) - tier(b) || (name(a).toLowerCase() < name(b).toLowerCase() ? -1 : 1); });
-      if (!ps.length) return;
-      n += ps.length;
-      html += '<div class="cat"><div class="cathead"><h2>' + esc(c) + '</h2><a href="https://github.com/mutiny19/hoop/issues/new?template=project.yml" target="_blank" rel="noopener">Suggest a project</a></div><div class="cards">' + ps.map(card).join("") + "</div></div>";
-    });
+    var hits = data.projects.filter(function (p) {
+      if ((cat && p.category !== cat) || (ind && p.indiana !== ind)) return false;
+      return !term || (name(p) + " " + (p.description || "") + " " + p.category).toLowerCase().indexOf(term) >= 0;
+    }).sort(function (a, b) { return (open(a) ? 0 : 1) - (open(b) ? 0 : 1) || (name(a).toLowerCase() < name(b).toLowerCase() ? -1 : 1); });
+    var made = hits.filter(function (p) { return p.indiana === "made"; }), used = hits.filter(function (p) { return p.indiana !== "made"; });
+    function cards(ps) { return '<div class="cards">' + ps.map(card).join("") + "</div>"; }
+    n = hits.length;
+    if (made.length) html += '<div class="cat"><div class="cathead"><h2>Made in Indiana</h2><a href="#add">Add yours</a></div>' + cards(made) + "</div>";
+    if (used.length) html += '<div class="cat"><h2>Used in Indiana</h2>' + data.categories.map(function (c) {
+      var ps = used.filter(function (p) { return p.category === c; });
+      return ps.length ? '<h3 class="sub">' + esc(c) + "</h3>" + cards(ps) : "";
+    }).join("") + "</div>";
     list.innerHTML = n ? html : '<p class="empty">No projects match. <a href="https://github.com/mutiny19/hoop/issues/new?template=project.yml" target="_blank" rel="noopener">Add one</a>?</p>';
   }
   function chips() {
