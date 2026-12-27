@@ -236,6 +236,14 @@
    "changed": "2026-12-03"
   },
   {
+   "id": "nwi-mesh",
+   "label": "NWI Mesh Net",
+   "url": "https://nwimesh.net",
+   "used_on": [
+    "meshcore/"
+   ]
+  },
+  {
    "id": "g-fwa",
    "label": "FWA Mesh",
    "url": "https://fwamesh.net",
