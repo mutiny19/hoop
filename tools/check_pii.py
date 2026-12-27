@@ -46,7 +46,9 @@ def main():
                 if m.group(0) not in ALLOW:
                     hits.append((path, n, "email", m.group(0)))
             if path.endswith((".html", ".md")):
-                for m in CALLSIGN.finditer(line):
+                # SOURCES.md lists the projects page's repository links, whose owner names are allowed (rule 1 in CLAUDE.md)
+                seen = re.sub(r"https://github\.com/[^\s>)]+", "", line) if path == "SOURCES.md" else line
+                for m in CALLSIGN.finditer(seen):
                     if m.group(0) not in ALLOW:
                         hits.append((path, n, "callsign?", m.group(0)))
             low = line.lower()
