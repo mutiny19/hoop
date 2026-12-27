@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Projects show up on https://mutiny19.github.io/hoop/projects/. A check runs as soon as you submit and replies here; a maintainer then approves it. The card shows the project's own name and GitHub description, never a user name.
+        Projects show up on https://mutiny19.github.io/hoop/projects/. A check runs as soon as you submit and replies here; a maintainer then approves it. The card shows the project's own name and GitHub description, never a user name. Projects made in Indiana are listed first, open source ahead of the rest.
   - type: input
     id: link
     attributes:
@@ -31,6 +31,12 @@ body:
     attributes:
       label: Name to show
       description: Required for Printables (the model's name as Printables shows it). Optional for GitHub, when the repo name isn't how people know the project (for example "Porchlight" for porchlight-openhop-plugin).
+  - type: dropdown
+    id: license
+    attributes:
+      label: License (Printables only)
+      description: As shown on the model page. For GitHub, leave this alone; the license is read from the repository.
+      options: [CC0-1.0, CC-BY-4.0, CC-BY-SA-4.0, GPL-3.0, Another license or not sure]
   - type: textarea
     id: why
     attributes:

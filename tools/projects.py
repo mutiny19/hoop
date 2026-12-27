@@ -23,6 +23,8 @@ UA = "HOOP-projects/1.0 (+https://github.com/mutiny19/hoop)"
 GH = re.compile(r"https?://(?:www\.)?github\.com/([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/([A-Za-z0-9._-]{1,100}?)(?:\.git)?/?$")
 PR = re.compile(r"https?://(?:www\.)?printables\.com/(?:[a-z]{2}/)?model/(\d+)(?:-[A-Za-z0-9-]*)?/?(?:[?#].*)?$")
 INDIANA = {"Made in Indiana": "made", "Used in Indiana": "used"}
+# Open licenses a Printables submitter can pick in the form; anything else is stored as no license.
+OPEN = {"CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "GPL-3.0"}
 TOPIC = re.compile(r"mesh|meshcore|meshtastic|lora|reticulum|ham|amateur|gmrs|frs|radio|aprs|sdr|rf\b|antenna|"
                    r"repeater|off-?grid|emergency|ares|races|packet|winlink|js8|ft8|chirp|baofeng|heltec|rak|t-?deck", re.I)
 
@@ -174,7 +176,10 @@ def intake():
             else:
                 if alive is None:
                     notes.append("Reviewer: Printables didn't answer an automated check; open the link before merging.")
-                entry = {"url": link.split("?")[0].split("#")[0], "name": title, "description": "", "license": None,
+                lic = f.get("license (printables only)", "")
+                if lic in OPEN:
+                    notes.append(f"Reviewer: the form says {lic}; check it against the model page.")
+                entry = {"url": link.split("?")[0].split("#")[0], "name": title, "description": "", "license": lic if lic in OPEN else None,
                          "updated": "", "archived": False}
     if entry:
         entry.update({"category": cat, "indiana": ind, "added": datetime.now(timezone.utc).strftime("%Y-%m-%d")})
