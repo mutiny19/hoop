@@ -107,13 +107,13 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
 - [Indiana Mesh Alliance's radio standards](https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards)
 - [47 CFR Part 95](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95)
-- [FRS](https://www.fcc.gov/general/family-radio-service-frs)
-- [GMRS](https://www.fcc.gov/general/general-mobile-radio-service-gmrs)
-- [MURS](https://www.fcc.gov/general/multi-use-radio-service-murs)
+- [no exam](https://www.fcc.gov/general/general-mobile-radio-service-gmrs)
+- [Indiana Ham Radio](https://indianahamradio.com/repeaters/directory)
 - [Indiana Ham Radio's open data](https://indianahamradio.com/nets/schedule/)
+- [Indiana Repeater Council](https://www.ircinc.org/)
+- [NewChirp](https://newchirp.net/)
 - [RadioReference](https://www.radioreference.com/)
 - [RepeaterBook](https://www.repeaterbook.com/)
-- [National Weather Service](https://www.weather.gov/nwr/)
 
 ### Live
 
@@ -210,4 +210,6 @@ Links the pages draw from data, such as each net's own site and each project.
 
 ### Pages watched for changes (`data/sources.json`)
 
+- [FCC: FRS](https://www.fcc.gov/general/family-radio-service-frs)
+- [FCC: MURS](https://www.fcc.gov/general/multi-use-radio-service-murs)
 - [FWA Mesh](https://fwamesh.net)
