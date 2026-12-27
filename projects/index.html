@@ -85,6 +85,7 @@ section { display: grid; gap: 14px; }
 .vibe pre:focus-visible { outline: 3px solid var(--signal); outline-offset: -3px; }
 .acts { display: flex; flex-wrap: wrap; gap: 10px; }
 .acts .btn:not(.primary) { border: 1px solid var(--line); color: var(--fg); background: var(--panel); }
+.tag.proto { border-color: var(--line); color: var(--fg); text-transform: none; letter-spacing: 0; }
 .tag.open { border-color: var(--link); color: var(--link); }
 .vibe .head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 16px 10px; color: var(--muted); font-size: .92rem; }
 .vibe button.copy { flex: none; font: 600 .95rem/1 var(--body); min-height: 44px; background: var(--beacon); color: #16223C; border: 1px solid var(--beacon); border-radius: 999px; padding: 7px 12px; cursor: pointer; }
@@ -92,6 +93,7 @@ section { display: grid; gap: 14px; }
 .vibe pre { margin: 0; padding: 14px 16px; border-top: 1px solid var(--line); white-space: pre-wrap; word-break: break-word; font: .88rem/1.5 var(--mono); max-height: 20rem; overflow: auto; }
 .empty { color: var(--muted); }
 #list { display: grid; gap: 28px; }
+@media (max-width: 640px) { .chips { flex-wrap: nowrap; overflow-x: auto; margin-right: -24px; padding: 2px 24px 2px 2px; scrollbar-width: none; } .chips button { flex: none; } }
 </style>
 </head>
 <body>
@@ -126,6 +128,7 @@ section { display: grid; gap: 14px; }
   <section aria-label="Projects">
     <div class="tools">
       <input id="q" type="search" placeholder="Search projects" aria-label="Search projects">
+      <div class="chips" id="protos" role="group" aria-label="Works with"></div>
       <div class="chips" id="cats" role="group" aria-label="Category"></div>
       <div class="chips" id="ind" role="group" aria-label="Indiana connection">
         <button type="button" data-ind="" aria-pressed="true">Made or used in Indiana</button>
@@ -171,6 +174,7 @@ HOOP is a signpost for off-grid radio in Indiana. Help me get my project ready a
    Then list exactly what to pick:
    - Category: Mesh firmware, Mesh apps and tools, Enclosures and 3D prints, Ham and GMRS tools, Maps and monitoring, or Other
    - Indiana connection: Made in Indiana, or Used in Indiana
+   - Works with: any of MeshCore, Meshtastic, Reticulum, Ham, GMRS. Only what my project really supports, from its own page. Skip it if none fit
    - Name to show: required for Printables; for GitHub, only if people know the project by another name
    - License: Printables only
 
@@ -182,7 +186,7 @@ Do not submit anything for me. Do not invent details about my project. If you ar
     <ol class="how">
       <li><b>Check it fits.</b> Something that helps people talk without the grid, made in Indiana or used here, on a public GitHub repository or a Printables page.</li>
       <li><b>Open the form.</b> Click <a href="https://github.com/mutiny19/hoop/issues/new?template=project.yml" target="_blank" rel="noopener">Add a project</a>. You'll need a free GitHub account.</li>
-      <li><b>Fill it in:</b> the link, a category, made or used in Indiana, and, for Printables, a name and license. Then click <b>Create</b>.</li>
+      <li><b>Fill it in:</b> the link, a category, what it works with, made or used in Indiana, and, for Printables, a name and license. Then click <b>Create</b>.</li>
       <li><b>Wait a few minutes.</b> An automatic check replies on your issue. If something needs fixing, it says what; edit the issue (the ··· menu, then Edit) and it checks again.</li>
       <li><b>A maintainer approves it.</b> Once approved, the project shows up here within a few minutes, and the issue closes on its own.</li>
     </ol>
@@ -199,8 +203,8 @@ Do not submit anything for me. Do not invent details about my project. If you ar
 <script src="../assets/site.js?v=20261218b"></script>
 <script>
 (function () {
-  var list = document.getElementById("list"), q = document.getElementById("q"), catsEl = document.getElementById("cats"), indEl = document.getElementById("ind");
-  var data = null, cat = "", ind = "";
+  var list = document.getElementById("list"), q = document.getElementById("q"), catsEl = document.getElementById("cats"), indEl = document.getElementById("ind"), protosEl = document.getElementById("protos");
+  var data = null, cat = "", ind = "", proto = "";
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function month(d) { if (!d) return ""; var t = new Date(d + "T12:00:00"); return isNaN(t) ? "" : t.toLocaleDateString("en-US", { month: "short", year: "numeric" }); }
   function name(p) { if (p.title) return p.title; if (p.name) return p.name; var m = /github\.com\/[^\/]+\/([^\/?#]+)/.exec(p.url); return m ? m[1] : p.url; }
@@ -219,6 +223,7 @@ Do not submit anything for me. Do not invent details about my project. If you ar
     var meta = [];
     if (p.indiana === "made") meta.push('<span class="tag made">Made in Indiana</span>');
     if (open(p)) meta.push('<span class="tag open">Open source</span>');
+    (p.works_with || []).forEach(function (w) { meta.push('<span class="tag proto">' + esc(w) + "</span>"); });
     if (p.archived) meta.push('<span class="tag old">Archived</span>');
     if (p.added && (Date.now() - Date.parse(p.added)) < 7 * 864e5) meta.unshift('<span class="tag new">New this week</span>');
     if (p.indiana === "made") meta.push("<span>" + esc(p.category) + "</span>");   // the Used section has category headings instead
@@ -233,8 +238,8 @@ Do not submit anything for me. Do not invent details about my project. If you ar
   function render() {
     var term = q.value.trim().toLowerCase(), html = "", n = 0;
     var hits = data.projects.filter(function (p) {
-      if ((cat && p.category !== cat) || (ind && p.indiana !== ind)) return false;
-      return !term || (name(p) + " " + (p.description || "") + " " + p.category).toLowerCase().indexOf(term) >= 0;
+      if ((cat && p.category !== cat) || (ind && p.indiana !== ind) || (proto && (p.works_with || []).indexOf(proto) < 0)) return false;
+      return !term || (name(p) + " " + (p.description || "") + " " + p.category + " " + (p.works_with || []).join(" ")).toLowerCase().indexOf(term) >= 0;
     }).sort(function (a, b) { return (open(a) ? 0 : 1) - (open(b) ? 0 : 1) || (name(a).toLowerCase() < name(b).toLowerCase() ? -1 : 1); });
     var made = hits.filter(function (p) { return p.indiana === "made"; }), used = hits.filter(function (p) { return p.indiana !== "made"; });
     function cards(ps) { return '<div class="cards">' + ps.map(card).join("") + "</div>"; }
@@ -248,13 +253,18 @@ Do not submit anything for me. Do not invent details about my project. If you ar
   }
   function chips() {
     var used = data.categories.filter(function (c) { return data.projects.some(function (p) { return p.category === c; }); });
-    catsEl.innerHTML = '<button type="button" data-cat="" aria-pressed="true">All</button>' + used.map(function (c) { return '<button type="button" data-cat="' + esc(c) + '" aria-pressed="false">' + esc(c) + "</button>"; }).join("");
+    catsEl.innerHTML = '<button type="button" data-cat="" aria-pressed="true">All categories</button>' + used.map(function (c) { return '<button type="button" data-cat="' + esc(c) + '" aria-pressed="false">' + esc(c) + "</button>"; }).join("");
+  }
+  function protoChips() {
+    var used = (data.protocols || []).filter(function (w) { return data.projects.some(function (p) { return (p.works_with || []).indexOf(w) >= 0; }); });
+    protosEl.innerHTML = '<button type="button" data-proto="" aria-pressed="true">Any protocol</button>' + used.map(function (w) { return '<button type="button" data-proto="' + esc(w) + '" aria-pressed="false">' + esc(w) + "</button>"; }).join("");
   }
   function press(group, attr, val) { group.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute(attr) === val ? "true" : "false"); }); }
   catsEl.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; cat = b.getAttribute("data-cat"); press(catsEl, "data-cat", cat); render(); });
   indEl.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; ind = b.getAttribute("data-ind"); press(indEl, "data-ind", ind); render(); });
+  protosEl.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; proto = b.getAttribute("data-proto"); press(protosEl, "data-proto", proto); render(); });
   q.addEventListener("input", render);
-  fetch("../data/projects.json?t=" + Math.floor(Date.now() / 6e5)).then(function (r) { return r.json(); }).then(function (d) { data = d; chips(); render(); })
+  fetch("../data/projects.json?t=" + Math.floor(Date.now() / 6e5)).then(function (r) { return r.json(); }).then(function (d) { data = d; protoChips(); chips(); render(); })
     .catch(function () { list.innerHTML = '<p class="empty">The project list didn\'t load. Try again in a moment.</p>'; });
 })();
 </script>

@@ -8,6 +8,13 @@
   "Maps and monitoring",
   "Other"
  ],
+ "protocols": [
+  "GMRS",
+  "Ham",
+  "MeshCore",
+  "Meshtastic",
+  "Reticulum"
+ ],
  "projects": [
   {
    "url": "https://chatters.io/",
@@ -19,7 +26,10 @@
    "archived": false,
    "category": "Mesh firmware",
    "indiana": "made",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://github.com/meshcore-dev/MeshCore",
@@ -30,7 +40,10 @@
    "license": "MIT",
    "updated": "2026-12-22",
    "archived": false,
-   "image": "assets/projects/meshcore.webp"
+   "image": "assets/projects/meshcore.webp",
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://github.com/meshtastic/firmware",
@@ -41,7 +54,10 @@
    "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
    "license": "GPL-3.0",
    "updated": "2026-12-22",
-   "archived": false
+   "archived": false,
+   "works_with": [
+    "Meshtastic"
+   ]
   },
   {
    "url": "https://github.com/OffbandMesh/meshcore-firmware",
@@ -54,7 +70,10 @@
    "category": "Mesh firmware",
    "indiana": "used",
    "added": "2026-11-07",
-   "image": "assets/projects/offband.webp"
+   "image": "assets/projects/offband.webp",
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://github.com/meshage-me/meshage-community",
@@ -66,7 +85,11 @@
    "title": "Meshage",
    "category": "Mesh apps and tools",
    "indiana": "made",
-   "added": "2026-11-09"
+   "added": "2026-11-09",
+   "works_with": [
+    "MeshCore",
+    "Reticulum"
+   ]
   },
   {
    "url": "https://github.com/Cisien/meshcoretomqtt",
@@ -76,7 +99,10 @@
    "description": "A python based script to send meshore debug and packet capture data to MQTT for analysis  Requires meshcore repeater to be connected to a raspberry pi, server or similar linux device able to run python.",
    "license": "MIT",
    "updated": "2026-10-13",
-   "archived": false
+   "archived": false,
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://github.com/OffbandMesh/meshcore-client",
@@ -89,7 +115,10 @@
    "category": "Mesh apps and tools",
    "indiana": "used",
    "added": "2026-11-07",
-   "image": "assets/projects/offband.webp"
+   "image": "assets/projects/offband.webp",
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://github.com/mutiny19/porchlight-openhop-plugin",
@@ -102,7 +131,10 @@
    "indiana": "made",
    "added": "2026-11-06",
    "title": "Porchlight",
-   "image": "assets/projects/porchlight.webp"
+   "image": "assets/projects/porchlight.webp",
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://makerworld.com/en/models/3635220-birdhouse-drz",
@@ -115,7 +147,11 @@
    "category": "Enclosures and 3D prints",
    "indiana": "made",
    "added": "2026-11-17",
-   "image": "assets/projects/birdhouse-drz.webp"
+   "image": "assets/projects/birdhouse-drz.webp",
+   "works_with": [
+    "MeshCore",
+    "Meshtastic"
+   ]
   },
   {
    "url": "https://www.printables.com/model/1400710-heltec-vision-master-e290-enclosure-for-blackout-c",
@@ -149,7 +185,11 @@
    "license": "GPL-3.0",
    "updated": "2026-12-22",
    "archived": false,
-   "image": "assets/projects/chirp.webp"
+   "image": "assets/projects/chirp.webp",
+   "works_with": [
+    "GMRS",
+    "Ham"
+   ]
   },
   {
    "url": "https://indianahamradio.com/",
@@ -162,7 +202,10 @@
    "category": "Ham and GMRS tools",
    "indiana": "made",
    "added": "2026-11-11",
-   "image": "assets/projects/indiana-ham-radio.webp"
+   "image": "assets/projects/indiana-ham-radio.webp",
+   "works_with": [
+    "Ham"
+   ]
   },
   {
    "url": "https://github.com/Kpa-clawbot/CoreScope",
@@ -175,7 +218,10 @@
    "updated": "2026-12-20",
    "archived": false,
    "added": "2026-11-17",
-   "image": "assets/projects/corescope.webp"
+   "image": "assets/projects/corescope.webp",
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://github.com/Bgilsing/fwamesh",
@@ -187,7 +233,10 @@
    "license": "MIT",
    "updated": "2026-12-16",
    "archived": false,
-   "added": "2026-11-18"
+   "added": "2026-11-18",
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://github.com/OKI-Mesh/CoreScope",
@@ -199,7 +248,10 @@
    "updated": "2026-12-18",
    "archived": false,
    "image": "assets/projects/corescope.webp",
-   "title": "OKI Mesh CoreScope"
+   "title": "OKI Mesh CoreScope",
+   "works_with": [
+    "MeshCore"
+   ]
   },
   {
    "url": "https://github.com/W9MDM/SARMesh",
@@ -211,7 +263,12 @@
    "updated": "2026-12-22",
    "archived": false,
    "added": "2026-12-27",
-   "image": "assets/projects/sarmesh.webp"
+   "image": "assets/projects/sarmesh.webp",
+   "works_with": [
+    "MeshCore",
+    "Meshtastic",
+    "Reticulum"
+   ]
   },
   {
    "url": "https://github.com/W9MDM/HopWatch",
@@ -223,7 +280,11 @@
    "updated": "2026-12-26",
    "archived": false,
    "added": "2026-12-27",
-   "image": "assets/projects/hopwatch.webp"
+   "image": "assets/projects/hopwatch.webp",
+   "works_with": [
+    "MeshCore",
+    "Meshtastic"
+   ]
   },
   {
    "url": "https://github.com/W9MDM/nwimesh-ha",
@@ -235,7 +296,10 @@
    "updated": "2026-10-26",
    "archived": false,
    "added": "2026-12-27",
-   "title": "NWI Mesh for Home Assistant"
+   "title": "NWI Mesh for Home Assistant",
+   "works_with": [
+    "Meshtastic"
+   ]
   },
   {
    "url": "https://github.com/W9MDM/DigiShack",
@@ -247,7 +311,10 @@
    "updated": "2026-12-24",
    "archived": false,
    "added": "2026-12-27",
-   "image": "assets/projects/digishack.webp"
+   "image": "assets/projects/digishack.webp",
+   "works_with": [
+    "Ham"
+   ]
   },
   {
    "url": "https://github.com/W9MDM/Kerchunk",
@@ -259,7 +326,10 @@
    "updated": "2026-12-16",
    "archived": false,
    "added": "2026-12-27",
-   "image": "assets/projects/kerchunk.webp"
+   "image": "assets/projects/kerchunk.webp",
+   "works_with": [
+    "Ham"
+   ]
   }
  ]
 }

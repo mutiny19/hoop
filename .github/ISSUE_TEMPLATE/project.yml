@@ -21,6 +21,13 @@ body:
       options: [Mesh firmware, Mesh apps and tools, Enclosures and 3D prints, Ham and GMRS tools, Maps and monitoring, Other]
     validations: { required: true }
   - type: dropdown
+    id: works
+    attributes:
+      label: Works with
+      description: Pick every one the project itself supports, or leave it empty. Shown as tags on the card.
+      multiple: true
+      options: [GMRS, Ham, MeshCore, Meshtastic, Reticulum]
+  - type: dropdown
     id: indiana
     attributes:
       label: Indiana connection

@@ -183,6 +183,10 @@ def intake():
                          "updated": "", "archived": False}
     if entry:
         entry.update({"category": cat, "indiana": ind, "added": datetime.now(timezone.utc).strftime("%Y-%m-%d")})
+        works = [w for w in d.get("protocols", []) if w in [x.strip() for x in f.get("works with", "").split(",")]]
+        if works:
+            entry["works_with"] = works
+            notes.append(f"Reviewer: the form says it works with {', '.join(works)}; check that the project's own page says so.")
         d["projects"].append(entry)
         save(d)
 
