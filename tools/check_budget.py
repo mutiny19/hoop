@@ -27,7 +27,7 @@ BUDGETS = {
     "meshnet/index.html": 736,
     "meshnetload/index.html": 1340,   # a protocol page: the format and plan have to be spelled out in full
     "live/index.html": 446,
-    "channels/index.html": 636,
+    "channels/index.html": 660,
     "projects/index.html": 416,
     "gifts/index.html": 206,
     "dash/index.html": 20,   # only a link: the page sends people on to the dashboard view

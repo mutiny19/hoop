@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <script src="../assets/theme.js?v=20261111t"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Listen-only channel lists you can import into CHIRP (FRS, GMRS, MURS, Indianapolis area repeaters, and NOAA Weather Radio for your county), and a schedule of Indiana ham, GMRS, and digital nets by day. For information only; check each source.">
+<meta name="description" content="Channel lists that open in CHIRP or NewChirp (FRS, GMRS, MURS, Indianapolis area repeaters, and NOAA Weather Radio for your county), and a schedule of Indiana ham, GMRS, and digital nets by day. For information only; check each source.">
 <title>Indiana Channel Lists for CHIRP and the Net Schedule | HOOP</title>
 <link rel="icon" href="../assets/favicon.svg?v=20261111t" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOOP · Hoosier Off-Grid Open Playbook">
 <meta property="og:title" content="Indiana channel lists and net schedule">
-<meta property="og:description" content="Listen-only channels as a file for CHIRP, and every Indiana net on the list, by day.">
+<meta property="og:description" content="One channel file for CHIRP or NewChirp, and every Indiana net on the list, by day.">
 <meta property="og:url" content="https://mutiny19.github.io/hoop/channels/">
 <meta property="og:image" content="https://mutiny19.github.io/hoop/assets/social.png?v=2">
 <meta property="og:image:width" content="1200">
@@ -23,17 +23,17 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:image:alt" content="HOOP: Hoosier Off-Grid Open Playbook">
 <meta name="twitter:title" content="Indiana channel lists and net schedule">
-<meta name="twitter:description" content="Listen-only channel lists for CHIRP, and every Indiana net by day.">
+<meta name="twitter:description" content="Channel lists for CHIRP or NewChirp, and every Indiana net by day.">
 <meta name="twitter:image" content="https://mutiny19.github.io/hoop/assets/social.png?v=2">
 <meta name="twitter:image:alt" content="HOOP: Hoosier Off-Grid Open Playbook">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://mutiny19.github.io/hoop/channels/", "name": "Indiana channel lists for CHIRP and the net schedule", "description": "Listen-only channel lists for CHIRP and a schedule of Indiana ham, GMRS, and digital nets by day.", "isPartOf": {"@id": "https://mutiny19.github.io/hoop/#website"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://mutiny19.github.io/hoop/channels/", "name": "Indiana channel lists for CHIRP and the net schedule", "description": "Channel lists for CHIRP or NewChirp and a schedule of Indiana ham, GMRS, and digital nets by day.", "isPartOf": {"@id": "https://mutiny19.github.io/hoop/#website"}}</script>
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#16223C">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css?v=20261212b">
 <style>
-/* Channel lists: listen-only channel files for CHIRP, built in the browser from the FCC channel plans, NWS weather radio data, and data/nets.json */
+/* Channel lists: channel files for CHIRP and NewChirp, built in the browser from the FCC channel plans, NWS weather radio data, and data/nets.json */
 body { background: var(--bg); color: var(--fg); font: 400 16px/1.55 var(--body); }
 .wrap { max-width: 1000px; margin: 0 auto; padding: 36px 24px 56px; display: grid; grid-template-columns: minmax(0,1fr); gap: 28px; }
 a { color: var(--link); text-underline-offset: 2px; }
@@ -77,6 +77,10 @@ ol.how { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
 .net-card-box p { color: var(--muted); font-size: .92rem; }
 @media (max-width: 560px) { .net-card-box { flex-direction: column; align-items: flex-start; } .net-card-box img { width: 100%; max-width: 220px; } }
 @media (max-width: 600px) { .wrap { padding-inline: 16px; } }
+button.btn { font: 700 16px/1 var(--body); min-height: 48px; padding: 14px 20px; border: 0; border-radius: 6px; cursor: pointer; }
+button.btn.primary { background: var(--beacon); color: #16223C; }
+button.btn:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+button.btn:disabled { opacity: .5; cursor: default; }
 </style>
 </head>
 <body>
@@ -103,20 +107,28 @@ ol.how { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
   <header style="display:grid;gap:14px">
     <span class="eyebrow">GMRS · FRS · MURS · Ham · Weather · Indiana</span>
     <h1>Channel lists and the net schedule</h1>
-    <p class="lead">Pick what your radio can tune, download a file, and import it into <a href="https://chirpmyradio.com/" target="_blank" rel="noopener">CHIRP</a>. A starting list for listening in Indiana. Or jump to <a href="#nets">every net, by day</a>. MeshCore channels are in <a href="https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards" target="_blank" rel="noopener">Indiana Mesh Alliance's radio standards</a>.</p>
+    <p class="lead">Pick what your radio can tune, say which licenses you hold, and download one file that opens in <a href="https://chirpmyradio.com/" target="_blank" rel="noopener">CHIRP</a> or <a href="https://newchirp.net/" target="_blank" rel="noopener">NewChirp</a>. Or jump to <a href="#nets">every net, by day</a>. MeshCore channels are in <a href="https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards" target="_blank" rel="noopener">Indiana Mesh Alliance's radio standards</a>.</p>
   </header>
 
   <div class="hold" role="note">
-    <b>For listening only.</b>
+    <b>No license picked, no transmitting.</b>
     <ul>
-      <li>The file is a <b>list for listening</b>. It doesn't turn transmit off, so nothing in the file stops a radio from transmitting. What you transmit on is up to your license and your radio, so tailor the list to what you may use. Every row's comment starts with "RX only" as a reminder, and no repeater offsets or transmit tones are set.</li>
-      <li>Frequencies, tones, and rules change. Check the sources: <a href="https://www.radioreference.com/" target="_blank" rel="noopener">RadioReference</a>, <a href="https://www.repeaterbook.com/" target="_blank" rel="noopener">RepeaterBook</a> (CHIRP can also query it directly), the FCC pages for <a href="https://www.fcc.gov/general/general-mobile-radio-service-gmrs" target="_blank" rel="noopener">GMRS</a>, <a href="https://www.fcc.gov/general/family-radio-service-frs" target="_blank" rel="noopener">FRS</a>, and <a href="https://www.fcc.gov/general/multi-use-radio-service-murs" target="_blank" rel="noopener">MURS</a>, <a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95" target="_blank" rel="noopener">47 CFR Part 95</a>, and the <a href="https://www.arrl.org/band-plan" target="_blank" rel="noopener">ARRL band plan</a>.</li>
-      <li>Analog FM only. CHIRP does not program most digital radios (DMR, for example).</li>
+      <li>Transmit is off on every channel until you check a license below, and stays off on weather, public safety, aircraft, and the like. About one radio in four can't turn it off by channel; on those, just listen where you aren't licensed.</li>
+      <li>GMRS also calls for a radio the FCC certified for GMRS (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95" target="_blank" rel="noopener">47 CFR Part 95</a>). Many ham handhelds are not.</li>
+      <li>Frequencies and tones change. Check <a href="https://www.repeaterbook.com/" target="_blank" rel="noopener">RepeaterBook</a>, <a href="https://www.radioreference.com/" target="_blank" rel="noopener">RadioReference</a>, and the <a href="https://www.arrl.org/band-plan" target="_blank" rel="noopener">ARRL band plan</a>. Analog only, no DMR.</li>
     </ul>
   </div>
 
   <section class="panel" aria-labelledby="build-h">
     <h2 id="build-h">Build your list</h2>
+    <fieldset>
+      <legend>Licenses you hold</legend>
+      <div class="opts">
+        <label><input type="checkbox" id="l-gmrs"> <span>GMRS <small>(<a href="https://www.fcc.gov/general/general-mobile-radio-service-gmrs" target="_blank" rel="noopener">no exam</a>)</small></span></label>
+        <label><input type="checkbox" id="l-ham"> <span>Ham, Technician or higher</span></label>
+      </div>
+      <p class="hint">Neither yet? Leave both blank and listen.</p>
+    </fieldset>
     <fieldset>
       <legend>What your radio can tune</legend>
       <div class="opts">
@@ -135,27 +147,30 @@ ol.how { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
       <div class="row">
         <label>County, for its weather radio transmitters<select id="wxc"><option value="">All 7 weather channels</option></select></label>
       </div>
-      <p class="hint">Repeaters are listed by their output frequency, with the tone to hear them. A net's day and time is added to the comment of the repeater it meets on.</p>
+      <p class="hint">Net days and times are in the comment of the repeater they meet on.</p>
     </fieldset>
     <div class="bar2">
-      <button type="button" class="btn primary" id="dl">Download for CHIRP (.csv)</button>
+      <button type="button" class="btn primary" id="dl">Download the file (.csv)</button>
       <span class="hint" id="count" role="status">Building…</span>
     </div>
   </section>
 
   <section aria-labelledby="prev-h">
     <h2 id="prev-h" style="margin-bottom:10px">What's in it</h2>
-    <div class="tablewrap" tabindex="0" role="region" aria-label="Channels in the file"><table><thead><tr><th>#</th><th>Name</th><th>MHz</th><th>Mode</th><th>Tone or code (to transmit)</th><th>Note</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Channels in the file"><table><thead><tr><th>#</th><th>Name</th><th>MHz</th><th>Mode</th><th>Tone or code</th><th>Transmit</th><th>Note</th></tr></thead><tbody id="rows"></tbody></table></div>
   </section>
 
   <section aria-labelledby="use-h" class="panel">
-    <h2 id="use-h">Using it in CHIRP</h2>
+    <h2 id="use-h">Put it on your radio</h2>
+    <p>You need a programming cable for your model, and CHIRP or NewChirp. NewChirp is newer, so don't skip the backup in step 1.</p>
     <ol class="how">
-      <li>In CHIRP, download from your radio first (<b>Radio, Download From Radio</b>), so you start from its own settings.</li>
-      <li>Open the file you downloaded here (<b>File, Open</b>) in a second tab. Select the rows you want, copy them, and paste them into your radio's tab. Or use <b>File, Import</b>.</li>
-      <li>CHIRP skips frequencies the radio can't tune and tells you which. Fix names or frequencies if you like, then <b>Radio, Upload To Radio</b>.</li>
-      <li>To transmit on a channel you're licensed for, set its offset and tone (for a repeater) in CHIRP yourself; they are not in this file. Check your radio's menu for a transmit-lock or busy-lock option if you want to be sure it stays listen-only.</li>
+      <li><b>Read the radio first.</b> Pick your model and download from the radio, then save that file. It is your way back if anything goes wrong.</li>
+      <li><b>Open this file</b> in a second tab, copy the rows, and paste them into the radio's tab. The software shortens names and says which channels your radio can't use.</li>
+      <li><b>Upload to the radio.</b></li>
+      <li><b>Test it.</b> Listen to a weather channel. If you're licensed, ask for a radio check.</li>
     </ol>
+    <p><b>In the file:</b> names, frequencies, tones, offsets, and transmit on or off. Power is set to about 5 watts, or the nearest your radio has.<br><b>Still set on the radio:</b> squelch, volume, voice-activated transmit (VOX, best off), scanning, and the screen. Those differ by model, so see its manual. Radios sold for GMRS already have channels 1 to 22: uncheck that group.</p>
+    <p class="note">Ham offsets were checked against <a href="https://indianahamradio.com/repeaters/directory" target="_blank" rel="noopener">Indiana Ham Radio</a> and the <a href="https://www.ircinc.org/" target="_blank" rel="noopener">Indiana Repeater Council</a>. Where the listings disagree, or a GMRS repeater isn't listed as open, the channel is listen-only.</p>
   </section>
 
   <section aria-labelledby="nets-h" id="nets">
@@ -177,7 +192,7 @@ ol.how { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
 
   <section class="panel ops" aria-labelledby="ops-h">
     <h2 id="ops-h">Run a net or a repeater?</h2>
-    <p>You decide what's said about it. To add a repeater or a net, add a link, update a listing, or have one removed, <a href="https://github.com/mutiny19/hoop/issues/new?template=channel-listing.yml" target="_blank" rel="noopener">open an issue</a>, or open a pull request that edits <a href="https://github.com/mutiny19/hoop/edit/main/data/channels.json" target="_blank" rel="noopener"><code>data/channels.json</code></a> (repeaters and channels) or <a href="https://github.com/mutiny19/hoop/edit/main/data/nets.json" target="_blank" rel="noopener"><code>data/nets.json</code></a> (net schedules). The repeater lists cover Indianapolis and the nearby counties today; for the rest of Indiana, use RepeaterBook. Weather radio comes from the <a href="https://www.weather.gov/nwr/" target="_blank" rel="noopener">National Weather Service</a>.</p>
+    <p>You decide what's said about it. To add, change, or remove a listing, <a href="https://github.com/mutiny19/hoop/issues/new?template=channel-listing.yml" target="_blank" rel="noopener">open an issue</a>, or open a pull request that edits <a href="https://github.com/mutiny19/hoop/edit/main/data/channels.json" target="_blank" rel="noopener"><code>data/channels.json</code></a> (repeaters and channels) or <a href="https://github.com/mutiny19/hoop/edit/main/data/nets.json" target="_blank" rel="noopener"><code>data/nets.json</code></a> (net schedules). The repeater lists cover Indianapolis and the nearby counties today; for the rest of Indiana, use RepeaterBook.</p>
   </section>
 </main>
 
@@ -215,7 +230,7 @@ ol.how { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
   }
   function toRow(r, gid) {
     var a = access(r[2]);
-    return { n: r[3], f: r[0], m: r[1], c: r[4], tone: a.tone, dcs: a.dcs, g: gid };
+    return { n: r[3], f: r[0], m: r[1], c: r[4], tone: a.tone, dcs: a.dcs, g: gid, s: r[5] || "" };
   }
   /* nets and Skywarn from nets.json, keyed by frequency, so each shows up as a note on the repeater it meets on */
   function netsByFreq() {
@@ -282,11 +297,22 @@ ol.how { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
     return { rows: out.slice(0, cap), over: over, total: out.length };
   }
   function short(n) { return n.toUpperCase().replace(/[^A-Z0-9 .\-]/g, " ").replace(/\b(NET|THE|OF|AND|CO|COUNTY)\b/g, " ").replace(/\s+/g, " ").trim().slice(0, +$("nlen").value).trim(); }
+  /* Whether a channel may transmit: only with the license checked, and never by default. A repeater needs a confirmed offset (the sixth
+     value in channels.json); GMRS 8 to 14 stay off (half-watt handheld channels), as does anything outside the usual FM simplex segments. */
+  function tx(e) {
+    var gm = $("l-gmrs").checked, ham = $("l-ham").checked, f = e.f;
+    if (e.g === "frs") return gm && f < 463 ? { d: "", o: 0, by: "GMRS" } : null;
+    if (e.g === "gmrsrep") return gm && e.s ? { d: "+", o: 5, by: "GMRS" } : null;
+    if (e.g === "rep2" || e.g === "rep70") return ham && e.s ? { d: e.s.charAt(0), o: parseFloat(e.s.slice(1)), by: "ham" } : null;
+    if (e.g === "call" || e.g === "simplex") return ham && ((f >= 146.4 && f <= 147.6) || (f >= 445 && f <= 447)) ? { d: "", o: 0, by: "ham" } : null;
+    return null;
+  }
   function csv(rows) {
     var q = function (s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
     var lines = [HEAD.join(",")];
     rows.forEach(function (e, i) {
-      lines.push([i + 1, short(e.n), e.f.toFixed(6), "", "0.000000", "", e.tone || "88.5", e.tone || "88.5", e.dcs || "023", "NN", e.dcs || "023", "Tone->Tone", e.m, step(e.f), "", "5.0W", "RX only. " + e.c, "", "", "", ""].map(q).join(","));
+      var t = tx(e), mode = !t ? "" : e.tone ? "Tone" : e.dcs ? "Cross" : "";   // the tone is sent, never needed to hear: "Tone", or "DTCS->" for a code
+      lines.push([i + 1, short(e.n), e.f.toFixed(6), t ? t.d : "off", (t ? t.o : 0).toFixed(6), mode, e.tone || "88.5", e.tone || "88.5", e.dcs || "023", "NN", e.dcs || "023", mode === "Cross" ? "DTCS->" : "Tone->Tone", e.m, step(e.f), "", "5.0W", (t ? "Transmit on, " + t.by + " license. " : "Listen only. ") + e.c, "", "", "", ""].map(q).join(","));
     });
     return lines.join("\r\n") + "\r\n";
   }
@@ -335,12 +361,13 @@ ol.how { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
     $("schedNote").textContent = (mineN + theirN) + " nets" + (theirN ? ": " + mineN + " on HOOP's list and " + theirN + " ham nets from Indiana Ham Radio (their data of " + (ham.source_generated || ham.fetched) + ")" : "") +
       ". Times are US Eastern. * listed but not yet confirmed on air." + (theirN && ham.unscheduled ? " " + ham.unscheduled + " more have no set time (SKYWARN and similar) and are on their schedule." : "");
   }
+  function txt(e) { var t = tx(e); return !t ? "Off" : "<b>On</b>" + (t.d ? ", " + t.d + t.o + " MHz" : ""); }
   function draw() {
     var b = build();
     $("rows").innerHTML = b.rows.map(function (e, i) {
-      return "<tr><td class=\"mono\">" + (i + 1) + "</td><td>" + esc(short(e.n)) + "</td><td class=\"mono\">" + e.f.toFixed(4) + "</td><td>" + e.m + "</td><td class=\"mono\">" + (e.tone ? "PL " + esc(e.tone) : e.dcs ? "DCS " + esc(e.dcs) : "") + "</td><td>" + esc(e.c) + netLinks(e) + "</td></tr>";
+      return "<tr><td class=\"mono\">" + (i + 1) + "</td><td>" + esc(short(e.n)) + "</td><td class=\"mono\">" + e.f.toFixed(4) + "</td><td>" + e.m + "</td><td class=\"mono\">" + (e.tone ? "PL " + esc(e.tone) : e.dcs ? "DCS " + esc(e.dcs) : "") + "</td><td>" + txt(e) + "</td><td>" + esc(e.c) + netLinks(e) + "</td></tr>";
     }).join("");
-    $("count").textContent = b.rows.length + " channel" + (b.rows.length === 1 ? "" : "s") + " for listening." + (b.over ? " " + b.over + " more didn't fit in the " + $("cap").value + " your radio holds; raise it or uncheck a group." : "");
+    $("count").textContent = b.rows.length + " channel" + (b.rows.length === 1 ? "" : "s") + ", " + (b.rows.filter(tx).length || "none") + " set to transmit." + (b.over ? " " + b.over + " more didn't fit in the " + $("cap").value + " your radio holds; raise it or uncheck a group." : "");
     $("dl").disabled = !b.rows.length;
     return b;
   }
@@ -348,7 +375,7 @@ ol.how { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
   $("schedScope").addEventListener("change", function () { try { schedule(); } catch (err) {} });
   $("dl").addEventListener("click", function () {
     var b = draw(), blob = new Blob([csv(b.rows)], { type: "text/csv" }), a = document.createElement("a");
-    a.href = URL.createObjectURL(blob); a.download = "hoop-indiana-listen-only.csv"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    a.href = URL.createObjectURL(blob); a.download = "hoop-indiana-channels.csv"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   });
   window.HOOPchannels = { build: build, csv: csv };
   Promise.all([fetch("../data/channels.json").then(function (r) { return r.json(); }).catch(function () { return null; }), fetch("../data/nets.json").then(function (r) { return r.json(); }).catch(function () { return null; }), fetch("../data/nwr-indiana.json").then(function (r) { return r.json(); }).catch(function () { return null; }), fetch("../data/ham-nets.json").then(function (r) { return r.json(); }).catch(function () { return null; })]).then(function (x) {
