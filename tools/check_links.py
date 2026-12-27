@@ -20,7 +20,7 @@ def urls():
     for p in FILES:
         for u in re.findall(r'https?://[^\s"\'<>)\\]+', p.read_text(errors="ignore")):
             u = u.rstrip(".,;")
-            if not u.startswith(SKIP):
+            if not u.startswith(SKIP) and "&lt" not in u:   # "&lt;" marks an example address such as <lat>, not a link
                 found.setdefault(u, set()).add(str(p.relative_to(ROOT)))
     return found
 
