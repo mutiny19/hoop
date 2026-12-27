@@ -80,6 +80,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [NashMesh](https://nashme.sh)
 - [NEIMesh](https://neimesh.net)
 - [NEO Mesh](https://neome.sh)
+- [NWI Mesh Net](https://nwimesh.net)
 - [NWO Mesh](https://nwomesh.com)
 - [OKI Mesh](https://okimesh.org)
 - [TennMesh](https://tennmesh.carrd.co)
