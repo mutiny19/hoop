@@ -22,7 +22,8 @@
    "label": "MeshCore FAQ",
    "url": "https://docs.meshcore.io/faq/",
    "used_on": [
-    "index.html"
+    "index.html",
+    "meshcore/"
    ]
   },
   {
@@ -30,7 +31,8 @@
    "label": "Indiana Mesh Alliance: home page",
    "url": "https://indianamesh.org/",
    "used_on": [
-    "index.html"
+    "index.html",
+    "meshcore/"
    ]
   },
   {
@@ -38,7 +40,8 @@
    "label": "MeshCore NZ: home page",
    "url": "https://meshed.kiwi/",
    "used_on": [
-    "index.html"
+    "index.html",
+    "meshcore/"
    ]
   },
   {
