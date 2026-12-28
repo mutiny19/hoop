@@ -1,0 +1,2126 @@
+{
+ "note": "Which calendar/ file belongs to which net, and its repeat rules. Keys: list (hoop or ham) | net name | county. Written by tools/make_calendars.py; do not edit by hand.",
+ "timezone": "America/Indiana/Indianapolis",
+ "nets": {
+  "hoop|IN Section ARES HF Net|": {
+   "file": "in-section-ares-hf-net.ics",
+   "events": [
+    {
+     "start": "2026-12-27T17:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "IN Section ARES HF Net (3.900 / 7.280)",
+     "text": "3.900 / 7.280, SSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://inarrl.org/index.php/emcomm/indiana-section-ares-hf-net\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Johnson ARES / Mid-State ARC|": {
+   "file": "johnson-ares-mid-state-arc.ics",
+   "events": [
+    {
+     "start": "2026-12-27T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Johnson ARES / Mid-State ARC (146.835)",
+     "text": "146.835, PL 151.4\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.midstatehams.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Michigantown 625|": {
+   "file": "michigantown-625.ics",
+   "events": [
+    {
+     "start": "2026-12-27T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Michigantown 625 (462.625)",
+     "text": "462.625, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|#meshnet|": {
+   "file": "meshnet.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:00",
+     "minutes": 10,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU,TH",
+     "title": "#meshnet: a radio check for the mesh",
+     "text": "8:00 to 8:10 PM, your local time, on the #meshnet channel. Check in with an airport code near you, your radio, and how long you've been on: KUMP, Heltec V3, 4 months\nReply \"heard\" to each check-in you hear.\nPostponed if there is severe weather or emergency traffic.\nhttps://mutiny19.github.io/hoop/meshnet/"
+    }
+   ],
+   "local": true
+  },
+  "hoop|Marion Co ARES|": {
+   "file": "marion-co-ares.ics",
+   "events": [
+    {
+     "start": "2026-12-27T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Marion Co ARES (146.700)",
+     "text": "146.700, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Hamilton Co ARES / CIARA|": {
+   "file": "hamilton-co-ares-ciara.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Hamilton Co ARES / CIARA (145.170)",
+     "text": "145.170, PL 77.0\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://n9eoc.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Anderson WA9EOC net|": {
+   "file": "anderson-wa9eoc-net.ics",
+   "events": [
+    {
+     "start": "2026-12-27T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Anderson WA9EOC net (444.675)",
+     "text": "444.675, CSQ\nTimes can change, and the length shown is a placeholder. Check with the net.\nListed, but not yet confirmed on air.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Central Indiana GMRS Net|": {
+   "file": "central-indiana-gmrs-net.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Central Indiana GMRS Net (462.575)",
+     "text": "462.575, Courtesy required\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Marion Co CERT Net|": {
+   "file": "marion-co-cert-net.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:15",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Marion Co CERT Net (443.250)",
+     "text": "443.250, PL 100.0\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Blue River Valley ARC / ARES|": {
+   "file": "blue-river-valley-arc-ares.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Blue River Valley ARC / ARES (145.480)",
+     "text": "145.480, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.brvars.com/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Emergency Simplex Test, ch 19|": {
+   "file": "emergency-simplex-test-ch-19.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Emergency Simplex Test, ch 19 (462.650)",
+     "text": "462.650, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Fusion Tech MinWis|": {
+   "file": "fusion-tech-minwis.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Fusion Tech MinWis (WIRES-X)",
+     "text": "WIRES-X, C4FM\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Tipton County Net (K9TRC)|": {
+   "file": "tipton-county-net-k9trc.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Tipton County Net (K9TRC) (443.125)",
+     "text": "443.125, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nIndiana Ham Radio lists it as: 7:00 PM\nhttps://www.k9trc.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Crossroads DMR|": {
+   "file": "crossroads-dmr.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Crossroads DMR (TG 31189)",
+     "text": "TG 31189, DMR\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Mesh Monday (DRP)|": {
+   "file": "mesh-monday-drp.ics",
+   "events": [
+    {
+     "start": "2026-12-28T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Mesh Monday (DRP) (Zello app)",
+     "text": "Zello app, Mesh net\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|The Papa Chat|": {
+   "file": "the-papa-chat.ics",
+   "events": [
+    {
+     "start": "2026-12-28T23:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "The Papa Chat (TG 31077)",
+     "text": "TG 31077, DMR, BrandMeister\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Hancock County (W9ATG)|": {
+   "file": "hancock-county-w9atg.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Hancock County (W9ATG) (444.450)",
+     "text": "444.450, DCS 465\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.w9atg.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Hendricks County ARES|": {
+   "file": "hendricks-county-ares.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Hendricks County ARES (145.130)",
+     "text": "145.130, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Absolute Tech Net (national)|": {
+   "file": "absolute-tech-net-national.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Absolute Tech Net (national) (146.745)",
+     "text": "146.745, DCS 346\nTimes can change, and the length shown is a placeholder. Check with the net.\nListed, but not yet confirmed on air.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Mid-State WIRES-X|": {
+   "file": "mid-state-wires-x.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Mid-State WIRES-X (443.525)",
+     "text": "443.525, C4FM\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.midstatehams.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Hoosier DMR Net|": {
+   "file": "hoosier-dmr-net.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Hoosier DMR Net (441.200)",
+     "text": "441.200, DMR, BrandMeister TG 3118\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|INDY 600 net|": {
+   "file": "indy-600-net.ics",
+   "events": [
+    {
+     "start": "2026-12-29T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "INDY 600 net (462.600)",
+     "text": "462.600, $25/yr donation if regular\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Newsline bulletin (W9IRA)|": {
+   "file": "newsline-bulletin-w9ira.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Newsline bulletin (W9IRA) (146.700)",
+     "text": "146.700, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.w9ira.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Marion County ARES|": {
+   "file": "marion-county-ares.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Marion County ARES (146.700)",
+     "text": "146.700, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.mcinares.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Welcome Net (W9ICE)|": {
+   "file": "welcome-net-w9ice.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Welcome Net (W9ICE) (146.970)",
+     "text": "146.970, PL 107.2\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Madison Co ARC (W9VCF)|": {
+   "file": "madison-co-arc-w9vcf.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Madison Co ARC (W9VCF) (145.390)",
+     "text": "145.390, PL 151.4\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.w9vcf.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|EchoLink Youth Net|": {
+   "file": "echolink-youth-net.ics",
+   "events": [
+    {
+     "start": "2026-12-31T18:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "EchoLink Youth Net (146.745)",
+     "text": "146.745, DCS 346\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|SATERN (Salvation Army)|": {
+   "file": "satern-salvation-army.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "SATERN (Salvation Army) (146.880)",
+     "text": "146.880, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|West Lafayette 650 GMRS Round Table|": {
+   "file": "west-lafayette-650-gmrs-round-table.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "West Lafayette 650 GMRS Round Table (462.650)",
+     "text": "462.650, DCS 664\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Indiana Statewide / AUXCOMM|": {
+   "file": "indiana-statewide-auxcomm.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Indiana Statewide / AUXCOMM (147.210)",
+     "text": "147.210, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nIndiana Ham Radio lists it as: 1st & 3rd Thursdays\nhttps://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|IN Statewide D-STAR|": {
+   "file": "in-statewide-d-star.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "IN Statewide D-STAR (REF024 B)",
+     "text": "REF024 B, D-STAR\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Who Knows What Net (K9EOC)|": {
+   "file": "who-knows-what-net-k9eoc.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Who Knows What Net (K9EOC) (443.950)",
+     "text": "443.950, PL 77.0\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Boone County ARES|": {
+   "file": "boone-county-ares.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Boone County ARES (147.105)",
+     "text": "147.105, PL 77.0\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Doomsday Preppers Net|": {
+   "file": "doomsday-preppers-net.ics",
+   "events": [
+    {
+     "start": "2027-01-02T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SA",
+     "title": "Doomsday Preppers Net (Zello app)",
+     "text": "Zello app, Internet PTT\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|WVARA HF Ragchew|": {
+   "file": "wvara-hf-ragchew.ics",
+   "events": [
+    {
+     "start": "2027-01-02T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SA",
+     "title": "WVARA HF Ragchew (3.679)",
+     "text": "3.679, LSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|OKI Mesh community meeting and net|": {
+   "file": "oki-mesh-community-meeting-and-net.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;INTERVAL=2;BYDAY=TU",
+     "title": "OKI Mesh community meeting and net (MeshCore + Discord)",
+     "text": "MeshCore + Discord, #okimesh\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://docs.okimesh.org/books/oki-mesh-alliance/chapter/community-meetings\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Marion Co Siren Check|": {
+   "file": "marion-co-siren-check.ics",
+   "events": [
+    {
+     "start": "2027-01-01T10:50",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1FR",
+     "title": "Marion Co Siren Check (146.700)",
+     "text": "146.700, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|WC9IN Sunday Night Net (linked)|": {
+   "file": "wc9in-sunday-night-net-linked.ics",
+   "events": [
+    {
+     "start": "2027-01-03T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1SU,3SU",
+     "title": "WC9IN Sunday Night Net (linked) (146.745)",
+     "text": "146.745, DCS 346\nTimes can change, and the length shown is a placeholder. Check with the net.\nListed, but not yet confirmed on air.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|AUXCOMM HF pre-net|": {
+   "file": "auxcomm-hf-pre-net.ics",
+   "events": [
+    {
+     "start": "2027-01-07T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1TH,3TH",
+     "title": "AUXCOMM HF pre-net (7.250 / 3.844)",
+     "text": "7.250 / 3.844, SSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Sunday Evening DMR Net|Randolph": {
+   "file": "sunday-evening-dmr-net-randolph.ics",
+   "events": [
+    {
+     "start": "2026-12-27T18:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Sunday Evening DMR Net (441.175 / 446.175)",
+     "text": "441.175 / 446.175, DMR\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://rcarc.net\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Circle of Friends Prayer net|DeKalb": {
+   "file": "circle-of-friends-prayer-net-dekalb.ics",
+   "events": [
+    {
+     "start": "2026-12-27T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Circle of Friends Prayer net (147.015)",
+     "text": "147.015\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://www.w9ou.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Randolph Amateur Radio Club Net|Randolph": {
+   "file": "randolph-amateur-radio-club-net-randolph.ics",
+   "events": [
+    {
+     "start": "2026-12-27T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Randolph Amateur Radio Club Net (147.300)",
+     "text": "147.300, PL 110.9\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://rcarc.net\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Richmond ARA Net|Wayne": {
+   "file": "richmond-ara-net-wayne.ics",
+   "events": [
+    {
+     "start": "2026-12-27T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Richmond ARA Net (147.180)",
+     "text": "147.180\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=511\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|ARES Net|Pike": {
+   "file": "ares-net-pike.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "ARES Net (145.450)",
+     "text": "145.450, PL 107.2\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9mrt.com/calendar/2026/december\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|ECI 6 Meter Phone Net|Delaware": {
+   "file": "eci-6-meter-phone-net-delaware.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "ECI 6 Meter Phone Net (50.140)",
+     "text": "50.140, SSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Madison County StormNet Exercise|Madison": {
+   "file": "madison-county-stormnet-exercise-madison.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Madison County StormNet Exercise (146.820)",
+     "text": "146.820, PL 110.9\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9vcf.org/calendar\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Miami County ARC Sunday Night Ragchew|Miami": {
+   "file": "miami-county-arc-sunday-night-ragchew-miami.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Miami County ARC Sunday Night Ragchew (147.345)",
+     "text": "147.345, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://k9zev.org/pages/nets-on-k9zev-repeater.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Ripley County Repeater Association Net|Ripley": {
+   "file": "ripley-county-repeater-association-net-ripley.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Ripley County Repeater Association Net (146.805 / 224.460)",
+     "text": "146.805 / 224.460\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=2637\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Grant County ARC Net|Grant": {
+   "file": "grant-county-arc-net-grant.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Grant County ARC Net (146.790)",
+     "text": "146.790, PL 141.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://web.archive.org/web/20260721131831/https://www.grantarc.net/weekly-net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Henry County ARC Net|Henry": {
+   "file": "henry-county-arc-net-henry.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Henry County ARC Net (147.390)",
+     "text": "147.390, PL 127.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Boonville 147.075 Sunday Net|Warrick": {
+   "file": "boonville-147-075-sunday-net-warrick.ics",
+   "events": [
+    {
+     "start": "2026-12-27T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Boonville 147.075 Sunday Net (147.075)",
+     "text": "147.075, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://www.w9og.net/repeaters\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Hoosier Hills Ham Club Sunday Net|Lawrence": {
+   "file": "hoosier-hills-ham-club-sunday-net-lawrence.ics",
+   "events": [
+    {
+     "start": "2026-12-27T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Hoosier Hills Ham Club Sunday Net (146.730)",
+     "text": "146.730, PL 107.2\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9qyq.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|MAARC Net|Delaware": {
+   "file": "maarc-net-delaware.ics",
+   "events": [
+    {
+     "start": "2026-12-27T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "MAARC Net (146.730)",
+     "text": "146.730, PL 127.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Northeast Indiana Packet Net (NEIPN)|Allen": {
+   "file": "northeast-indiana-packet-net-neipn-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-27T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Northeast Indiana Packet Net (NEIPN) (145.530)",
+     "text": "145.530, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://acarts.com/resources/area-nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Wabash Valley Amateur Radio Association Net|Vigo": {
+   "file": "wabash-valley-amateur-radio-association-net-vigo.ics",
+   "events": [
+    {
+     "start": "2026-12-27T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU",
+     "title": "Wabash Valley Amateur Radio Association Net (146.685 / 146.595)",
+     "text": "146.685 / 146.595, PL 151.4\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.w9uuu.org/nets.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Local net (Rochester, Fulton County)|Fulton": {
+   "file": "local-net-rochester-fulton-county-fulton.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Local net (Rochester, Fulton County) (442.700)",
+     "text": "442.700, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://w9vmw.org/Nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    },
+    {
+     "start": "2027-01-01T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=FR",
+     "title": "Local net (Rochester, Fulton County) (146.805)",
+     "text": "146.805, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://w9vmw.org/Nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Rush County Net|Rush": {
+   "file": "rush-county-net-rush.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Rush County Net (147.000)",
+     "text": "147.000, PL 127.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://brvars.com/2015/02/426/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|BRVARS Rush and Shelby DMR Net|Rush": {
+   "file": "brvars-rush-and-shelby-dmr-net-rush.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:15",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "BRVARS Rush and Shelby DMR Net (TG 314293)",
+     "text": "TG 314293, DMR\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://brvars.com/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Monroe County ARES Net|Monroe": {
+   "file": "monroe-county-ares-net-monroe.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Monroe County ARES Net (146.640)",
+     "text": "146.640, PL 136.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://bloomingtonradio.club/index.php/schedule/nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Patoka Valley Amateur Radio Club Net|Dubois": {
+   "file": "patoka-valley-amateur-radio-club-net-dubois.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Patoka Valley Amateur Radio Club Net (147.195)",
+     "text": "147.195, PL 107.2\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://patokavalleyarc.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Salem Net|Washington": {
+   "file": "salem-net-washington.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Salem Net (146.655)",
+     "text": "146.655, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.clarkcountyarc.org/weekly_nets.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Crawford County ARES Net|Crawford": {
+   "file": "crawford-county-ares-net-crawford.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Crawford County ARES Net (147.015)",
+     "text": "147.015, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3318\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Crossroads DMR Net|Shelby": {
+   "file": "crossroads-dmr-net-shelby.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Crossroads DMR Net (441.488)",
+     "text": "441.488, DMR\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://brvars.com/2015/02/426/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Dugger ARC Net|Sullivan": {
+   "file": "dugger-arc-net-sullivan.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Dugger ARC Net (146.775)",
+     "text": "146.775\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9mrt.com/calendar/2026/december\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|FW224 Net|Allen": {
+   "file": "fw224-net-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "FW224 Net (224.780)",
+     "text": "224.780\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://fwrc.info/2015/11/06/fw224-net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Indiana Crossroads Net|Grant": {
+   "file": "indiana-crossroads-net-grant.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Indiana Crossroads Net (442.750)",
+     "text": "442.750, DMR\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://web.archive.org/web/20240812222633/https://www.grantarc.net/wp-content/uploads/2023/01/Nets-for-Grant-County-and-Surrounding-Counties.pdf\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Miami County ARES/RACES Net|Miami": {
+   "file": "miami-county-ares-races-net-miami.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Miami County ARES/RACES Net (147.345)",
+     "text": "147.345, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://k9zev.org/pages/nets-on-k9zev-repeater.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|South Central Indiana Simplex Net|Monroe": {
+   "file": "south-central-indiana-simplex-net-monroe.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "South Central Indiana Simplex Net (146.580)",
+     "text": "146.580, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://bloomingtonradio.club/index.php/schedule/nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Tippecanoe County ARES Monday Night Training Net|Tippecanoe": {
+   "file": "tippecanoe-county-ares-monday-night-training-net-tippecanoe.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Tippecanoe County ARES Monday Night Training Net (145.370)",
+     "text": "145.370, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9tca.com/radio-nets-2/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Wabash County Amateur Radio Net|Wabash": {
+   "file": "wabash-county-amateur-radio-net-wabash.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Wabash County Amateur Radio Net (147.030)",
+     "text": "147.030, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3035\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|EARS Wide Area Net|Knox": {
+   "file": "ears-wide-area-net-knox.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "EARS Wide Area Net (146.925 / 443.925 / 145.150)",
+     "text": "146.925 / 443.925 / 145.150\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=497\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Harrison County SKYWARN/ARES Net|Harrison": {
+   "file": "harrison-county-skywarn-ares-net-harrison.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Harrison County SKYWARN/ARES Net (146.820)",
+     "text": "146.820, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3296\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Lafayette Simplex Net|Tippecanoe": {
+   "file": "lafayette-simplex-net-tippecanoe.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Lafayette Simplex Net (146.520)",
+     "text": "146.520, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://brvars.com/area-radio-nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Sullivan County ARES Net|Sullivan": {
+   "file": "sullivan-county-ares-net-sullivan.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Sullivan County ARES Net (146.775)",
+     "text": "146.775, PL 136.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9mrt.com/calendar/2026/december\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Talk Time Gathering|Lawrence": {
+   "file": "talk-time-gathering-lawrence.ics",
+   "events": [
+    {
+     "start": "2026-12-28T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Talk Time Gathering (146.730)",
+     "text": "146.730\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9qyq.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Clay County ARES Net|Clay": {
+   "file": "clay-county-ares-net-clay.ics",
+   "events": [
+    {
+     "start": "2026-12-28T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Clay County ARES Net (145.420)",
+     "text": "145.420, No tone\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.w9uuu.org/nets.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Dearborn County LVARC RACES/ARES Net|Dearborn": {
+   "file": "dearborn-county-lvarc-races-ares-net-dearborn.ics",
+   "events": [
+    {
+     "start": "2026-12-28T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Dearborn County LVARC RACES/ARES Net (147.285)",
+     "text": "147.285\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=2753\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Dunreith Simplex Net|Henry": {
+   "file": "dunreith-simplex-net-henry.ics",
+   "events": [
+    {
+     "start": "2026-12-28T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Dunreith Simplex Net (147.410)",
+     "text": "147.410, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://brvars.com/area-radio-nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Indiana District 1 Skywarn Monday Night Training Net|Porter": {
+   "file": "indiana-district-1-skywarn-monday-night-training-net-porter.ics",
+   "events": [
+    {
+     "start": "2026-12-28T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Indiana District 1 Skywarn Monday Night Training Net (146.685 / 444.825)",
+     "text": "146.685 / 444.825, PL 173.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wc9in.net/nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|East Central Indiana Repeater Association Net|Rush": {
+   "file": "east-central-indiana-repeater-association-net-rush.ics",
+   "events": [
+    {
+     "start": "2026-12-29T18:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "East Central Indiana Repeater Association Net (147.000)",
+     "text": "147.000, PL 127.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=2707\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|ARRL Indiana Section ARES DMR Net|Statewide": {
+   "file": "arrl-indiana-section-ares-dmr-net-statewide.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "ARRL Indiana Section ARES DMR Net (TG 3118)",
+     "text": "TG 3118, DMR\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3649\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Jay County Amateur Radio Club Net|Jay": {
+   "file": "jay-county-amateur-radio-club-net-jay.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Jay County Amateur Radio Club Net (145.210)",
+     "text": "145.210\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Northwest Indiana ARC ARES Net|Porter": {
+   "file": "northwest-indiana-arc-ares-net-porter.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Northwest Indiana ARC ARES Net (146.685)",
+     "text": "146.685, PL 173.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9pc.club/nets\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Scott County EMA Net|Scott": {
+   "file": "scott-county-ema-net-scott.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Scott County EMA Net (146.610)",
+     "text": "146.610, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wr9g.net/links/nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|St. Joseph County RACES Net|St. Joseph": {
+   "file": "st-joseph-county-races-net-st-joseph.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "St. Joseph County RACES Net (147.390)",
+     "text": "147.390, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|21 Repeater Group Net|Noble": {
+   "file": "21-repeater-group-net-noble.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "21 Repeater Group Net (147.150)",
+     "text": "147.150, PL 97.4\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=523\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Hancock County Net|Hancock": {
+   "file": "hancock-county-net-hancock.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Hancock County Net (145.330 / 444.450)",
+     "text": "145.330 / 444.450, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9atg.org/club-repeaters/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Jennings County Amateur Radio Association Net|Jennings": {
+   "file": "jennings-county-amateur-radio-association-net-jennings.ics",
+   "events": [
+    {
+     "start": "2026-12-29T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Jennings County Amateur Radio Association Net (145.250 / 442.975 / 443.025)",
+     "text": "145.250 / 442.975 / 443.025, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.jcara.club/repeaters/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Digital Net|Pike": {
+   "file": "digital-net-pike.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Digital Net (145.450)",
+     "text": "145.450, PL 107.2\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9mrt.com/calendar/2026/december\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Fort Wayne Radio Club 6 Meter SSB Net|Allen": {
+   "file": "fort-wayne-radio-club-6-meter-ssb-net-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Fort Wayne Radio Club 6 Meter SSB Net (50.580)",
+     "text": "50.580, SSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://fwrc.info/2015/11/06/6-meter-ssb-net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Hams Serving Our Community Net|Brown": {
+   "file": "hams-serving-our-community-net-brown.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Hams Serving Our Community Net (147.300)",
+     "text": "147.300, PL 136.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://carcnet.net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|LaPorte County ARC 28.310 Rag Chew Net|LaPorte": {
+   "file": "laporte-county-arc-28-310-rag-chew-net-laporte.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "LaPorte County ARC 28.310 Rag Chew Net (28.310)",
+     "text": "28.310\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://lpcarc.org/ragchew.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Ladies With a License Net|Miami": {
+   "file": "ladies-with-a-license-net-miami.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU,TH",
+     "title": "Ladies With a License Net (147.345)",
+     "text": "147.345, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://k9zev.org/pages/nets-on-k9zev-repeater.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Orange County Amateur Radio Club Net|Orange": {
+   "file": "orange-county-amateur-radio-club-net-orange.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Orange County Amateur Radio Club Net (147.045)",
+     "text": "147.045, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.kb9ohy.org/home\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|South Central Area Net (Columbus)|Bartholomew": {
+   "file": "south-central-area-net-columbus-bartholomew.ics",
+   "events": [
+    {
+     "start": "2026-12-29T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "South Central Area Net (Columbus) (146.790)",
+     "text": "146.790, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://carcnet.net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Absolute Tech Net (West Central Indiana link-up)|Tippecanoe": {
+   "file": "absolute-tech-net-west-central-indiana-link-up-tippecanoe.ics",
+   "events": [
+    {
+     "start": "2026-12-29T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Absolute Tech Net (West Central Indiana link-up) (444.725 / 444.825 / 443.675)",
+     "text": "444.725 / 444.825 / 443.675, PL 173.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wc9in.net/nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Allen County FM & DMR ARES Training Nets|Allen": {
+   "file": "allen-county-fm-dmr-ares-training-nets-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-29T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Allen County FM & DMR ARES Training Nets (146.940)",
+     "text": "146.940, PL 141.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://fwrc.info/download/allen-county-hamnews-january-2026/?wpdmdl=4805&filename=hamnewsjan2026.pdf\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Greene/Sullivan County Emergency Services Net|Greene": {
+   "file": "greene-sullivan-county-emergency-services-net-greene.ics",
+   "events": [
+    {
+     "start": "2026-12-29T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Greene/Sullivan County Emergency Services Net (145.390)",
+     "text": "145.390, PL 118.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Lynn 220 Net|Randolph": {
+   "file": "lynn-220-net-randolph.ics",
+   "events": [
+    {
+     "start": "2026-12-29T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Lynn 220 Net (224.900)",
+     "text": "224.900\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Pike County Amateur Radio Club Net|Pike": {
+   "file": "pike-county-amateur-radio-club-net-pike.ics",
+   "events": [
+    {
+     "start": "2026-12-29T21:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TU",
+     "title": "Pike County Amateur Radio Club Net (145.450 / 147.000)",
+     "text": "145.450 / 147.000\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=510\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Greene County Net|Greene": {
+   "file": "greene-county-net-greene.ics",
+   "events": [
+    {
+     "start": "2026-12-30T07:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Greene County Net (147.240)",
+     "text": "147.240, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9mrt.com/calendar/2026/december\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Local net (Flora, Carroll County)|Carroll": {
+   "file": "local-net-flora-carroll-county-carroll.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Local net (Flora, Carroll County) (444.650)",
+     "text": "444.650, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://w9vmw.org/Nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Michiana Amateur Radio Club Net|St. Joseph": {
+   "file": "michiana-amateur-radio-club-net-st-joseph.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Michiana Amateur Radio Club Net (147.330)",
+     "text": "147.330, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9ab.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|NIARA ARES Training Net|DeKalb": {
+   "file": "niara-ares-training-net-dekalb.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "NIARA ARES Training Net (147.015)",
+     "text": "147.015\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.w9ou.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Bartholomew County ARES Net|Bartholomew": {
+   "file": "bartholomew-county-ares-net-bartholomew.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Bartholomew County ARES Net (146.790)",
+     "text": "146.790, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3563\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Owen County ARES Net|Owen": {
+   "file": "owen-county-ares-net-owen.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Owen County ARES Net (146.985)",
+     "text": "146.985\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=509\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Southern Indiana Amateur Radio Association (SIARA) Wednesday Net|Monroe": {
+   "file": "southern-indiana-amateur-radio-association-siara-wednesday-net-monroe.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Southern Indiana Amateur Radio Association (SIARA) Wednesday Net (146.640)",
+     "text": "146.640, PL 136.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9mrt.com/calendar\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Triple Nickel Simplex Net|Clark": {
+   "file": "triple-nickel-simplex-net-clark.ics",
+   "events": [
+    {
+     "start": "2026-12-30T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Triple Nickel Simplex Net (146.555)",
+     "text": "146.555, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.clarkcountyarc.org/weekly_nets.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Allen County Skywarn Training Net|Allen": {
+   "file": "allen-county-skywarn-training-net-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Allen County Skywarn Training Net (146.880)",
+     "text": "146.880\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://fwrc.info/2024/09/02/allen-county-skywarn-training-net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|ECI 6 Meter Rag Chew|Delaware": {
+   "file": "eci-6-meter-rag-chew-delaware.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "ECI 6 Meter Rag Chew (50.140)",
+     "text": "50.140, SSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Fayette County Repeater Group Net|Fayette": {
+   "file": "fayette-county-repeater-group-net-fayette.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Fayette County Repeater Group Net (146.745)",
+     "text": "146.745\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=2685\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Fort Wayne Radio Club 6 Meter FM Net|Allen": {
+   "file": "fort-wayne-radio-club-6-meter-fm-net-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Fort Wayne Radio Club 6 Meter FM Net (50.580)",
+     "text": "50.580\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://fwrc.info/2024/09/02/6-meter-fm-net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Morgan County ARES Net|Morgan": {
+   "file": "morgan-county-ares-net-morgan.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Morgan County ARES Net (147.060)",
+     "text": "147.060, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://carcnet.net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Terre Haute Amateur Radio Club Net|Vigo": {
+   "file": "terre-haute-amateur-radio-club-net-vigo.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Terre Haute Amateur Radio Club Net (147.150)",
+     "text": "147.150, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.w9uuu.org/nets.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Blackford ARC NET|Blackford": {
+   "file": "blackford-arc-net-blackford.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Blackford ARC NET (146.655)",
+     "text": "146.655, PL 141.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://blackfordarc.org\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Henry County ARC 70cm Net|Henry": {
+   "file": "henry-county-arc-70cm-net-henry.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Henry County ARC 70cm Net (441.400)",
+     "text": "441.400, PL 141.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Northwest Indiana ARC Amateur Radio Newsline Net|Porter": {
+   "file": "northwest-indiana-arc-amateur-radio-newsline-net-porter.ics",
+   "events": [
+    {
+     "start": "2026-12-30T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Northwest Indiana ARC Amateur Radio Newsline Net (146.685)",
+     "text": "146.685, PL 173.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9pc.club/nets\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Clark County Amateur Radio Club Net|Clark": {
+   "file": "clark-county-amateur-radio-club-net-clark.ics",
+   "events": [
+    {
+     "start": "2026-12-30T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Clark County Amateur Radio Club Net (146.850)",
+     "text": "146.850, No tone\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.clarkcountyarc.org/weekly_nets.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Connersville 2 Meter Net|Fayette": {
+   "file": "connersville-2-meter-net-fayette.ics",
+   "events": [
+    {
+     "start": "2026-12-30T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Connersville 2 Meter Net (146.685)",
+     "text": "146.685\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Lake County ARC Information Net|Lake": {
+   "file": "lake-county-arc-information-net-lake.ics",
+   "events": [
+    {
+     "start": "2026-12-30T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Lake County ARC Information Net (147.000 / 442.075)",
+     "text": "147.000 / 442.075\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9lj.weebly.com/nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Tri-State Emergency Net|Vanderburgh": {
+   "file": "tri-state-emergency-net-vanderburgh.ics",
+   "events": [
+    {
+     "start": "2026-12-30T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Tri-State Emergency Net (146.790)",
+     "text": "146.790, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://www.w9og.net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Connersville 6 Meter Net|Fayette": {
+   "file": "connersville-6-meter-net-fayette.ics",
+   "events": [
+    {
+     "start": "2026-12-30T21:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Connersville 6 Meter Net (53.430)",
+     "text": "53.430, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Gibson Amateur Radio Society Net|Gibson": {
+   "file": "gibson-amateur-radio-society-net-gibson.ics",
+   "events": [
+    {
+     "start": "2026-12-30T22:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=WE",
+     "title": "Gibson Amateur Radio Society Net (145.410)",
+     "text": "145.410\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=499\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Land of Lakes Amateur Radio Club ARES Net|Steuben": {
+   "file": "land-of-lakes-amateur-radio-club-ares-net-steuben.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Land of Lakes Amateur Radio Club ARES Net (147.210)",
+     "text": "147.210\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|6 Meter Experimental Net (IPL ARC)|Marion": {
+   "file": "6-meter-experimental-net-ipl-arc-marion.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "6 Meter Experimental Net (IPL ARC) (52.700 / 51.700)",
+     "text": "52.700 / 51.700, PL 136.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://brvars.com/area-radio-nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Brown County ARES Net|Brown": {
+   "file": "brown-county-ares-net-brown.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Brown County ARES Net (147.300)",
+     "text": "147.300, PL 136.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3633\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Clifty Amateur Radio Society Net|Jefferson": {
+   "file": "clifty-amateur-radio-society-net-jefferson.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Clifty Amateur Radio Society Net (145.170)",
+     "text": "145.170, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9efu.wordpress.com/events/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Jackson County Amateur Radio Net|Jackson": {
+   "file": "jackson-county-amateur-radio-net-jackson.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Jackson County Amateur Radio Net (145.430)",
+     "text": "145.430, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=503\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Marshall County ARES Net|Marshall": {
+   "file": "marshall-county-ares-net-marshall.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Marshall County ARES Net (146.670)",
+     "text": "146.670, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Muncie Area Simplex Net|Delaware": {
+   "file": "muncie-area-simplex-net-delaware.ics",
+   "events": [
+    {
+     "start": "2026-12-31T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Muncie Area Simplex Net (146.565)",
+     "text": "146.565, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Amateur Radio Association of Newton County Indiana (ARANCI) Net|Newton": {
+   "file": "amateur-radio-association-of-newton-county-indiana-aranci-net-newton.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Amateur Radio Association of Newton County Indiana (ARANCI) Net (145.330)",
+     "text": "145.330, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://aranciradio.com/wp/about/home/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Amateur Radio of Decatur County Net|Decatur": {
+   "file": "amateur-radio-of-decatur-county-net-decatur.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Amateur Radio of Decatur County Net (146.955)",
+     "text": "146.955\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://n9lqp.org/files/script-weeklynet.pdf\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|BRVARS Indiana Statewide D-Star Net|Shelby": {
+   "file": "brvars-indiana-statewide-d-star-net-shelby.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "BRVARS Indiana Statewide D-Star Net (Reflector XLXSINB)",
+     "text": "Reflector XLXSINB, D-STAR\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://brvars.com/area-radio-nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Bloomington Amateur Radio Club Thursday Net|Monroe": {
+   "file": "bloomington-amateur-radio-club-thursday-net-monroe.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Bloomington Amateur Radio Club Thursday Net (146.640)",
+     "text": "146.640, PL 136.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3644\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Daviess County Amateur Radio Club Net|Daviess": {
+   "file": "daviess-county-amateur-radio-club-net-daviess.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Daviess County Amateur Radio Club Net (147.315)",
+     "text": "147.315, PL 107.2\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Fort Wayne Radio Club 6 Meter AM Net|Allen": {
+   "file": "fort-wayne-radio-club-6-meter-am-net-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Fort Wayne Radio Club 6 Meter AM Net (50.580)",
+     "text": "50.580, AM\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://fwrc.info/2013/07/21/6-meter-am-net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Indiana Statewide D-STAR Net|Statewide": {
+   "file": "indiana-statewide-d-star-net-statewide.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Indiana Statewide D-STAR Net (443.400)",
+     "text": "443.400, D-STAR\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://web.archive.org/web/20260207202626/https://www.grantarc.net/wp-content/uploads/2023/12/Weekly-D-Star-nets-11.pdf\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Old Post Amateur Radio Emergency Net|Knox": {
+   "file": "old-post-amateur-radio-emergency-net-knox.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Old Post Amateur Radio Emergency Net (146.670)",
+     "text": "146.670\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=508\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|147.075 Boonville Thursday Net|Warrick": {
+   "file": "147-075-boonville-thursday-net-warrick.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "147.075 Boonville Thursday Net (147.075)",
+     "text": "147.075, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://warrickauxcomm.org/wp-content/uploads/2020/10/WARRICK-ARES-RACES-Update-09_2020.pdf\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Allen County ARES Digital Operations Team Training Net|Allen": {
+   "file": "allen-county-ares-digital-operations-team-training-net-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Allen County ARES Digital Operations Team Training Net (145.510)",
+     "text": "145.510, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://acarts.com/resources/area-nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|CCARC ARES Net|Cass": {
+   "file": "ccarc-ares-net-cass.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "CCARC ARES Net (147.180 / 145.230 / 146.550)",
+     "text": "147.180 / 145.230 / 146.550, PL 173.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://w9vmw.org/CCARC-ARES-Net.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Happy Valley 2 Meter SSB Net|Delaware": {
+   "file": "happy-valley-2-meter-ssb-net-delaware.ics",
+   "events": [
+    {
+     "start": "2026-12-31T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Happy Valley 2 Meter SSB Net (144.220)",
+     "text": "144.220, SSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|EmComm ECI Weekly Net|Delaware": {
+   "file": "emcomm-eci-weekly-net-delaware.ics",
+   "events": [
+    {
+     "start": "2026-12-31T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "EmComm ECI Weekly Net (441.825)",
+     "text": "441.825, PL 110.9\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://w9yfd.org/Welcome.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Martin County Amateur Radio Club Net (Shoals)|Martin": {
+   "file": "martin-county-amateur-radio-club-net-shoals-martin.ics",
+   "events": [
+    {
+     "start": "2026-12-31T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Martin County Amateur Radio Club Net (Shoals) (145.210)",
+     "text": "145.210, PL 107.2\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9mrt.com/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Muncie/Delaware County Skywarn Net|Delaware": {
+   "file": "muncie-delaware-county-skywarn-net-delaware.ics",
+   "events": [
+    {
+     "start": "2026-12-31T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Muncie/Delaware County Skywarn Net (441.825)",
+     "text": "441.825, PL 110.9\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Rushville Indiana Repeater Association Net|Rush": {
+   "file": "rushville-indiana-repeater-association-net-rush.ics",
+   "events": [
+    {
+     "start": "2026-12-31T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Rushville Indiana Repeater Association Net (147.000)",
+     "text": "147.000, PL 127.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://rushvillerepeater.weebly.com/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Martin County Amateur Radio Club Net (Loogootee)|Martin": {
+   "file": "martin-county-amateur-radio-club-net-loogootee-martin.ics",
+   "events": [
+    {
+     "start": "2026-12-31T21:15",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=TH",
+     "title": "Martin County Amateur Radio Club Net (Loogootee) (147.285)",
+     "text": "147.285, PL 107.2\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9mrt.com/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Simplex Fellowship Net (Columbus)|Bartholomew": {
+   "file": "simplex-fellowship-net-columbus-bartholomew.ics",
+   "events": [
+    {
+     "start": "2027-01-01T19:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=FR",
+     "title": "Simplex Fellowship Net (Columbus) (146.430)",
+     "text": "146.430, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://carcnet.net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Southern Indiana Amateur Radio Association (SIARA) Friday Net|Monroe": {
+   "file": "southern-indiana-amateur-radio-association-siara-friday-net-monroe.ics",
+   "events": [
+    {
+     "start": "2027-01-01T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=FR",
+     "title": "Southern Indiana Amateur Radio Association (SIARA) Friday Net (146.640)",
+     "text": "146.640\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Muncie AM Round Table|Delaware": {
+   "file": "muncie-am-round-table-delaware.ics",
+   "events": [
+    {
+     "start": "2027-01-01T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=FR,SA",
+     "title": "Muncie AM Round Table (145.650)",
+     "text": "145.650, AM\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|HARC Social Net|Hancock": {
+   "file": "harc-social-net-hancock.ics",
+   "events": [
+    {
+     "start": "2027-01-01T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=FR",
+     "title": "HARC Social Net (145.330)",
+     "text": "145.330, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9atg.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Wells County Amateur Radio Club Net|Wells": {
+   "file": "wells-county-amateur-radio-club-net-wells.ics",
+   "events": [
+    {
+     "start": "2027-01-02T08:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SA",
+     "title": "Wells County Amateur Radio Club Net (147.060)",
+     "text": "147.060, PL 141.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://wellscountyamateurradioclub.is-great.net/club-nets/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Clark County ARES Net|Clark": {
+   "file": "clark-county-ares-net-clark.ics",
+   "events": [
+    {
+     "start": "2027-01-02T09:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SA",
+     "title": "Clark County ARES Net (146.850)",
+     "text": "146.850\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.clarkcountyarc.org/weekly_nets.php\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Indy West ERC Net|Hendricks": {
+   "file": "indy-west-erc-net-hendricks.ics",
+   "events": [
+    {
+     "start": "2027-01-02T09:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SA",
+     "title": "Indy West ERC Net (145.130)",
+     "text": "145.130, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://n9hc.org/service/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Jay County Emergency Net|Jay": {
+   "file": "jay-county-emergency-net-jay.ics",
+   "events": [
+    {
+     "start": "2027-01-02T11:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SA",
+     "title": "Jay County Emergency Net (145.210)",
+     "text": "145.210, PL 97.4\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Huntington County Amateur Radio Society Net|Huntington": {
+   "file": "huntington-county-amateur-radio-society-net-huntington.ics",
+   "events": [
+    {
+     "start": "2027-01-02T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SA",
+     "title": "Huntington County Amateur Radio Society Net (146.685)",
+     "text": "146.685, PL 141.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://web.archive.org/web/20240812222633/https://www.grantarc.net/wp-content/uploads/2023/01/Nets-for-Grant-County-and-Surrounding-Counties.pdf\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Starke County Amateur Radio Club Net|Starke": {
+   "file": "starke-county-amateur-radio-club-net-starke.ics",
+   "events": [
+    {
+     "start": "2027-01-02T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SA",
+     "title": "Starke County Amateur Radio Club Net (145.410)",
+     "text": "145.410, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttp://www.w9joz.org/2meternet.htm\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|146.52 Daily Net|Hancock": {
+   "file": "146-52-daily-net-hancock.ics",
+   "events": [
+    {
+     "start": "2026-12-27T22:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA",
+     "title": "146.52 Daily Net (146.520)",
+     "text": "146.520\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://w9atg.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|BRVARS SSTV/CW Net|Shelby": {
+   "file": "brvars-sstv-cw-net-shelby.ics",
+   "events": [
+    {
+     "start": "2026-12-28T08:50",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO,WE,FR",
+     "title": "BRVARS SSTV/CW Net (144.360)",
+     "text": "144.360, CW/SSTV\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://brvars.com/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Evansville Rag Chewers Net|Vanderburgh": {
+   "file": "evansville-rag-chewers-net-vanderburgh.ics",
+   "events": [
+    {
+     "start": "2026-12-28T08:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR",
+     "title": "Evansville Rag Chewers Net (146.580)",
+     "text": "146.580\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=498\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Harrison County Tornado Siren Testing Net|Harrison": {
+   "file": "harrison-county-tornado-siren-testing-net-harrison.ics",
+   "events": [
+    {
+     "start": "2027-01-02T12:00",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1SA",
+     "title": "Harrison County Tornado Siren Testing Net (146.775)",
+     "text": "146.775, PL 103.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3297\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|IMO Traffic Net|Allen": {
+   "file": "imo-traffic-net-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-27T18:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA",
+     "title": "IMO Traffic Net (146.880)",
+     "text": "146.880\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://fwrc.info/2013/04/02/imo-traffic-net/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Indiana ARES District 4 Net|Tippecanoe": {
+   "file": "indiana-ares-district-4-net-tippecanoe.ics",
+   "events": [
+    {
+     "start": "2027-01-18T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=3MO",
+     "title": "Indiana ARES District 4 Net (444.725 / 444.825 / 443.675)",
+     "text": "444.725 / 444.825 / 443.675, PL 173.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wc9in.net/nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Indiana Digital Traffic Net (IDTN)|Statewide": {
+   "file": "indiana-digital-traffic-net-idtn-statewide.ics",
+   "events": [
+    {
+     "start": "2026-12-28T09:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR",
+     "title": "Indiana Digital Traffic Net (IDTN) (3.576 / 7.080)",
+     "text": "3.576 / 7.080, Digital\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://inarrl.org/index.php/traffic\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Indiana Section ARES/Emergency Net|Statewide": {
+   "file": "indiana-section-ares-emergency-net-statewide.ics",
+   "events": [
+    {
+     "start": "2026-12-27T08:00",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=4SU",
+     "title": "Indiana Section ARES/Emergency Net (3.910)",
+     "text": "3.910, SSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=2491\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Indiana Slow CW Net (ICN)|Statewide": {
+   "file": "indiana-slow-cw-net-icn-statewide.ics",
+   "events": [
+    {
+     "start": "2026-12-27T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA",
+     "title": "Indiana Slow CW Net (ICN) (3.535)",
+     "text": "3.535, CW\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|LaPorte County EMA Siren Test Net|LaPorte": {
+   "file": "laporte-county-ema-siren-test-net-laporte.ics",
+   "events": [
+    {
+     "start": "2027-01-02T11:30",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1SA",
+     "title": "LaPorte County EMA Siren Test Net (146.970)",
+     "text": "146.970\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://lpcarc.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Late Night Net|Hamilton": {
+   "file": "late-night-net-hamilton.ics",
+   "events": [
+    {
+     "start": "2027-01-04T21:00",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1MO",
+     "title": "Late Night Net (443.950)",
+     "text": "443.950, PL 77.0\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.pigletradio.org/nets/late-night-net\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Muncie Area Wet Net|Delaware": {
+   "file": "muncie-area-wet-net-delaware.ics",
+   "events": [
+    {
+     "start": "2026-12-27T08:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA",
+     "title": "Muncie Area Wet Net (146.730)",
+     "text": "146.730, PL 127.3\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Northwest Indiana ARC IDHS AuxComm Net|Porter": {
+   "file": "northwest-indiana-arc-idhs-auxcomm-net-porter.ics",
+   "events": [
+    {
+     "start": "2027-01-07T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1TH,3TH",
+     "title": "Northwest Indiana ARC IDHS AuxComm Net (146.685)",
+     "text": "146.685, PL 173.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://k9pc.club/nets\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|South-East Indiana Wet Net|Dearborn": {
+   "file": "south-east-indiana-wet-net-dearborn.ics",
+   "events": [
+    {
+     "start": "2026-12-27T06:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA",
+     "title": "South-East Indiana Wet Net (147.285)",
+     "text": "147.285\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=2752\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Tri-State Two Meter Net|DeKalb": {
+   "file": "tri-state-two-meter-net-dekalb.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO,TU,TH,FR,SA",
+     "title": "Tri-State Two Meter Net (147.015)",
+     "text": "147.015\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.w9ou.org/\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|West Central Indiana Amateur Radio Sunday Night Net|Tippecanoe": {
+   "file": "west-central-indiana-amateur-radio-sunday-night-net-tippecanoe.ics",
+   "events": [
+    {
+     "start": "2027-01-03T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1SU,3SU",
+     "title": "West Central Indiana Amateur Radio Sunday Night Net (444.725 / 444.825 / 443.675)",
+     "text": "444.725 / 444.825 / 443.675, PL 173.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wc9in.net/nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Whitley County Monthly Simplex Net|Whitley": {
+   "file": "whitley-county-monthly-simplex-net-whitley.ics",
+   "events": [
+    {
+     "start": "2027-01-20T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=3WE",
+     "title": "Whitley County Monthly Simplex Net (146.550)",
+     "text": "146.550, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.arrl.org/webroot/resources/nets/client/netdetail.html?mfind=3346\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|Winchester Ragchew|Randolph": {
+   "file": "winchester-ragchew-randolph.ics",
+   "events": [
+    {
+     "start": "2026-12-27T21:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA",
+     "title": "Winchester Ragchew (146.550)",
+     "text": "146.550, Simplex\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.wb9hxg.net/p/area-nets.html\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "ham|“No-Name” and Help and Swap Net|Allen": {
+   "file": "no-name-and-help-and-swap-net-allen.ics",
+   "events": [
+    {
+     "start": "2026-12-27T20:30",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=SU,WE",
+     "title": "“No-Name” and Help and Swap Net (146.910)",
+     "text": "146.910\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://fwrc.info/download/allen-county-hamnews-january-2026/?wpdmdl=4805&filename=hamnewsjan2026.pdf\nFrom Indiana Ham Radio's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  }
+ }
+}

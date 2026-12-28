@@ -119,3 +119,16 @@ a[href^="http"]:where(:not(.btn, .card, .brand, .cta, .go, .layer, .links a, .si
   main a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .8em; word-break: break-all; }
   h2, h3 { break-after: avoid; } table, .key, li { break-inside: avoid; }
 }
+
+/* "+ Calendar" buttons and the box they open (assets/nets.js, Nets.calendarBox) */
+.calbtn { display: block; margin-top: 6px; font: 600 13px/1 var(--body); color: var(--link); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 8px 10px; white-space: nowrap; cursor: pointer; text-decoration: none; }
+.calbtn:hover { border-color: var(--link); }
+.calbtn.big { display: inline-block; margin: 0; font-size: 15px; padding: 12px 16px; border-color: var(--link); }
+.calbox { width: min(400px, calc(100vw - 32px)); padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--fg); }
+.calbox::backdrop { background: rgba(13, 19, 32, .55); }
+.calin { display: grid; gap: 10px; padding: 20px; }
+.calin h3, .calin p { margin: 0; }
+.calin h3 { font-size: 1.15rem; }
+.calin .btn { display: block; text-align: center; font: 700 15px/1.2 var(--body); padding: 14px 16px; border-radius: 6px; background: var(--beacon); color: #16223C; text-decoration: none; }
+.calnote { font-size: .88rem; color: var(--muted); }
+.calx { justify-self: center; font: 600 15px/1 var(--body); background: transparent; color: var(--link); border: 0; padding: 12px 16px; cursor: pointer; }

@@ -24,6 +24,7 @@ Do not edit these by hand; the next run overwrites them.
 | `meshcore-history.json` | One line a day: how many Indiana counties have an active repeater | Derived from the file above | Nightly |
 | `observers.json` | Observers per Indiana county, counts only | Public CoreScope instances run by neighboring mesh groups | Weekly |
 | `ham-nets.json` | Ham nets statewide, in HOOP's net format, leaving out the ones `nets.json` already has | Indiana Ham Radio's open data | Weekly |
+| `net-calendars.json` | Which file in `calendar/` belongs to which net, with each event's repeat rule. The `.ics` files keep the same address when a net's time changes | `nets.json` and `ham-nets.json` | After each push, and weekly |
 | `nws-zones.json` | Forecast-zone outlines for the map's alert layer | National Weather Service | Weekly |
 | `nwr-indiana.json` | NOAA Weather Radio transmitters by Indiana county | NOAA | Monthly |
 | `in-counties.json` | County outlines and population | Census Bureau | Yearly |

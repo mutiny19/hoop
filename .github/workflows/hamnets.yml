@@ -15,14 +15,16 @@ jobs:
       - uses: actions/checkout@v4
       - name: Read the open-data nets file (one request) and convert it to HOOP's format
         run: python3 tools/update_ham_nets.py
+      - name: Rebuild the calendar files
+        run: python3 tools/make_calendars.py
       - name: Commit if changed
         run: |
-          if [ -z "$(git status --porcelain -- data/ham-nets.json)" ]; then
+          if [ -z "$(git status --porcelain -- data/ham-nets.json calendar data/net-calendars.json)" ]; then
             echo "No change"; exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data/ham-nets.json
+          git add -A data/ham-nets.json calendar data/net-calendars.json
           git commit -m "Weekly ham nets"
           git pull --rebase origin main
           git push

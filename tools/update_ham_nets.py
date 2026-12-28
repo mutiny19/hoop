@@ -179,6 +179,7 @@ def main():
         if dkey == "daily":                       # several daily nets share a frequency: the names must agree too
             tw = [t for t in tw if same_net(t.get("name", ""), it.get("name", ""))]
         return tw, hhmm
+    names = {n["name"].lower() for ns in mine_text.values() for n in ns}
     exact = set()                                 # HOOP nets that some source net matches to the minute
     for it in items:
         tw, hhmm = twins_of(it)
@@ -199,6 +200,8 @@ def main():
             rec["county"] = "Statewide"
         if re.match(r"https?://", link):
             rec["link"] = link
+        if rec["name"].lower() in names:            # the very same name, as with #meshnet: HOOP's row, and its time, stands
+            continue
         dkey = day or "daily"
         twins, _ = twins_of(it)
         if any(t.get("time") == hhmm for t in twins) or (twins and dkey == "daily"):

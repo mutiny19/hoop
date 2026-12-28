@@ -31,7 +31,7 @@
 <meta name="theme-color" content="#16223C">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=20261212b">
+<link rel="stylesheet" href="../assets/site.css?v=20261227a">
 <style>
 /* #meshnet: what the net is for, how to check in, and the automatic log of each net's check-ins. */
 .wrap { max-width: 1100px; margin: 0 auto; padding-inline: 24px; padding-block: 36px 48px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
@@ -187,6 +187,7 @@ td.mono { font-family: var(--mono); white-space: nowrap; }
     </div>
     <div class="zones" id="zones">
       <p class="note"><b>8:00 PM where you are.</b> Every time zone checks in at its own 8:00 PM, so the net is an evening net everywhere. Near a zone line? Join either one, or both. <span id="zonesNext"></span></p>
+      <p><a class="calbtn big" id="addcal" href="../calendar/meshnet.ics">+ Add it to your calendar</a></p>
     </div>
   </div>
 
@@ -377,6 +378,15 @@ Channel link, your local time, and past check-ins (guidance only): https://mutin
 </div></footer>
 
 <script src="../assets/site.js?v=20261218b"></script>
+<script src="../assets/nets.js?v=20261227a"></script>
+<script>
+/* The calendar button opens the choices (Google, Apple, file); without scripts it is a plain link to the file. */
+(function () {
+  var a = document.getElementById("addcal"), cal = null;
+  fetch("../data/net-calendars.json").then(function (r) { return r.json(); }).then(function (d) { cal = d.nets["hoop|#meshnet|"]; }).catch(function () {});
+  a.addEventListener("click", function (ev) { if (!cal || !window.Nets || !Nets.calendarBox) return; ev.preventDefault(); Nets.calendarBox("#meshnet", cal, "../"); });
+})();
+</script>
 <script>
 (function () {
   var P = function (lat, lon) { return [191.3 * lon + 16854, -250 * lat + 10440]; };   /* same projection as the home map */

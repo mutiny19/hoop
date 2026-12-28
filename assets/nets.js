@@ -61,5 +61,43 @@
     var ext = /^https?:/.test(n.link);
     return { has: true, ext: ext, href: ext ? n.link : (base || "") + n.link };
   }
-  global.Nets = { TZ: TZ, DAYS: DAYS, occurrences: occurrences, timeLabel: timeLabel, whenLabel: whenLabel, load: load, monthlyLabel: monthlyLabel, biweeklyLabel: biweeklyLabel, linkOf: linkOf };
+  /* ---------- add a net to a calendar ----------
+     data/net-calendars.json (tools/make_calendars.py) says which calendar/ file and repeat rule belong to each net.
+     Three ways in: Google's own add-event link, a webcal: address Apple Calendar subscribes to (so it follows changes), and the file. */
+  var CODES = ["SU", "MO", "TU", "WE", "TH", "FR", "SA"];
+  function nextStart(e) {   // the next date the rule falls on, as Google needs the first event to be one
+    var t = partsIn(new Date()), day = Date.UTC(t.y, t.m - 1, t.d), first = Date.parse(e.start.slice(0, 10) + "T00:00Z"), by = /BYDAY=([^;]+)/.exec(e.rrule)[1].split(",");
+    for (var i = 0; i < 400; i++) {
+      var ms = Math.max(day, first) + i * 864e5, d = new Date(ms), c = CODES[d.getUTCDay()], monthly = /MONTHLY/.test(e.rrule);
+      if (by.indexOf(monthly ? Math.ceil(d.getUTCDate() / 7) + c : c) < 0) continue;
+      if (/INTERVAL=2/.test(e.rrule) && Math.round((ms - first) / 864e5) % 14) continue;
+      return d.toISOString().slice(0, 10) + e.start.slice(10);
+    }
+    return e.start;
+  }
+  function googleUrl(e, local) {
+    var s = nextStart(e), end = new Date(Date.parse(s + ":00Z") + e.minutes * 6e4).toISOString(), f = function (x) { return x.slice(0, 16).replace(/[-:]/g, "") + "00"; };
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(e.title) + "&dates=" + f(s) + "/" + f(end) +
+      (local ? "" : "&ctz=" + encodeURIComponent(TZ)) + "&recur=" + encodeURIComponent("RRULE:" + e.rrule) + "&details=" + encodeURIComponent(e.text);
+  }
+  function ruleLabel(e) {
+    var by = /BYDAY=([^;]+)/.exec(e.rrule)[1].split(","), ord = { 1: "1st", 2: "2nd", 3: "3rd", 4: "4th", 5: "5th" };
+    var days = by.length === 7 ? "Every day" : by.map(function (b) { return (b.length > 2 ? ord[b[0]] + " " : "") + DAYS[CODES.indexOf(b.slice(-2))]; }).join(", ");
+    return (/INTERVAL=2/.test(e.rrule) ? "Every other " : "") + days + " " + timeLabel(e.start.slice(11));
+  }
+  /* Opens the small "Add to your calendar" box for one net. base: "" on the home page, "../" on the others. */
+  function calendarBox(name, c, base) {
+    var dlg = document.getElementById("calbox");
+    if (!dlg) {
+      dlg = document.createElement("dialog"); dlg.id = "calbox"; dlg.className = "calbox"; dlg.setAttribute("aria-labelledby", "calbox-h"); document.body.appendChild(dlg);
+      dlg.addEventListener("click", function (ev) { if (ev.target === dlg || ev.target.closest(".calx")) dlg.close(); });
+    }
+    var file = new URL((base || "") + "calendar/" + c.file, location.href).href, h = function (s) { var d = document.createElement("i"); d.textContent = s; return d.innerHTML.replace(/"/g, "&quot;"); };
+    dlg.innerHTML = '<div class="calin"><h3 id="calbox-h">Add to your calendar</h3><p><b>' + h(name) + "</b><br>" + c.events.map(function (e) { return h(ruleLabel(e)); }).join("<br>") + (c.local ? ", your local time" : " Eastern") + "</p>" +
+      c.events.map(function (e) { return '<a class="btn" href="' + h(googleUrl(e, c.local)) + '" target="_blank" rel="noopener">Google Calendar' + (c.events.length > 1 ? ": " + h(ruleLabel(e)) : "") + "</a>"; }).join("") +
+      '<a class="btn" href="' + h(file.replace(/^https?:/, "webcal:")) + '">Apple Calendar</a><a class="btn" href="' + h(file) + '" download>Outlook or another app (file)</a>' +
+      '<p class="calnote">Apple Calendar subscribes, so it follows changes made here. Google and the file save a copy: if the net moves, add it again.</p><button type="button" class="calx">Close</button></div>';
+    if (dlg.showModal) dlg.showModal(); else location.href = file;
+  }
+  global.Nets = { calendarBox: calendarBox, googleUrl: googleUrl, TZ: TZ, DAYS: DAYS, occurrences: occurrences, timeLabel: timeLabel, whenLabel: whenLabel, load: load, monthlyLabel: monthlyLabel, biweeklyLabel: biweeklyLabel, linkOf: linkOf };
 })(window);

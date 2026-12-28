@@ -3,10 +3,10 @@
  "source_url": "https://indianahamradio.com/nets/schedule/",
  "data_url": "https://indianahamradio.com/data/nets.json",
  "terms": "Published for reuse by its maintainers. Corrections to these nets go to them.",
- "source_generated": "2026-12-17",
- "fetched": "2026-12-22",
+ "source_generated": "2026-12-27",
+ "fetched": "2026-12-27",
  "note": "Times are US Eastern (Central-time nets are converted). Written by tools/update_ham_nets.py; do not edit by hand.",
- "unscheduled": 53,
+ "unscheduled": 54,
  "weekly": [
   {
    "time": "18:30",
@@ -584,7 +584,7 @@
    "access": "PL 141.3",
    "type": "Ham",
    "county": "Allen",
-   "link": "https://fwrc.info/2013/07/21/allen-county-ares-training-net/",
+   "link": "https://fwrc.info/download/allen-county-hamnews-january-2026/?wpdmdl=4805&filename=hamnewsjan2026.pdf",
    "day": "Tue"
   },
   {
@@ -668,16 +668,6 @@
   },
   {
    "time": "19:30",
-   "name": "Clark County Area 2 Meter Simplex Net",
-   "freq": "146.555",
-   "access": "Simplex",
-   "type": "Ham",
-   "county": "Clark",
-   "link": "https://www.clarkcountyarc.org/",
-   "day": "Wed"
-  },
-  {
-   "time": "19:30",
    "name": "Owen County ARES Net",
    "freq": "146.985",
    "access": "",
@@ -694,6 +684,16 @@
    "type": "Ham",
    "county": "Monroe",
    "link": "https://k9mrt.com/calendar",
+   "day": "Wed"
+  },
+  {
+   "time": "19:30",
+   "name": "Triple Nickel Simplex Net",
+   "freq": "146.555",
+   "access": "Simplex",
+   "type": "Ham",
+   "county": "Clark",
+   "link": "https://www.clarkcountyarc.org/weekly_nets.php",
    "day": "Wed"
   },
   {
@@ -1095,16 +1095,6 @@
   },
   {
    "time": "19:00",
-   "name": "Jay County 2M USB",
-   "freq": "144.210",
-   "access": "",
-   "type": "Ham",
-   "county": "Jay",
-   "link": "https://sites.google.com/view/w9jca/",
-   "day": "Fri"
-  },
-  {
-   "time": "19:00",
    "name": "Local net (Rochester, Fulton County)",
    "freq": "146.805",
    "access": "PL 131.8",
@@ -1193,16 +1183,6 @@
    "day": "Sat"
   },
   {
-   "time": "11:30",
-   "name": "Jay County Simplex Net",
-   "freq": "147.540",
-   "access": "",
-   "type": "Ham",
-   "county": "Jay",
-   "link": "https://sites.google.com/view/w9jca/",
-   "day": "Sat"
-  },
-  {
    "time": "20:00",
    "name": "Huntington County Amateur Radio Society Net",
    "freq": "146.685",
@@ -1234,16 +1214,6 @@
   }
  ],
  "other": [
-  {
-   "time": "19:00",
-   "name": "#meshnet",
-   "freq": "910.525",
-   "access": "MeshCore (LoRa)",
-   "type": "Ham",
-   "county": "Statewide",
-   "link": "https://mutiny19.github.io/hoop/meshnet/",
-   "when": "Sundays and Thursdays, 7:00 PM"
-  },
   {
    "time": "22:00",
    "name": "146.52 Daily Net",
@@ -1440,13 +1410,12 @@
    "access": "",
    "type": "Ham",
    "county": "Allen",
-   "link": "https://fwrc.info/2013/07/21/no-name-net/",
+   "link": "https://fwrc.info/download/allen-county-hamnews-january-2026/?wpdmdl=4805&filename=hamnewsjan2026.pdf",
    "when": "Sunday and Wednesday, 8:30 PM"
   }
  ],
  "differs": {
   "Indiana Traffic Net": "8:30 AM & 6:00 PM ET",
-  "Indiana Section CW Net (QIN)": "8:00 PM ET",
   "Tipton County Net (K9TRC)": "7:00 PM",
   "Indiana Statewide / AUXCOMM": "1st & 3rd Thursdays"
  },
