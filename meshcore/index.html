@@ -90,12 +90,6 @@ th { font: 600 .76rem/1.2 var(--body); letter-spacing: .1em; text-transform: upp
 tr:last-child td { border-bottom: 0; }
 .status { display: inline-block; font: 600 .74rem/1 var(--body); letter-spacing: .06em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
 .status.live { border-color: var(--signal); color: var(--signal); }
-.start { display: grid; gap: 14px; counter-reset: step; }
-.step { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
-.step::before { counter-increment: step; content: counter(step); font: 700 2.1rem/1 var(--display); color: var(--signal); }
-.step h3 { font-size: 1.3rem; margin-bottom: 4px; }
-.step p, .step li { font-size: .95rem; }
-.step ul { margin: 6px 0 0; padding-left: 1.1em; display: grid; gap: 4px; }
 .radio { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
 .radio div { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; display: grid; gap: 2px; }
 .radio span { font: 600 .7rem/1 var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
@@ -107,8 +101,6 @@ tr:last-child td { border-bottom: 0; }
 .hear .panel p { font-size: .93rem; color: var(--muted); }
 .owner-intro { color: var(--muted); max-width: 64ch; }
 .ok { color: var(--link); font-weight: 600; } .no { color: var(--signal); font-weight: 600; }
-.step { scroll-margin-top: 16px; }
-.step .alt { color: var(--muted); margin-top: 6px; }
 .wrap > footer { font-size: .85rem; color: var(--muted); display: grid; gap: 6px; border-top: 1px solid var(--line); padding-top: 18px; }
 
 @media (max-width: 900px) { .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -119,6 +111,11 @@ tr:last-child td { border-bottom: 0; }
   .radio { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: no-preference) { button.copy { transition: background .15s, color .15s; } }
+.guide { display: block; margin-top: 14px; padding: 18px 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.guide p { margin: 0 0 14px; max-width: 80ch; }
+.guide p:last-child { margin-bottom: 0; }
+.guide .more { color: var(--muted); margin-bottom: 10px; }
+.gbtn { display: inline-block; font-weight: 700; padding: 14px 18px; border-radius: 6px; background: var(--beacon); color: #16223C; text-decoration: none; }
 .freebox { display: block; margin-top: 32px; padding: 18px 20px; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--beacon); border-radius: 10px; scroll-margin-top: 90px; }
 .freebox h2 { font-size: 22px; font-weight: 800; margin: 0 0 6px; }
 .freebox p { margin: 0 0 10px; max-width: 80ch; }
@@ -152,30 +149,17 @@ tr:last-child td { border-bottom: 0; }
   <header>
     <span class="eyebrow">MeshCore · Indiana · Start here</span>
     <h1>Get on MeshCore in Indiana</h1>
-    <p class="lead">Indiana Mesh Alliance's docs walk a new radio to its first message. This page links there, then lists the groups near you.</p>
+    <p class="lead">Where to start, and the groups near you.</p>
     <p class="ima-note"><strong>December 2026:</strong> <a href="https://indianamesh.org" target="_blank" rel="noopener">Indiana Mesh Alliance</a> has obtained its 501(c)(3) status and will soon announce its mission and the best ways to work with it. HOOP now points to the Alliance as the authority for the settings and documentation available to Indiana mesh contributors.</p>
   </header>
 
   <section id="start" aria-labelledby="start-h">
     <h2 id="start-h">First radio to first message</h2>
-    <div class="start">
-      <div class="step"><div>
-        <h3><a href="https://docs.indianamesh.org/books/getting-started/page/join-the-mesh-in-5-steps" target="_blank" rel="noopener">Join the mesh in 5 steps</a></h3>
-        <p>Indiana Mesh Alliance's short version: a radio, the firmware, the app, the preset, and a first hello.</p>
-        <p class="note">Not sure which radio? Their <a href="https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio" target="_blank" rel="noopener">first-radio page</a> explains the choice, and the <a href="../gifts/">gift guide</a> has examples with prices.</p>
-      </div></div>
-      <div class="step"><div>
-        <h3><a href="https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time" target="_blank" rel="noopener">Set up your companion</a></h3>
-        <p>Their full walkthrough: pairing, the radio settings to match, the first advert, channels, and troubleshooting.</p>
-      </div></div>
-      <div class="step"><div>
-        <h3><a href="https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards" target="_blank" rel="noopener">Match the radio settings</a></h3>
-        <p>Their radio standards. The <a href="../#protocols">MeshCore card on the home page</a> shows the same few values at a glance.</p>
-      </div></div>
-      <div class="step"><div>
-        <h3><a href="https://docs.indianamesh.org/books/getting-started/page/setting-up-your-repeater-for-the-first-time" target="_blank" rel="noopener">Set up a repeater</a></h3>
-        <p>Their steps for a first repeater, with a <a href="https://docs.indianamesh.org/books/repeater-hosting" target="_blank" rel="noopener">hosting guide</a> for good sites.</p>
-      </div></div>
+    <div class="guide">
+      <p>Indiana Mesh Alliance has the walkthrough: a radio, the firmware, the app, the preset, and a first hello.</p>
+      <p><a class="gbtn" href="https://docs.indianamesh.org/books/getting-started/page/join-the-mesh-in-5-steps" target="_blank" rel="noopener">Join the mesh in 5 steps</a></p>
+      <p class="more">More in their docs: <a href="https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio" target="_blank" rel="noopener">choosing a radio</a>, <a href="https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time" target="_blank" rel="noopener">setting up your companion</a>, <a href="https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards" target="_blank" rel="noopener">the radio settings to match</a>, <a href="https://docs.indianamesh.org/books/getting-started/page/setting-up-your-repeater-for-the-first-time" target="_blank" rel="noopener">setting up a repeater</a>, and <a href="https://docs.indianamesh.org/books/repeater-hosting" target="_blank" rel="noopener">hosting one</a>.</p>
+      <p class="more">Here on HOOP: the <a href="../#protocols">settings at a glance</a> and a <a href="../gifts/">gift guide</a> with example gear and prices.</p>
     </div>
     <p class="note"><strong>Hear nothing?</strong> Try their <a href="https://docs.indianamesh.org/books/troubleshooting" target="_blank" rel="noopener">troubleshooting guides</a>, or ask in the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a> where the nearest repeater is.</p>
   </section>
