@@ -39,7 +39,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [All their guides](https://docs.indianamesh.org/)
 - [Radio standards](https://docs.indianamesh.org/books/network-standards/page/ima-radio-standards)
 - [Add yours](https://docs.meshcore.io/faq/#512-q-how-do-i-add-a-node-to-the-meshcore-map)
-- [its FAQ](https://docs.meshcore.io/faq/)
+- <https://docs.meshcore.io/faq/>
 - [Official docs and FAQ](https://docs.meshcore.io/)
 - [Hepburn tropo maps](https://www.dxinfocentre.com/tropo.html)
 - [The rules](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95/subpart-E)
@@ -50,9 +50,9 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Source](https://github.com/meshtastic)
 - [Source](https://github.com/markqvist/Reticulum)
 - [Indiana Ham Radio](https://indianahamradio.com/)
-- [Indiana Mesh Alliance](https://indianamesh.org)
+- <https://indianamesh.org/>
 - [MeshCore Map](https://map.meshcore.io)
-- [MeshCore NZ](https://meshed.kiwi/)
+- <https://meshed.kiwi/>
 - [Official site and docs](https://meshtastic.org)
 - [Repeater directory](https://mygmrs.com)
 - <https://open-meteo.com/>
@@ -224,4 +224,3 @@ Links the pages draw from data, such as each net's own site and each project.
 - [FCC: FRS](https://www.fcc.gov/general/family-radio-service-frs)
 - [FCC: MURS](https://www.fcc.gov/general/multi-use-radio-service-murs)
 - [FWA Mesh](https://fwamesh.net)
-- [Indiana Mesh Alliance: home page](https://indianamesh.org/)
