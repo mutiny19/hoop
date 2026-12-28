@@ -26,14 +26,13 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:hoop-nets-tipton-county-net-k9trc-1
 DTSTAMP:20261227T000000Z
-DTSTART;TZID=America/Indiana/Indianapolis:20261228T200000
-DTEND;TZID=America/Indiana/Indianapolis:20261228T203000
+DTSTART;TZID=America/Indiana/Indianapolis:20261228T190000
+DTEND;TZID=America/Indiana/Indianapolis:20261228T193000
 RRULE:FREQ=WEEKLY;BYDAY=MO
 SUMMARY:Tipton County Net (K9TRC) (443.125)
 DESCRIPTION:443.125\, PL 131.8\nTimes can change\, and the length shown is
-  a placeholder. Check with the net.\nIndiana Ham Radio lists it as: 7:00 
- PM\nhttps://www.k9trc.org/\nFrom HOOP's list: https://mutiny19.github.io/
- hoop/channels/#nets
+  a placeholder. Check with the net.\nhttps://www.k9trc.org/\nFrom HOOP's 
+ list: https://mutiny19.github.io/hoop/channels/#nets
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

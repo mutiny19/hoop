@@ -1,5 +1,5 @@
 {
- "source": "Community net card, Indianapolis metro (resources/indy-metro-net-card.pdf), October 2026. Suggest a change on GitHub.",
+ "source": "Community net card, Indianapolis metro (resources/indy-metro-net-card.pdf), December 2026. Suggest a change on GitHub.",
  "timezone": "America/Indiana/Indianapolis",
  "default_minutes": 30,
  "note": "Times are US Eastern. biweekly = every other week, counted from the anchor date. unverified = listed but not yet confirmed on air. link = the net's own public page (a club or net website, never a personal page); nets without one show an \"Add a link\" prompt.",
@@ -81,6 +81,15 @@
   },
   {
    "day": "Mon",
+   "time": "19:00",
+   "name": "Tipton County Net (K9TRC)",
+   "freq": "443.125",
+   "access": "PL 131.8",
+   "type": "Ham",
+   "site": "tipton", "link": "https://www.k9trc.org/"
+  },
+  {
+   "day": "Mon",
    "time": "19:15",
    "name": "Marion Co CERT Net",
    "freq": "443.250",
@@ -112,15 +121,6 @@
    "freq": "WIRES-X",
    "access": "C4FM",
    "type": "Digital"
-  },
-  {
-   "day": "Mon",
-   "time": "20:00",
-   "name": "Tipton County Net (K9TRC)",
-   "freq": "443.125",
-   "access": "PL 131.8",
-   "type": "Ham",
-   "site": "tipton", "link": "https://www.k9trc.org/"
   },
   {
    "day": "Mon",
@@ -281,15 +281,6 @@
   {
    "day": "Thu",
    "time": "20:00",
-   "name": "Indiana Statewide / AUXCOMM",
-   "freq": "147.210",
-   "access": "PL 88.5",
-   "type": "Ham",
-   "site": "indianapolis", "link": "https://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service"
-  },
-  {
-   "day": "Thu",
-   "time": "20:00",
    "name": "IN Statewide D-STAR",
    "freq": "REF024 B",
    "access": "D-STAR",
@@ -368,6 +359,16 @@
    "freq": "7.250 / 3.844",
    "access": "SSB",
    "type": "HF", "link": "https://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service"
+  },
+  {
+   "weeks": [1, 3],
+   "day": "Thu",
+   "time": "20:00",
+   "name": "Indiana Statewide / AUXCOMM",
+   "freq": "147.210",
+   "access": "PL 88.5",
+   "type": "Ham",
+   "site": "indianapolis", "link": "https://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service"
   }
  ],
  "biweekly": [

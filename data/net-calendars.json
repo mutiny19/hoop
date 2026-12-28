@@ -99,6 +99,18 @@
     }
    ]
   },
+  "hoop|Tipton County Net (K9TRC)|": {
+   "file": "tipton-county-net-k9trc.ics",
+   "events": [
+    {
+     "start": "2026-12-28T19:00",
+     "minutes": 30,
+     "rrule": "FREQ=WEEKLY;BYDAY=MO",
+     "title": "Tipton County Net (K9TRC) (443.125)",
+     "text": "443.125, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.k9trc.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
   "hoop|Marion Co CERT Net|": {
    "file": "marion-co-cert-net.ics",
    "events": [
@@ -144,18 +156,6 @@
      "rrule": "FREQ=WEEKLY;BYDAY=MO",
      "title": "Fusion Tech MinWis (WIRES-X)",
      "text": "WIRES-X, C4FM\nTimes can change, and the length shown is a placeholder. Check with the net.\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
-    }
-   ]
-  },
-  "hoop|Tipton County Net (K9TRC)|": {
-   "file": "tipton-county-net-k9trc.ics",
-   "events": [
-    {
-     "start": "2026-12-28T20:00",
-     "minutes": 30,
-     "rrule": "FREQ=WEEKLY;BYDAY=MO",
-     "title": "Tipton County Net (K9TRC) (443.125)",
-     "text": "443.125, PL 131.8\nTimes can change, and the length shown is a placeholder. Check with the net.\nIndiana Ham Radio lists it as: 7:00 PM\nhttps://www.k9trc.org/\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
     }
    ]
   },
@@ -351,18 +351,6 @@
     }
    ]
   },
-  "hoop|Indiana Statewide / AUXCOMM|": {
-   "file": "indiana-statewide-auxcomm.ics",
-   "events": [
-    {
-     "start": "2026-12-31T20:00",
-     "minutes": 30,
-     "rrule": "FREQ=WEEKLY;BYDAY=TH",
-     "title": "Indiana Statewide / AUXCOMM (147.210)",
-     "text": "147.210, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nIndiana Ham Radio lists it as: 1st & 3rd Thursdays\nhttps://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
-    }
-   ]
-  },
   "hoop|IN Statewide D-STAR|": {
    "file": "in-statewide-d-star.ics",
    "events": [
@@ -468,6 +456,18 @@
      "rrule": "FREQ=MONTHLY;BYDAY=1TH,3TH",
      "title": "AUXCOMM HF pre-net (7.250 / 3.844)",
      "text": "7.250 / 3.844, SSB\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
+    }
+   ]
+  },
+  "hoop|Indiana Statewide / AUXCOMM|": {
+   "file": "indiana-statewide-auxcomm.ics",
+   "events": [
+    {
+     "start": "2027-01-07T20:00",
+     "minutes": 30,
+     "rrule": "FREQ=MONTHLY;BYDAY=1TH,3TH",
+     "title": "Indiana Statewide / AUXCOMM (147.210)",
+     "text": "147.210, PL 88.5\nTimes can change, and the length shown is a placeholder. Check with the net.\nhttps://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service\nFrom HOOP's list: https://mutiny19.github.io/hoop/channels/#nets"
     }
    ]
   },
