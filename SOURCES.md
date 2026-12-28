@@ -72,6 +72,8 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
 - [choosing a radio](https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio)
 - [hosting one](https://docs.indianamesh.org/books/repeater-hosting)
+- [how to get involved](https://docs.indianamesh.org/books/about-ima/page/get-involved)
+- [its mission](https://docs.indianamesh.org/books/about-ima/page/about-the-alliance)
 - [Join the mesh in 5 steps](https://docs.indianamesh.org/books/getting-started/page/join-the-mesh-in-5-steps)
 - [setting up a repeater](https://docs.indianamesh.org/books/getting-started/page/setting-up-your-repeater-for-the-first-time)
 - [setting up your companion](https://docs.indianamesh.org/books/getting-started/page/setting-up-your-companion-for-the-first-time)
