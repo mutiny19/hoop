@@ -166,7 +166,7 @@ Links the pages draw from data, such as each net's own site and each project.
 
 - [Blue River Valley ARC / ARES](https://www.brvars.com/)
 - [OKI Mesh community meeting and net](https://docs.okimesh.org/books/oki-mesh-alliance/chapter/community-meetings)
-- [Indiana Statewide / AUXCOMM](https://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service)
+- [AUXCOMM HF pre-net](https://www.in.gov/dhs/emergency-management-and-preparedness/eoc-operations/communications-and-dispatch/radio-amateur-civil-emergency-service)
 - [IN Section ARES HF Net](https://inarrl.org/index.php/emcomm/indiana-section-ares-hf-net)
 - [Indiana Traffic Net](https://inarrl.org/index.php/traffic)
 - [Tipton County Net](https://www.k9trc.org/)
