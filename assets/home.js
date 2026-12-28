@@ -411,6 +411,14 @@
   }
   /* A link to the Channel lists page (which also carries the printable net card), shown at the top of the expanded GMRS and Ham cards. */
   var NETCARD = '<div class="net-card-box"> <div class="nc-body"> <h3>Channel lists, the net schedule, and the printable card</h3> <p>Download one channel file for CHIRP or NewChirp (repeaters, GMRS, MURS, weather, and more), and find the printable Indianapolis metro net card, all on one page.</p> <a class="btn ghost" href="channels/">Open Channels and nets</a> </div> </div>';
+  /* "Free to use", inside the MeshCore card (#free opens it). The words are the owner's; keep each source's claim as that source makes it. */
+  var FREE = '<div class="freebox" id="free"><h3>The Indiana mesh is free to use</h3>' +
+    "<p>Donations build repeaters, bring in new users, and are always optional.</p>" +
+    '<p><b>Asked to pay just to get on?</b> Be cautious if anyone charges for access to a network the community built. Not sure? <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener" aria-label="Ask here, in the Indiana Mesh Discord">Ask here</a> first.</p>' +
+    "<p><b>Where this comes from:</b></p><ul>" +
+    '<li><a href="https://indianamesh.org/" target="_blank" rel="noopener">Indiana Mesh Alliance</a> says using the network is free.</li>' +
+    '<li>MeshCore is free and open source, too. <a href="https://docs.meshcore.io/faq/" target="_blank" rel="noopener">Its FAQ</a> says anyone can "build anything they like on top of MeshCore without paying anything."</li>' +
+    '<li><a href="https://meshed.kiwi/" target="_blank" rel="noopener">MeshCore NZ</a>, the New Zealand community started by MeshCore\'s own developers, gives the same advice about anyone charging for airtime.</li></ul></div>';
   function renderAcc() {
     clips = [];
     $("acc").innerHTML = PROTOS.map(function (p) {
@@ -419,7 +427,7 @@
       var intro = p.intro ? '<div class="intro"><div><b>' + esc(p.intro[0]) + "</b><p>" + esc(p.intro[1]) + '</p></div><a class="btn" href="' + p.intro[3] + '">' + esc(p.intro[2]) + "</a></div>" : "";
       var st = p.links[0], start = '<a class="startlink" href="' + st[2] + '" target="_blank" rel="noopener"><span>Start with the official guide</span><small>' + esc(st[0]) + " · " + esc(st[1]) + ' <span aria-hidden="true">↗</span></small></a>' +
         (p.then ? '<p class="thenlink">' + p.then + "</p>" : "");
-      var body = !o ? "" : '<div class="body" id="pb-' + p.id + '">' + start + intro + card + settingsCard(p) +
+      var body = !o ? "" : '<div class="body" id="pb-' + p.id + '">' + start + intro + card + settingsCard(p) + (p.id === "meshcore" ? FREE : "") +
         '<div class="links">' + p.links.slice(1).map(function (l) {
           var ext = /^https?:/.test(l[2]);
           return '<a href="' + l[2] + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + "><span><b>" + esc(l[0]) + "</b><small>" + esc(l[1]) + "</small></span><span aria-hidden=\"true\">" + (ext ? "↗" : "→") + "</span></a>";
@@ -439,5 +447,7 @@
       catch (err) { done("Copy failed"); }
     }
   });
-  renderAcc();
+  function toFree() { if (location.hash === "#free") { open.meshcore = true; renderAcc(); $("free").scrollIntoView(); } }
+  renderAcc(); toFree();
+  window.addEventListener("hashchange", toFree);
 })();

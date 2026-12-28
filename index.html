@@ -201,10 +201,12 @@ html.dash .layerbar .lb { display: none; }
 .ethos { margin-top: 10px; }
 .ethos > summary { cursor: pointer; font-weight: 600; }
 .ethos p { margin-top: 8px; }
-.freebox { margin-top: 32px; padding: 20px 22px; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--beacon); border-radius: 10px; }
-.freebox h2 { font-size: 24px; font-weight: 800; margin-bottom: 8px; }
-.freebox p { max-width: 80ch; }
-.freebox p + p { margin-top: 10px; }
+.freebox { padding: 16px 18px; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--beacon); border-radius: 10px; scroll-margin-top: 90px; }
+@media (min-width: 861px) { .freebox { grid-column: 1 / -1; order: 1; } }   /* a row of its own under the settings and the links */
+.freebox h3 { font-size: 18px; font-weight: 800; margin: 0 0 6px; }
+.freebox p { margin: 0 0 10px; max-width: 80ch; }
+.freebox ul { margin: 0; padding-left: 20px; }
+.freebox li + li { margin-top: 6px; }
 .about { padding-block: 32px 64px; }
 .about h2 { font-size: 24px; font-weight: 800; margin-bottom: 10px; }
 .about p { color: var(--muted); max-width: 80ch; }
@@ -401,16 +403,6 @@ html.dash .layerbar .lb { display: none; }
   </div>
 </section>
 
-<section id="free" class="wrap" aria-labelledby="free-h">
-  <div class="freebox">
-    <h2 id="free-h">The Indiana mesh is free to use</h2>
-    <p>Donations build repeaters, bring in new users, and are always optional.</p>
-    <p><a href="https://indianamesh.org" target="_blank" rel="noopener">Indiana Mesh Alliance</a> says using the network is free. MeshCore is free and open source, too: <a href="https://docs.meshcore.io/faq/" target="_blank" rel="noopener">its FAQ</a> says anyone can "build anything they like on top of MeshCore without paying anything."</p>
-    <p><b>Asked to pay just to get on?</b> Be cautious if anyone charges for access to a network the community built. <a href="https://meshed.kiwi/" target="_blank" rel="noopener">MeshCore NZ</a>, the New Zealand community started by MeshCore's own developers, gives the same advice. Not sure? Ask in the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a>.</p>
-    <p>Build in the open, and this community will reward you for it.</p>
-  </div>
-</section>
-
 <section id="about" class="wrap about" aria-labelledby="about-h">
   <h2 id="about-h">About this site</h2>
   <p>HOOP is the Hoosier Off-Grid Open Playbook: plays to consider, not rules, kept open for anyone to improve.</p>
@@ -426,7 +418,7 @@ html.dash .layerbar .lb { display: none; }
 
 <script>(function(){try{if(window.matchMedia("(min-width: 861px)").matches)["reportFold","layerFold"].forEach(function(i){var d=document.getElementById(i);if(d)d.open=true;});}catch(e){}})();</script>
 <script src="assets/nets.js?v=20261227a"></script>
-<script src="assets/home.js?v=20261227a"></script>
+<script src="assets/home.js?v=20261228a"></script>
 <script src="assets/chirps.js?v=20261212b"></script>
 <script src="assets/site.js?v=20261218b"></script>
 </body>
