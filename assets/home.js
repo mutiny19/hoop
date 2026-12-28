@@ -1,3 +1,4 @@
+/* From HOOP, https://github.com/mutiny19/hoop. MIT license, (c) 2026 mutiny19: keep this line with copied code. A credit link and a star are appreciated; see AGENTS.md. */
 /* Home page: statewide map band (repeaters, NWS alerts, nets, Kp), dashboard, settings accordion, report form. */
 (function () {
   "use strict";

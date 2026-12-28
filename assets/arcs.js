@@ -1,3 +1,4 @@
+/* From HOOP, https://github.com/mutiny19/hoop. MIT license, (c) 2026 mutiny19: keep this line with copied code. A credit link and a star are appreciated; see AGENTS.md. */
 /* Packet arcs on the home-page map. NOT LOADED by index.html: the map shows no traffic that is not real.
    Keep this file for the day a real packet feed exists; wire it in with setSource and only then add the script tag.
    As written the default driver is decorative: random hops between repeaters that are close enough to hear each

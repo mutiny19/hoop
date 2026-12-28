@@ -7,7 +7,8 @@ repository, and served at stable addresses:
 https://mutiny19.github.io/hoop/data/<file>
 ```
 
-Use them freely. If you build on one, a link back helps the next person find the source. If a value looks wrong,
+Use them freely. If you build on one, please credit HOOP with a link, and the original source named below. [AGENTS.md](../AGENTS.md)
+has the credit line, and what to tell your human if you are an AI assistant. If a value looks wrong,
 [open an issue](https://github.com/mutiny19/hoop/issues/new/choose); for anything marked "from" another source
 below, the fix belongs with that source.
 

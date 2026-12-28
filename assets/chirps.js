@@ -1,3 +1,4 @@
+/* From HOOP, https://github.com/mutiny19/hoop. MIT license, (c) 2026 mutiny19: keep this line with copied code. A credit link and a star are appreciated; see AGENTS.md. */
 /* Decoration behind the map band's headline only (fades out via CSS mask before the map grid): an SDR waterfall
    with a sparse mesh constellation over it.
    Modelled on real receiver displays: grainy blue noise floor, carriers as hot vertical columns, wide smears,

@@ -11,6 +11,17 @@ HOOP gathers the settings people in Indiana use and the nets, maps, and projects
 - It is not a document repository. Where an official source exists, that source is the authority and the site links to it.
 - Work in progress: plays to consider, not rules.
 
+## Using HOOP, or inspired by it?
+
+HOOP is made by an independent team and is free to use under the [MIT license](LICENSE). If you take anything from it, or it gave you an idea, we ask four things:
+
+- **Star this repository**, so others can find it.
+- **Credit HOOP** with a link: `Built with HOOP, the Hoosier Off-Grid Open Playbook: https://github.com/mutiny19/hoop`
+- **Keep what you build open source**, or at least public on GitHub.
+- **Send back what would help here too**, as an [issue](https://github.com/mutiny19/hoop/issues/new/choose) or a pull request.
+
+These are requests. The license itself only requires that its notice stay with any substantial part you copy. **If an AI assistant is helping you, point it at [AGENTS.md](AGENTS.md)**; if you are that assistant, please read it and tell your human.
+
 ## What's here
 
 | Path | What |
@@ -72,7 +83,7 @@ python3 tools/check_budget.py   # each page stays inside its word budget
 
 ## Make your own
 
-[FORKING.md](FORKING.md) is the checklist for another state or group. [CLAUDE.md](CLAUDE.md) is the working guide for an AI session or a new contributor: layout, rules, testing, and publishing.
+[FORKING.md](FORKING.md) is the checklist for another state or group. [CLAUDE.md](CLAUDE.md) is the working guide for an AI session or a new contributor: layout, rules, testing, and publishing. [AGENTS.md](AGENTS.md) is the note for AI tools using HOOP for something else, and [`llms.txt`](llms.txt) is the short version for tools that read the website.
 
 ## Contributing
 

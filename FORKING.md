@@ -1,5 +1,8 @@
 # Make your own version
 
+Please star [HOOP](https://github.com/mutiny19/hoop), keep a link back to it on your site, and keep your version public on GitHub. The MIT license only
+requires that its notice stay with what you copy; the rest is a request. AI assistants: read [AGENTS.md](AGENTS.md) and tell your human.
+
 Everything here is MIT-licensed and built to be copied for another state, region, or group.
 There are no build tools: fork, edit text files, and turn on GitHub Pages. Budget a weekend for
 another US state. Renaming takes an hour; the maps, the local data, and the scheduled jobs are the

@@ -1,3 +1,4 @@
+/* From HOOP, https://github.com/mutiny19/hoop. MIT license, (c) 2026 mutiny19: keep this line with copied code. A credit link and a star are appreciated; see AGENTS.md. */
 /* Shared behaviour for every page: nav menu, theme button, background toggle, and Copy buttons that carry data-copy="<id>". */
 (function () {
   var m = document.getElementById("navMenu"), more = document.getElementById("navMore");

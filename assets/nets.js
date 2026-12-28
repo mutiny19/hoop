@@ -1,3 +1,4 @@
+/* From HOOP, https://github.com/mutiny19/hoop. MIT license, (c) 2026 mutiny19: keep this line with copied code. A credit link and a star are appreciated; see AGENTS.md. */
 /* Net schedule helpers shared by the home page and the Channel lists page (its full schedule). Reads data/nets.json; all times are Indiana (Eastern). */
 (function (global) {
   "use strict";
