@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:salem-net-washington-1@hoop.nets
+UID:hoop-nets-salem-net-washington-1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20261228T193000
 DTEND;TZID=America/Indiana/Indianapolis:20261228T200000

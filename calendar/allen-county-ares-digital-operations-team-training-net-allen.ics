@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:allen-county-ares-digital-operations-team-training-net-allen-1@hoop.ne
- ts
+UID:hoop-nets-allen-county-ares-digital-operations-team-training-net-allen
+ -1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20261231T203000
 DTEND;TZID=America/Indiana/Indianapolis:20261231T210000

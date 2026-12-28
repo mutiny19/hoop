@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:south-east-indiana-wet-net-dearborn-1@hoop.nets
+UID:hoop-nets-south-east-indiana-wet-net-dearborn-1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20261227T063000
 DTEND;TZID=America/Indiana/Indianapolis:20261227T070000

@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:sullivan-county-ares-net-sullivan-1@hoop.nets
+UID:hoop-nets-sullivan-county-ares-net-sullivan-1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20261228T203000
 DTEND;TZID=America/Indiana/Indianapolis:20261228T210000

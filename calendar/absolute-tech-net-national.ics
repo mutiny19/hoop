@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:absolute-tech-net-national-1@hoop.nets
+UID:hoop-nets-absolute-tech-net-national-1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20261229T200000
 DTEND;TZID=America/Indiana/Indianapolis:20261229T203000

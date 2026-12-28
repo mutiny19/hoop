@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:lake-county-arc-information-net-lake-1@hoop.nets
+UID:hoop-nets-lake-county-arc-information-net-lake-1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20261230T210000
 DTEND;TZID=America/Indiana/Indianapolis:20261230T213000

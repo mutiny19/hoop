@@ -128,7 +128,7 @@ def main():
                 if str(m.get("link", "")).startswith("http"): text.append(m["link"])
                 text += ["From " + ("Indiana Ham Radio's list" if net["src"] == "ham" else "HOOP's list") + ": " + SITE + "channels/#nets"]
             fmt = "%Y%m%dT%H%M%S"; z = ":" if local else ";TZID=%s:" % TZ
-            ics += ["BEGIN:VEVENT", "UID:%s-%d@hoop.nets" % (name, k + 1), "DTSTAMP:%sT000000Z" % SINCE.strftime("%Y%m%d"),
+            ics += ["BEGIN:VEVENT", "UID:hoop-nets-%s-%d" % (name, k + 1), "DTSTAMP:%sT000000Z" % SINCE.strftime("%Y%m%d"),
                     "DTSTART" + z + start.strftime(fmt), "DTEND" + z + (start + dt.timedelta(minutes=mins)).strftime(fmt), "RRULE:" + rrule,
                     "SUMMARY:" + esc(title), "DESCRIPTION:" + esc("\n".join(text)), "TRANSP:TRANSPARENT", "END:VEVENT"]
             rows.append({"start": start.strftime("%Y-%m-%dT%H:%M"), "minutes": mins, "rrule": rrule, "title": title, "text": "\n".join(text)})

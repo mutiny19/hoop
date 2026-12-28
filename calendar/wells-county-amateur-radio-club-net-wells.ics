@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:wells-county-amateur-radio-club-net-wells-1@hoop.nets
+UID:hoop-nets-wells-county-amateur-radio-club-net-wells-1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20270102T083000
 DTEND;TZID=America/Indiana/Indianapolis:20270102T090000

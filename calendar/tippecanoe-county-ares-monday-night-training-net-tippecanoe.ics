@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:tippecanoe-county-ares-monday-night-training-net-tippecanoe-1@hoop.net
- s
+UID:hoop-nets-tippecanoe-county-ares-monday-night-training-net-tippecanoe-
+ 1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20261228T200000
 DTEND;TZID=America/Indiana/Indianapolis:20261228T203000

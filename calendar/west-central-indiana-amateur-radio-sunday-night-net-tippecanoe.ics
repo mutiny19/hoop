@@ -24,8 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:west-central-indiana-amateur-radio-sunday-night-net-tippecanoe-1@hoop.
- nets
+UID:hoop-nets-west-central-indiana-amateur-radio-sunday-night-net-tippecan
+ oe-1
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/Indiana/Indianapolis:20270103T200000
 DTEND;TZID=America/Indiana/Indianapolis:20270103T203000
