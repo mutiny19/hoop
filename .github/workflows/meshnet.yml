@@ -27,6 +27,11 @@ on:
         type: boolean
         required: false
         default: false
+      wait:
+        description: "Started before the net is over: wait for the window to close, then write the final log"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -49,10 +54,11 @@ jobs:
         env:
           DATE: ${{ github.event.inputs.date }}
           SO_FAR: ${{ github.event.inputs.so_far }}
+          WAIT: ${{ github.event.inputs.wait }}
         run: |
           if [ "$SO_FAR" = "true" ]; then python3 tools/meshnet_log.py --so-far
           elif [ -n "$DATE" ]; then python3 tools/meshnet_log.py --date "$DATE"
-          elif [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then python3 tools/meshnet_log.py --wait
+          elif [ "$WAIT" = "true" ] || [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then python3 tools/meshnet_log.py --wait
           else python3 tools/meshnet_log.py; fi
       - name: Commit if changed
         run: |
@@ -63,5 +69,12 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add data/meshnet/log.json
           git commit -m "#meshnet check-in log"
-          git pull --rebase origin "$GITHUB_REF_NAME"
+          if ! git pull --rebase origin "$GITHUB_REF_NAME"; then
+            # The log changed while this run waited (a mid-net snapshot, say): start from the current one and read again.
+            git rebase --abort; git reset --hard "origin/$GITHUB_REF_NAME"
+            python3 tools/meshnet_log.py
+            git add data/meshnet/log.json
+            git diff --cached --quiet && { echo "Already logged"; exit 0; }
+            git commit -m "#meshnet check-in log"
+          fi
           git push
