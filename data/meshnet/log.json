@@ -5,10 +5,444 @@
   "https://corescope.chicagolandmesh.org",
   "https://map.fwamesh.net",
   "https://scope.evvmesh.org",
-  "https://analyzer.nashme.sh"
+  "https://analyzer.nashme.sh",
+  "https://corescope.nwimesh.net"
  ],
  "about": "One check-in per radio heard by community observers between 7:57 and 8:13 PM on net nights, in two windows: US Eastern time, then US Central time. Times are US Eastern; a check-in from the second window carries \"window\": \"Central\", and one its sender marked as a bot's carries \"bot\": true. \"observers\" is null where the source did not answer how many heard it. No names, callsigns or message text are stored.",
  "nets": [
+  {
+   "date": "2026-12-27",
+   "day": "Sun",
+   "start": "2026-12-27T19:57:00-05:00",
+   "end": "2026-12-27T20:30:59-05:00",
+   "logged": "2026-12-28T01:32:34Z",
+   "messages": 285,
+   "sources": [
+    "https://map.okimesh.org",
+    "https://corescope.chicagolandmesh.org",
+    "https://map.fwamesh.net",
+    "https://scope.evvmesh.org",
+    "https://analyzer.nashme.sh",
+    "https://corescope.nwimesh.net"
+   ],
+   "partial": true,
+   "checkins": [
+    {
+     "time": "19:59",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "tdeckn",
+     "months": null,
+     "hops": 2,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Seeed Studio XIAO NRF52480  W Wio",
+     "months": 4.0,
+     "hops": 1,
+     "observers": 8,
+     "regions": [
+      "AOH",
+      "FWA"
+     ],
+     "bot": true
+    },
+    {
+     "time": "20:00",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "MuzziWorks H2T",
+     "months": 1.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KCMH",
+     "place": "John Glenn Columbus International Airport",
+     "city": "Columbus",
+     "state": "OH",
+     "lat": 39.998,
+     "lon": -82.8919,
+     "device": "heltec v4",
+     "months": 2.0,
+     "hops": 1,
+     "observers": 11,
+     "regions": [
+      "CMH"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "T1000e",
+     "months": 0.7,
+     "hops": 0,
+     "observers": 7,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "Heltec T114",
+     "months": 5.0,
+     "hops": 0,
+     "observers": 44,
+     "regions": [
+      "CVG",
+      "DAY",
+      "LEX"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "WisMesh Tag",
+     "months": 4.0,
+     "hops": 0,
+     "observers": 9,
+     "regions": [
+      "AOH",
+      "FWA"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "Heltec V4",
+     "months": 12.0,
+     "hops": 0,
+     "observers": 40,
+     "regions": [
+      "CVG",
+      "DAY"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KMQJ",
+     "place": "Indianapolis Regional Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.8435,
+     "lon": -85.8971,
+     "device": "Heltec V4",
+     "months": 3.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "IND"
+     ],
+     "bot": true
+    },
+    {
+     "time": "20:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "tdeck",
+     "months": 5.0,
+     "hops": 2,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "Seed L1",
+     "months": 14.0,
+     "hops": 0,
+     "observers": 1,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "Meshnology W12",
+     "months": 5.0,
+     "hops": 2,
+     "observers": 7,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:00",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "Heltec V3",
+     "months": 2.0,
+     "hops": 1,
+     "observers": 8,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:01",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Seeed Studio XIAO NRF52480  W Wio",
+     "months": 4.0,
+     "hops": 0,
+     "observers": 9,
+     "regions": [
+      "AOH",
+      "FWA"
+     ],
+     "bot": true
+    },
+    {
+     "time": "20:01",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "HeltecV3",
+     "months": 4.0,
+     "hops": 5,
+     "observers": 8,
+     "regions": [
+      "AOH",
+      "FWA"
+     ]
+    },
+    {
+     "time": "20:02",
+     "code": "GDK",
+     "place": "Greene County/Lewis A. Jackson Regional Airport",
+     "city": "Dayton",
+     "state": "OH",
+     "lat": 39.6908,
+     "lon": -83.9926,
+     "device": "Heltec v4",
+     "months": 6.0,
+     "hops": 3,
+     "observers": 38,
+     "regions": [
+      "CVG",
+      "DAY"
+     ]
+    },
+    {
+     "time": "20:03",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "t114",
+     "months": 10.0,
+     "hops": 0,
+     "observers": 44,
+     "regions": [
+      "CVG",
+      "DAY"
+     ]
+    },
+    {
+     "time": "20:03",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "Heltec V4",
+     "months": 0.7,
+     "hops": 1,
+     "observers": 41,
+     "regions": [
+      "CVG",
+      "DAY"
+     ]
+    },
+    {
+     "time": "20:04",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Heltec V3",
+     "months": 4.0,
+     "hops": 4,
+     "observers": 10,
+     "regions": [
+      "AOH",
+      "FWA"
+     ]
+    },
+    {
+     "time": "20:05",
+     "code": "KUMP",
+     "place": "Indianapolis Metropolitan Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.9352,
+     "lon": -86.045,
+     "device": "N37E",
+     "months": 6.0,
+     "hops": 2,
+     "observers": 6,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:06",
+     "code": "KFWA",
+     "place": "Fort Wayne International Airport",
+     "city": "Fort Wayne",
+     "state": "IN",
+     "lat": 40.9789,
+     "lon": -85.1945,
+     "device": "Heltec V3 ~4 monts",
+     "months": null,
+     "hops": 5,
+     "observers": 9,
+     "regions": [
+      "AOH",
+      "FWA"
+     ]
+    },
+    {
+     "time": "20:06",
+     "code": "KCVG",
+     "place": "Cincinnati Northern Kentucky International Airport",
+     "city": "Cincinnati / Covington",
+     "state": "KY",
+     "lat": 39.0488,
+     "lon": -84.6678,
+     "device": "reprogrammed rak router v2",
+     "months": 0.2,
+     "hops": 2,
+     "observers": 39,
+     "regions": [
+      "CVG",
+      "DAY"
+     ]
+    },
+    {
+     "time": "20:09",
+     "code": "KHAO",
+     "place": "Butler Co Regional Airport - Hogan Field",
+     "city": "Hamilton",
+     "state": "OH",
+     "lat": 39.3638,
+     "lon": -84.522,
+     "device": "HV4 TFT V1 (one of many) many moons",
+     "months": null,
+     "hops": 0,
+     "observers": 39,
+     "regions": [
+      "CVG",
+      "DAY"
+     ]
+    },
+    {
+     "time": "20:10",
+     "code": "KTYQ",
+     "place": "Indianapolis Executive Airport",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 40.0307,
+     "lon": -86.2514,
+     "device": "Heltec V4",
+     "months": 1.0,
+     "hops": 2,
+     "observers": 9,
+     "regions": [
+      "IND"
+     ]
+    },
+    {
+     "time": "20:10",
+     "code": "TYS",
+     "device": "T096",
+     "months": 1.5,
+     "hops": 10,
+     "observers": 3,
+     "regions": [
+      "LEX",
+      "TRI",
+      "TYS"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "day": "Thu",
