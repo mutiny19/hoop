@@ -27,6 +27,14 @@
    ]
   },
   {
+   "id": "ima-involved",
+   "label": "Indiana Mesh Alliance docs: Get Involved",
+   "url": "https://docs.indianamesh.org/books/about-ima/page/get-involved",
+   "used_on": [
+    "meshcore/"
+   ]
+  },
+  {
    "id": "ima-home",
    "label": "Indiana Mesh Alliance: home page",
    "url": "https://indianamesh.org/",
