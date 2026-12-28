@@ -201,6 +201,12 @@ html.dash .layerbar .lb { display: none; }
 .ethos { margin-top: 10px; }
 .ethos > summary { cursor: pointer; font-weight: 600; }
 .ethos p { margin-top: 8px; }
+.freebox { margin-top: 32px; padding: 20px 22px; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--beacon); border-radius: 10px; }
+.freebox h2 { font-size: 24px; font-weight: 800; margin-bottom: 8px; }
+.freebox p { max-width: 80ch; }
+.freebox details { margin-top: 10px; }
+.freebox details p { color: var(--muted); margin-top: 10px; }
+.freebox summary { cursor: pointer; font-weight: 600; color: var(--link); padding: 8px 0; }
 .about { padding-block: 32px 64px; }
 .about h2 { font-size: 24px; font-weight: 800; margin-bottom: 10px; }
 .about p { color: var(--muted); max-width: 80ch; }
@@ -382,7 +388,7 @@ html.dash .layerbar .lb { display: none; }
 
 <section id="protocols" class="wrap settings" aria-labelledby="set-h">
   <div class="sec-head">
-    <div><h2 id="set-h">Pick a radio system</h2><p>Each card starts with the official guide, then shows what Indiana uses. Radios only hear others on the same settings, so check with your neighbors.</p></div>
+    <div><h2 id="set-h">Pick a radio system</h2><p>Each card has the official guide, then what Indiana uses. Radios only hear others on the same settings, so check with your neighbors.</p></div>
   </div>
   <div class="acc" id="acc"><ul class="accfb" data-fallback>
 <li><b>GMRS</b>: $35 license, no exam, voice. <a href="https://www.fcc.gov/general-mobile-radio-service-gmrs">FCC: GMRS and licensing</a></li>
@@ -394,6 +400,17 @@ html.dash .layerbar .lb { display: none; }
   <div class="sec-foot">
     <span>Running something else in Indiana? <a href="https://github.com/mutiny19/hoop/issues/new?template=other.yml" target="_blank" rel="noopener">Suggest a system</a></span>
     <span>Each preset is its maker's own; this page follows it. · <a href="https://github.com/mutiny19/hoop/commits/main/data/settings" target="_blank" rel="noopener">History of this page</a></span>
+  </div>
+</section>
+
+<section id="free" class="wrap" aria-labelledby="free-h">
+  <div class="freebox">
+    <h2 id="free-h">The Indiana mesh is free to use</h2>
+    <p>Donations build repeaters, bring in new users, and are always optional. Build in the open, and this community will reward you for it.</p>
+    <details><summary>Asked to pay?</summary>
+      <p><a href="https://indianamesh.org" target="_blank" rel="noopener">Indiana Mesh Alliance</a> says using the network is free. MeshCore is free and open source, too: <a href="https://docs.meshcore.io/faq/" target="_blank" rel="noopener">its FAQ</a> says anyone can "build anything they like on top of MeshCore without paying anything."</p>
+      <p>Be cautious if anyone charges for access to a network the community built. <a href="https://meshed.kiwi/" target="_blank" rel="noopener">MeshCore NZ</a>, the New Zealand community started by MeshCore's own developers, gives the same advice. Not sure? Ask in the <a href="https://discord.gg/2uwyceSF37" target="_blank" rel="noopener">Indiana Mesh Discord</a>.</p>
+    </details>
   </div>
 </section>
 

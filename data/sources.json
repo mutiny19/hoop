@@ -18,6 +18,30 @@
    }
   },
   {
+   "id": "mc-faq",
+   "label": "MeshCore FAQ",
+   "url": "https://docs.meshcore.io/faq/",
+   "used_on": [
+    "index.html"
+   ]
+  },
+  {
+   "id": "ima-home",
+   "label": "Indiana Mesh Alliance: home page",
+   "url": "https://indianamesh.org/",
+   "used_on": [
+    "index.html"
+   ]
+  },
+  {
+   "id": "mc-nz",
+   "label": "MeshCore NZ: home page",
+   "url": "https://meshed.kiwi/",
+   "used_on": [
+    "index.html"
+   ]
+  },
+  {
    "id": "mc-flasher",
    "label": "MeshCore web flasher",
    "url": "https://flasher.meshcore.io/",
