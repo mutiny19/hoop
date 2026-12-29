@@ -38,7 +38,7 @@
    "name": "MeshCore",
    "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
    "license": "MIT",
-   "updated": "2026-12-22",
+   "updated": "2026-12-29",
    "archived": false,
    "image": "assets/projects/meshcore.webp",
    "works_with": [
@@ -53,7 +53,7 @@
    "name": "firmware",
    "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
    "license": "GPL-3.0",
-   "updated": "2026-12-22",
+   "updated": "2026-12-29",
    "archived": false,
    "works_with": [
     "Meshtastic"
@@ -64,7 +64,7 @@
    "name": "meshcore-firmware",
    "description": "A MeshCore fork with deep diagnostics and field reliability: crash-survival logging, boot and low-voltage protection, and MQTT mesh-observation publishing. Companion, observer and repeater roles on Heltec, RAK, XIAO, SenseCAP and RadioCore…",
    "license": "MIT",
-   "updated": "2026-12-21",
+   "updated": "2026-12-29",
    "archived": false,
    "title": "Offband",
    "category": "Mesh firmware",
@@ -109,7 +109,7 @@
    "name": "meshcore-client",
    "description": "Offband MeshCore: an open-source client for MeshCore LoRa mesh radios. Direct and channel chat, contact and repeater management, a live node map, and on-device message translation, over Bluetooth LE, USB serial or TCP. Android, Windows…",
    "license": "MIT",
-   "updated": "2026-12-15",
+   "updated": "2026-12-29",
    "archived": false,
    "title": "Offband MeshCore",
    "category": "Mesh apps and tools",
@@ -125,7 +125,7 @@
    "name": "porchlight-openhop-plugin",
    "description": "Porchlight: an openHop plugin that leaves the porch light on in #porchlight for anyone new to MeshCore",
    "license": "GPL-3.0",
-   "updated": "2026-12-21",
+   "updated": "2026-12-28",
    "archived": false,
    "category": "Mesh apps and tools",
    "indiana": "made",
@@ -134,6 +134,23 @@
    "image": "assets/projects/porchlight.webp",
    "works_with": [
     "MeshCore"
+   ]
+  },
+  {
+   "url": "https://github.com/W9MDM/SARMesh",
+   "category": "Mesh apps and tools",
+   "indiana": "made",
+   "name": "SARMesh",
+   "description": "Search-and-rescue desktop client for Meshtastic and MeshCore - APRS bridge for CalTopo/SARTopo, accountable radio inventory with batch config on connect, firmware flashing, and team tracking on the map.",
+   "license": "GPL-3.0",
+   "updated": "2026-12-23",
+   "archived": false,
+   "added": "2026-12-27",
+   "image": "assets/projects/sarmesh.webp",
+   "works_with": [
+    "MeshCore",
+    "Meshtastic",
+    "Reticulum"
    ]
   },
   {
@@ -183,11 +200,26 @@
    "name": "chirp",
    "description": "Official git repo for the CHIRP project",
    "license": "GPL-3.0",
-   "updated": "2026-12-22",
+   "updated": "2026-12-29",
    "archived": false,
    "image": "assets/projects/chirp.webp",
    "works_with": [
     "GMRS",
+    "Ham"
+   ]
+  },
+  {
+   "url": "https://github.com/W9MDM/DigiShack",
+   "category": "Ham and GMRS tools",
+   "indiana": "made",
+   "name": "DigiShack",
+   "description": "Self-hosted amateur radio logbook with native FT8/FT4 decoding, FlexRadio and Icom rig control, automatic operating, and LoTW/QRZ/eQSL/Club Log uploads.",
+   "license": "GPL-3.0",
+   "updated": "2026-12-29",
+   "archived": false,
+   "added": "2026-12-27",
+   "image": "assets/projects/digishack.webp",
+   "works_with": [
     "Ham"
    ]
   },
@@ -208,6 +240,21 @@
    ]
   },
   {
+   "url": "https://github.com/W9MDM/Kerchunk",
+   "category": "Ham and GMRS tools",
+   "indiana": "made",
+   "name": "Kerchunk",
+   "description": "A full AllStarLink-style node in a desktop app - no radio, Pi, or VM. Native IAX2, Web Transceiver guest mode, push-to-talk. Windows / Linux / macOS.",
+   "license": null,
+   "updated": "2026-12-16",
+   "archived": false,
+   "added": "2026-12-27",
+   "image": "assets/projects/kerchunk.webp",
+   "works_with": [
+    "Ham"
+   ]
+  },
+  {
    "url": "https://github.com/Kpa-clawbot/CoreScope",
    "category": "Maps and monitoring",
    "indiana": "used",
@@ -215,7 +262,7 @@
    "name": "CoreScope",
    "description": "MeshCore mesh network analyzer — live packet visualization, VCR replay, channel decryption, node health, analytics",
    "license": "GPL-3.0",
-   "updated": "2026-12-20",
+   "updated": "2026-12-23",
    "archived": false,
    "added": "2026-11-17",
    "image": "assets/projects/corescope.webp",
@@ -231,7 +278,7 @@
    "name": "fwamesh",
    "description": "Deployment behind fwamesh.net: CoreScope live map + MQTT observer feed and landing page for the Fort Wayne, Indiana MeshCore mesh",
    "license": "MIT",
-   "updated": "2026-12-16",
+   "updated": "2026-12-26",
    "archived": false,
    "added": "2026-11-18",
    "works_with": [
@@ -239,45 +286,13 @@
    ]
   },
   {
-   "url": "https://github.com/OKI-Mesh/CoreScope",
-   "category": "Maps and monitoring",
-   "indiana": "used",
-   "name": "CoreScope",
-   "description": "MeshCore mesh network analyzer — live packet visualization, VCR replay, channel decryption, node health, analytics",
-   "license": "GPL-3.0",
-   "updated": "2026-12-18",
-   "archived": false,
-   "image": "assets/projects/corescope.webp",
-   "title": "OKI Mesh CoreScope",
-   "works_with": [
-    "MeshCore"
-   ]
-  },
-  {
-   "url": "https://github.com/W9MDM/SARMesh",
-   "category": "Mesh apps and tools",
-   "indiana": "made",
-   "name": "SARMesh",
-   "description": "Search-and-rescue desktop client for Meshtastic and MeshCore - APRS bridge for CalTopo/SARTopo, accountable radio inventory with batch config on connect, firmware flashing, and team tracking on the map.",
-   "license": "GPL-3.0",
-   "updated": "2026-12-22",
-   "archived": false,
-   "added": "2026-12-27",
-   "image": "assets/projects/sarmesh.webp",
-   "works_with": [
-    "MeshCore",
-    "Meshtastic",
-    "Reticulum"
-   ]
-  },
-  {
    "url": "https://github.com/W9MDM/HopWatch",
    "category": "Maps and monitoring",
    "indiana": "made",
    "name": "HopWatch",
-   "description": "See your whole Meshtastic mesh, not just what your own node hears.",
+   "description": "See your whole Meshtastic mesh, not just what your own node hears. Self-hosted live maps, RF coverage, node reach and mesh health from your MQTT brokers. MeshCore too. Try it with demo data, no radio needed.",
    "license": "GPL-3.0",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "archived": false,
    "added": "2026-12-27",
    "image": "assets/projects/hopwatch.webp",
@@ -293,7 +308,7 @@
    "name": "nwimesh-ha",
    "description": "NWI Mesh (Meshtastic) for Home Assistant: HopWatch network stats + live public-channel messages",
    "license": null,
-   "updated": "2026-10-26",
+   "updated": "2026-12-14",
    "archived": false,
    "added": "2026-12-27",
    "title": "NWI Mesh for Home Assistant",
@@ -302,33 +317,18 @@
    ]
   },
   {
-   "url": "https://github.com/W9MDM/DigiShack",
-   "category": "Ham and GMRS tools",
-   "indiana": "made",
-   "name": "DigiShack",
-   "description": "Self-hosted amateur radio logbook with native FT8/FT4 decoding, FlexRadio and Icom rig control, automatic operating, and LoTW/QRZ/eQSL/Club Log uploads.",
+   "url": "https://github.com/OKI-Mesh/CoreScope",
+   "category": "Maps and monitoring",
+   "indiana": "used",
+   "name": "CoreScope",
+   "description": "MeshCore mesh network analyzer — live packet visualization, VCR replay, channel decryption, node health, analytics",
    "license": "GPL-3.0",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "archived": false,
-   "added": "2026-12-27",
-   "image": "assets/projects/digishack.webp",
+   "image": "assets/projects/corescope.webp",
+   "title": "OKI Mesh CoreScope",
    "works_with": [
-    "Ham"
-   ]
-  },
-  {
-   "url": "https://github.com/W9MDM/Kerchunk",
-   "category": "Ham and GMRS tools",
-   "indiana": "made",
-   "name": "Kerchunk",
-   "description": "A full AllStarLink-style node in a desktop app - no radio, Pi, or VM. Native IAX2, Web Transceiver guest mode, push-to-talk. Windows / Linux / macOS.",
-   "license": null,
-   "updated": "2026-12-16",
-   "archived": false,
-   "added": "2026-12-27",
-   "image": "assets/projects/kerchunk.webp",
-   "works_with": [
-    "Ham"
+    "MeshCore"
    ]
   }
  ]
