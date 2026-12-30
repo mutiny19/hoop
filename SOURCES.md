@@ -11,7 +11,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 
 - <https://analyzer.nashme.sh> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
 - <https://api.meshcore.nz/api/v1/config> (read by `assets/home.js`)
-- <https://api.open-meteo.com/v1/forecast> (read by `assets/home.js`)
+- <https://api.open-meteo.com/v1/forecast> (read by `assets/home.js`, `tools/update_mesh_weather.py`)
 - <https://api.weather.gov/zones> (read by `tools/update_zones.py`)
 - <https://api.weather.gov/zones/forecast/> (read by `tools/update_zones.py`)
 - <https://api.weather.gov/alerts/active> (read by `assets/home.js`)
@@ -160,6 +160,7 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 ### Mesh dashboard
 
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
+- [Open-Meteo](https://open-meteo.com/)
 
 ## Held in the data files
 
