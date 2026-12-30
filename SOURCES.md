@@ -157,6 +157,10 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
 - [first-radio page](https://docs.indianamesh.org/books/hardware/page/choosing-your-first-radio)
 
+### Mesh dashboard
+
+- [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
+
 ## Held in the data files
 
 Links the pages draw from data, such as each net's own site and each project.
