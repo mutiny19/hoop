@@ -15,6 +15,7 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 WATCH = [
     ("meshcore-nodes.json", "generated", 3, "nodes.yml (nightly repeater inventory)"),
     ("meshnet/log.json", "nets.0.date", 6, "meshnet.yml (#meshnet check-in log, Sundays and Thursdays)"),
+    ("mesh-weather.json", "generated", 4, "nodes.yml (nightly)"),
     ("observers.json", "generated", 10, "observers.yml (weekly)"),
     ("nws-zones.json", "generated", 10, "zones.yml (weekly)"),
     ("ham-nets.json", "fetched", 10, "hamnets.yml (weekly)"),
