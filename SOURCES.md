@@ -211,6 +211,7 @@ Links the pages draw from data, such as each net's own site and each project.
 - [BIRDHOUSE.DRZ](https://makerworld.com/en/models/3635220-birdhouse-drz)
 - [Heltec Vision Master e290 Enclosure for Blackout Comms](https://www.printables.com/model/1400710-heltec-vision-master-e290-enclosure-for-blackout-c)
 - [T-Deck Encrypted Off-Grid Text & Tracker for Blackout Comms](https://www.printables.com/model/1417431-t-deck-encrypted-off-grid-text-tracker-for-blackou)
+- [U.FL/IPEX Clip for Heltec v4 LoRa](https://www.printables.com/model/1979368-uflipex-clip-for-heltec-v4-lora)
 
 ### Gift guide (`data/gifts.json`)
 
