@@ -193,6 +193,21 @@
    "added": "2026-12-08"
   },
   {
+   "url": "https://www.printables.com/model/1979368-uflipex-clip-for-heltec-v4-lora",
+   "name": "U.FL/IPEX Clip for Heltec v4 LoRa",
+   "description": "Keep your U.FL/IPEX connector from coming loose on a Heltec v4.",
+   "license": "CC-BY-ND",
+   "updated": "2026-12-26",
+   "archived": false,
+   "category": "Enclosures and 3D prints",
+   "indiana": "made",
+   "added": "2026-12-29",
+   "works_with": [
+    "MeshCore",
+    "Meshtastic"
+   ]
+  },
+  {
    "url": "https://github.com/kk7ds/chirp",
    "category": "Ham and GMRS tools",
    "indiana": "used",
