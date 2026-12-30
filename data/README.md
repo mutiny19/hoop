@@ -23,7 +23,8 @@ Do not edit these by hand; the next run overwrites them.
 |---|---|---|---|
 | `meshcore-nodes.json` | Repeaters on the map (name, position, last heard, county, date added), and per-county counts with population | The official MeshCore Map feed | Nightly |
 | `meshcore-history.json` | One line a day: how many Indiana counties have an active repeater | Derived from the file above | Nightly |
-| `observers.json` | Observers per Indiana county, counts only | Public CoreScope instances run by neighboring mesh groups | Weekly |
+| `county-neighbors.json` | Which Indiana counties share a border | Worked out from `in-counties.json` by `tools/county_neighbors.py` | By hand |
+| `observers.json` | Observers, and repeaters CoreScopes heard (`repeaters_heard`), per Indiana county, counts only | Public CoreScope instances run by neighboring mesh groups | Weekly |
 | `ham-nets.json` | Ham nets statewide, in HOOP's net format, leaving out the ones `nets.json` already has | Indiana Ham Radio's open data | Weekly |
 | `net-calendars.json` | Which file in `calendar/` belongs to which net, with each event's repeat rule. The `.ics` files keep the same address when a net's time changes | `nets.json` and `ham-nets.json` | After each push, and weekly |
 | `nws-zones.json` | Forecast-zone outlines for the map's alert layer | National Weather Service | Weekly |

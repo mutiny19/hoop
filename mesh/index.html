@@ -77,6 +77,13 @@ select { font: 16px/1.2 var(--body); padding: 11px 12px; border: 1px solid var(-
 .list span + span { white-space: nowrap; }
 .big { font: 800 1.7rem/1.1 var(--display); }
 .big small { font: 400 .88rem/1.3 var(--body); color: var(--muted); margin-left: 6px; }
+.ideas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.ideas > div { display: grid; gap: 8px; align-content: start; }
+h3 { font: 700 1rem/1.2 var(--display); margin: 0; }
+.pick { display: grid; }
+.pick button { display: grid; gap: 2px; text-align: left; font: 400 .95rem/1.35 var(--body); color: var(--fg); background: none; border: 0; border-top: 1px solid var(--line); padding: 10px 0; cursor: pointer; min-height: 44px; }
+.pick button:hover b { text-decoration: underline; }
+.pick span { color: var(--muted); font-size: .86rem; }
 .road { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
 .road:first-child { border-top: 0; }
 .road div { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -93,7 +100,7 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
 #tip { position: fixed; z-index: 20; pointer-events: none; background: var(--ink); color: #F4F2EC; font-size: .85rem; line-height: 1.35; padding: 8px 10px; border-radius: 8px; border: 1px solid #4F5A70; max-width: 240px; }
 .ax { font: 12px var(--body); fill: var(--muted); }
 .grid { stroke: var(--line); stroke-width: 1; }
-@media (max-width: 900px) { .two, .three { grid-template-columns: minmax(0, 1fr); } .tiles { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 900px) { .two, .three { grid-template-columns: minmax(0, 1fr); } .tiles, .ideas { grid-template-columns: 1fr 1fr; } }
 </style>
 </head>
 <body>
@@ -145,6 +152,16 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
     <section class="panel"><h2>Counties with an active repeater</h2><p class="big" id="t2"></p><svg id="c2" role="img"></svg></section>
     <section class="panel"><h2>#meshnet check-ins</h2><p class="big" id="t3"></p><svg id="c3" role="img"></svg></section>
   </div>
+  <section class="panel" id="ideas" aria-labelledby="idea-h" hidden>
+    <h2 id="idea-h">Placement ideas</h2>
+    <p class="note">Ideas, not assignments, worked out from the counts on this page. Each list is by county, because the data cannot pick a spot: height, terrain, and permission do that, and a signal from next door may already cover one. Tap a county to see it on the map.</p>
+    <div class="ideas">
+      <div><h3>Bring one back</h3><p class="note">On the map, but quiet for 30 days. Most people first.</p><div class="pick" id="iBack"></div></div>
+      <div><h3>New ground</h3><p class="note">No repeater on the map or heard. Most people first.</p><div class="pick" id="iNew"></div></div>
+      <div><h3>Join two areas</h3><p class="note">Sits between counties with repeaters that do not touch.</p><div class="pick" id="iLink"></div></div>
+      <div><h3>More ears</h3><p class="note">Repeaters on the air, but no <a href="../live/#obs-h">observer</a> sharing what it hears.</p><div class="pick" id="iEars"></div></div>
+    </div>
+  </section>
   <section class="panel" aria-labelledby="road-h">
     <h2 id="road-h">Along the interstates</h2>
     <div class="legend"><span>✓ Repeater heard in 30 days</span><span>~ Repeater quiet 30+ days</span><span>– No repeater heard</span></div>
@@ -155,7 +172,7 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
     <p class="note">Tap a heading to sort. "Active" means heard in the last 30 days.</p>
     <div class="tw" tabindex="0" role="region" aria-labelledby="tab-h"><table id="table"></table></div>
   </section>
-  <p class="note">Repeaters: the official MeshCore Map, nightly. Observers: public CoreScope instances, weekly. Check-ins: the <a href="../meshnet/">#meshnet log</a>, after each net. Population: Census Bureau. A repeater nobody has reported can be on the air and missing here. <a href="../">Live map, nets, and weather alerts</a></p>
+  <p class="note">Repeaters: the official MeshCore Map, nightly. Observers, and repeaters the map misses: public CoreScope instances, weekly. Check-ins: the <a href="../meshnet/">#meshnet log</a>, after each net. Population: Census Bureau. A repeater nobody has reported can be on the air and missing here. <a href="../">Live map, nets, and weather alerts</a></p>
 </main>
 <div id="tip" hidden></div>
 
@@ -175,13 +192,14 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
   function off() { $("tip").hidden = true; }
   function get(f) { return fetch("../data/" + f).then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return null; }); }
 
-  Promise.all(["meshcore-nodes.json", "meshcore-history.json", "observers.json", "in-counties.json", "county-airports.json", "meshnet/log.json"].map(get)).then(function (x) {
-    var N = x[0], H = x[1] || [], O = x[2], G = x[3], AP = x[4] || {}, L = x[5];
+  Promise.all(["meshcore-nodes.json", "meshcore-history.json", "observers.json", "in-counties.json", "county-airports.json", "meshnet/log.json", "county-neighbors.json"].map(get)).then(function (x) {
+    var N = x[0], H = x[1] || [], O = x[2], G = x[3], AP = x[4] || {}, L = x[5], NB = x[6];
     if (!N || !G) { $("fresh").textContent = "The data did not load. Try again in a moment."; return; }
-    var C = N.counties, obs = (O && O.counties) || {}, names = Object.keys(G.counties).sort(), S = N.stats, sel = "";
+    var C = N.counties, obs = (O && O.counties) || {}, rep = (O && O.repeaters_heard) || {}, names = Object.keys(G.counties).sort(), S = N.stats, sel = "";
     var nets = ((L && L.nets) || []).slice().reverse(), last = nets[nets.length - 1];
     function per(c) { return C[c][1] ? Math.round(C[c][2] / C[c][1]) : null; }
-    function facts(c) { return "<b>" + esc(c) + " County</b><br>" + C[c][1] + " active of " + C[c][0] + " repeaters<br>" + (O ? (obs[c] || 0) + " observers<br>" : "") + (per(c) ? num(per(c)) + " people per active repeater" : "No active repeater, " + num(C[c][2]) + " people"); }
+    function on(c) { return C[c][1] > 0 || rep[c] > 0; }   // on the air: the official map or a CoreScope heard one in 30 days
+    function facts(c) { return "<b>" + esc(c) + " County</b><br>" + C[c][1] + " active of " + C[c][0] + " repeaters on the map<br>" + (rep[c] ? rep[c] + " heard by CoreScopes<br>" : "") + (O ? (obs[c] || 0) + " observers<br>" : "") + (per(c) ? num(per(c)) + " people per active repeater" : (on(c) ? "" : "No active repeater, ") + num(C[c][2]) + " people"); }
     $("fresh").textContent = "Repeaters updated " + day(N.generated) + ".";
 
     /* change over about a month, only when the history reaches back that far */
@@ -189,7 +207,7 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
     function delta(now, k) { if (!old) return ""; var d = now - old[k]; return (d > 0 ? "+" + d : d < 0 ? "−" + -d : "No change") + " since " + day(old.date); }
 
     $("tiles").innerHTML = [
-      ["Indiana repeaters heard, 30 days", S.in_repeaters_30d, "of " + S.in_repeaters + " on the map"],
+      ["Indiana repeaters heard, 30 days", S.in_repeaters_30d, "of " + S.in_repeaters + " on the MeshCore Map"],
       ["Counties with an active repeater", S.in_counties_with_active, "of 92"],
       ["Neighbor-state repeaters, 30 days", num(S.neighbor_repeaters_30d), "near Indiana, on the same map"],
       ["Observers, 30 days", O ? O.total : "…", O ? "in " + Object.keys(obs).length + " counties" : "not available"],
@@ -200,7 +218,8 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
     var MEAS = {
       active: { label: "Active repeaters", v: function (c) { return C[c][1]; }, bins: [[1, "1"], [2, "2 to 3"], [4, "4 to 7"], [8, "8 to 15"], [16, "16 or more"]], none: "None in 30 days" },
       per: { label: "People per active repeater", v: function (c) { return per(c) || 0; }, bins: [[1, "Under 10,000"], [1e4, "10,000 to 25,000"], [25e3, "25,000 to 50,000"], [5e4, "50,000 to 100,000"], [1e5, "100,000 or more"]], none: "No active repeater" },
-      obs: { label: "Observers", v: function (c) { return obs[c] || 0; }, bins: [[1, "1"], [2, "2"], [3, "3 to 4"], [5, "5 or more"]], none: "None" }
+      obs: { label: "Observers", v: function (c) { return obs[c] || 0; }, bins: [[1, "1"], [2, "2"], [3, "3 to 4"], [5, "5 or more"]], none: "None" },
+      gap: { label: "Placement ideas", v: function (c) { return on(c) ? 0 : C[c][2]; }, bins: [[1, "Under 15,000 people"], [15e3, "15,000 to 30,000"], [3e4, "30,000 to 50,000"], [5e4, "50,000 to 100,000"], [1e5, "100,000 or more"]], none: "Repeater heard in 30 days" }
     }, cur = "active";
     var svg = $("map"), K = Math.cos(39.8 * Math.PI / 180), X0 = -88.12, Y1 = 41.78, Z = 128, P = {};
     svg.setAttribute("viewBox", "0 0 " + Math.round((-84.76 - X0) * K * Z) + " " + Math.round((Y1 - 37.75) * Z));
@@ -210,10 +229,28 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
       p.addEventListener("pointermove", function (ev) { tip(ev, facts(c)); }); p.addEventListener("pointerleave", off);
       p.addEventListener("click", function () { choose(c); });
     });
+    /* ---- placement ideas: counties where neither source heard a repeater, and which of them sit between separate areas ---- */
+    var group = {}, links = {}, gaps = names.filter(function (c) { return !on(c); }).sort(function (a, b) { return C[b][2] - C[a][2]; });
+    if (NB && O && O.repeaters_heard) {
+      names.filter(on).forEach(function (c) { if (group[c]) return; var q = [c]; while (q.length) { var z = q.pop(); if (group[z]) continue; group[z] = c; NB[z].forEach(function (d) { if (on(d) && !group[d]) q.push(d); }); } });
+      gaps.forEach(function (c) { var g = {}; NB[c].forEach(function (d) { if (group[d]) (g[group[d]] = g[group[d]] || []).push(d); }); if (Object.keys(g).length > 1) links[c] = Object.keys(g).map(function (k) { return g[k][0]; }); });
+      var one = function (id, list, say) { $(id).innerHTML = list.length ? list.slice(0, 6).map(function (c) { return '<button type="button" data-c="' + esc(c) + '"><b>' + esc(c) + "</b><span>" + say(c) + "</span></button>"; }).join("") : '<p class="note">None right now.</p>'; };
+      var ppl = function (c) { return num(C[c][2]) + " people"; };
+      one("iBack", gaps.filter(function (c) { return C[c][0]; }), function (c) { return ppl(c) + ", " + C[c][0] + " quiet"; });
+      one("iNew", gaps.filter(function (c) { return !C[c][0]; }), ppl);
+      one("iLink", gaps.filter(function (c) { return links[c]; }), function (c) { return "between " + esc(links[c].join(" and ")); });
+      one("iEars", names.filter(function (c) { return on(c) && !obs[c]; }).sort(function (a, b) { return Math.max(rep[b] || 0, C[b][1]) - Math.max(rep[a] || 0, C[a][1]) || C[b][2] - C[a][2]; }), function (c) { var n = Math.max(rep[c] || 0, C[c][1]); return n + " repeater" + (n === 1 ? "" : "s") + ", no observer"; });
+      $("ideas").hidden = false;
+      $("ideas").addEventListener("click", function (ev) { var b = ev.target.closest("button[data-c]"); if (b) { cur = "gap"; paint(); choose(b.dataset.c); $("map-h").scrollIntoView({ block: "start" }); } });
+    } else delete MEAS.gap;
+    var dots = el("g", { "pointer-events": "none" }, svg);
+    Object.keys(links).forEach(function (c) { var b = P[c].getBBox(); el("circle", { cx: b.x + b.width / 2, cy: b.y + b.height / 2, r: 7, fill: "var(--beacon)", stroke: "#16223C", "stroke-width": 2 }, dots); });
+
     function paint() {
       var m = MEAS[cur];
       names.forEach(function (c) { var v = m.v(c), b = 0; m.bins.forEach(function (x, i) { if (v >= x[0]) b = i + 1; }); P[c].style.fill = v ? "var(--s" + b + ")" : "var(--none)"; });
-      $("legend").innerHTML = '<span><i style="background:var(--none)"></i>' + m.none + "</span>" + m.bins.map(function (b, i) { return '<span><i style="background:var(--s' + (i + 1) + ')"></i>' + b[1] + "</span>"; }).join("");
+      $("legend").innerHTML = '<span><i style="background:var(--none)"></i>' + m.none + "</span>" + m.bins.map(function (b, i) { return '<span><i style="background:var(--s' + (i + 1) + ')"></i>' + b[1] + "</span>"; }).join("") + (cur === "gap" ? '<span><i style="background:var(--beacon);border-radius:50%;border-color:#16223C"></i>Between areas that do not touch</span>' : "");
+      dots.style.display = cur === "gap" ? "" : "none";
       $("measure").innerHTML = Object.keys(MEAS).map(function (k) { return '<button type="button" data-m="' + k + '" aria-pressed="' + (k === cur) + '">' + MEAS[k].label + "</button>"; }).join("");
     }
     $("measure").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) { cur = b.dataset.m; paint(); } });
@@ -225,9 +262,9 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
       if (P[sel]) P[sel].classList.remove("on"); sel = c; $("pick").value = c;
       try { localStorage.setItem("hoop-county", c); } catch (e) {}
       if (!C[c]) { $("facts").innerHTML = ""; $("airport").textContent = ""; return; }
-      P[c].classList.add("on"); svg.appendChild(P[c]);
-      $("facts").innerHTML = [[C[c][1], "active repeaters, of " + C[c][0] + " on the map"], [O ? obs[c] || 0 : "…", "observers sharing what they hear"], [per(c) ? num(per(c)) : "None", per(c) ? "people per active repeater" : "active repeater heard"], [num(C[c][2]), "people"]].map(function (f) { return "<div><b>" + f[0] + "</b><span>" + f[1] + "</span></div>"; }).join("");
-      var a = AP[c]; $("airport").textContent = a ? "For a #meshnet check-in, " + a[0] + " (" + a[1] + ") is the public airfield closest to the middle of the county. Yours may differ." : "";
+      P[c].classList.add("on"); svg.insertBefore(P[c], dots);
+      $("facts").innerHTML = [[C[c][1], "active repeaters, of " + C[c][0] + " on the map"], [O ? obs[c] || 0 : "…", "observers sharing what they hear"], [per(c) ? num(per(c)) : "None", per(c) ? "people per active repeater" : "active repeater on the map"], [num(C[c][2]), "people"]].map(function (f) { return "<div><b>" + f[0] + "</b><span>" + f[1] + "</span></div>"; }).join("");
+      var a = AP[c]; $("airport").textContent = (rep[c] ? "CoreScopes heard " + rep[c] + " repeater" + (rep[c] === 1 ? "" : "s") + " here in 30 days. " : "") + (a ? "For a #meshnet check-in, " + a[0] + " (" + a[1] + ") is the public airfield closest to the middle of the county. Yours may differ." : "");
     }
     $("pick").addEventListener("change", function () { choose($("pick").value); });
     var saved = ""; try { saved = localStorage.getItem("hoop-county") || ""; } catch (e) {}
@@ -276,7 +313,7 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
     }
 
     $("roads").innerHTML = ROADS.map(function (r) {
-      return '<div class="road"><b>' + r[0] + "</b><div>" + r[1].map(function (c) { var v = C[c], k = v[1] ? ["ok", "✓"] : v[0] ? ["quiet", "~"] : ["none", "–"]; return '<span class="' + k[0] + '">' + k[1] + " " + esc(c) + "</span>"; }).join("") + "</div></div>";
+      return '<div class="road"><b>' + r[0] + "</b><div>" + r[1].map(function (c) { var v = C[c], k = on(c) ? ["ok", "✓"] : v[0] ? ["quiet", "~"] : ["none", "–"]; return '<span class="' + k[0] + '">' + k[1] + " " + esc(c) + "</span>"; }).join("") + "</div></div>";
     }).join("");
 
     /* ---- table ---- */
