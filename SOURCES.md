@@ -9,14 +9,14 @@ HOOP is a signpost, not an authority: each of these is the authority for what it
 
 Feeds fetched by the scheduled jobs or by a visitor's browser. The README says how often each refreshes.
 
-- <https://analyzer.nashme.sh> (read by `tools/meshnet_log.py`)
+- <https://analyzer.nashme.sh> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
 - <https://api.meshcore.nz/api/v1/config> (read by `assets/home.js`)
 - <https://api.open-meteo.com/v1/forecast> (read by `assets/home.js`)
 - <https://api.weather.gov/zones> (read by `tools/update_zones.py`)
 - <https://api.weather.gov/zones/forecast/> (read by `tools/update_zones.py`)
 - <https://api.weather.gov/alerts/active> (read by `assets/home.js`)
 - <https://corescope.chicagolandmesh.org> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
-- <https://corescope.nwimesh.net> (read by `tools/meshnet_log.py`)
+- <https://corescope.nwimesh.net> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
 - <https://indianahamradio.com/data/nets.json> (read by `tools/update_ham_nets.py`)
 - <https://indianahamradio.com/nets/schedule/> (read by `tools/update_ham_nets.py`)
 - <https://map.fwamesh.net> (read by `tools/meshnet_log.py`, `tools/update_observers.py`)
