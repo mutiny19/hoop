@@ -160,7 +160,6 @@ Feeds fetched by the scheduled jobs or by a visitor's browser. The README says h
 ### Mesh dashboard
 
 - [Indiana Mesh Discord](https://discord.gg/2uwyceSF37)
-- [Open-Meteo](https://open-meteo.com/)
 
 ## Held in the data files
 
