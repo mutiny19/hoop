@@ -10,7 +10,7 @@
     "index.html"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "7625e166804d53939a81",
     "words": 44,
@@ -24,7 +24,14 @@
    "used_on": [
     "index.html",
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-30",
+   "fp": {
+    "hash": "c2a423a9f9cb0a177360",
+    "words": 6881,
+    "sim": "b8326d7fcf458d9a"
+   }
   },
   {
    "id": "ima-involved",
@@ -32,7 +39,14 @@
    "url": "https://docs.indianamesh.org/books/about-ima/page/get-involved",
    "used_on": [
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-30",
+   "fp": {
+    "hash": "d84a670e1c0dcf1ee28b",
+    "words": 428,
+    "sim": "a0002563cd4cc69e"
+   }
   },
   {
    "id": "ima-home",
@@ -41,7 +55,14 @@
    "used_on": [
     "index.html",
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-30",
+   "fp": {
+    "hash": "932fc0b4276c9f466646",
+    "words": 593,
+    "sim": "20052d3fafe4d8de"
+   }
   },
   {
    "id": "mc-nz",
@@ -50,7 +71,14 @@
    "used_on": [
     "index.html",
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-30",
+   "fp": {
+    "hash": "c22fa4acb1f808c9a70b",
+    "words": 1661,
+    "sim": "b957657ddfc5999a"
+   }
   },
   {
    "id": "mc-flasher",
@@ -60,12 +88,13 @@
     "index.html"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
-    "hash": "023c7121cad15dd79989",
-    "words": 93,
-    "sim": "ac9e4fbf47400999"
-   }
+    "hash": "e444bdd023e6fbe2b2d6",
+    "words": 117,
+    "sim": "ac1e473f47428b18"
+   },
+   "changed": "2026-12-30"
   },
   {
    "id": "g-ci",
@@ -75,7 +104,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "8df308964fc7bb1c4c62",
     "words": 457,
@@ -90,7 +119,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "46eb61e4071072523803",
     "words": 379,
@@ -106,13 +135,13 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
-    "hash": "81697c70d3a0e50c5506",
-    "words": 432,
-    "sim": "bb152571d740885e"
+    "hash": "775502567e99adf2dc43",
+    "words": 466,
+    "sim": "b1152d71d740885e"
    },
-   "changed": "2026-12-10"
+   "changed": "2026-12-30"
   },
   {
    "id": "g-mich",
@@ -122,7 +151,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "9e774f8508b62bb762f1",
     "words": 386,
@@ -137,7 +166,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "6aab61bc3e8c02f9a949",
     "words": 116,
@@ -152,7 +181,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "1fb0a6b6a84a67d55568",
     "words": 259,
@@ -168,7 +197,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "2d4c4e4f224705e6dc77",
     "words": 51,
@@ -183,7 +212,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "fe2f63c98305e3edfb99",
     "words": 142,
@@ -198,7 +227,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "d4a1dc195f3c50659dca",
     "words": 222,
@@ -246,7 +275,7 @@
     "channels/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "67dc7b6c7561cbcf288c",
     "words": 2228,
@@ -262,7 +291,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "606188e85cf80920cc92",
     "words": 387,
@@ -276,7 +305,14 @@
    "url": "https://nwimesh.net",
    "used_on": [
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-30",
+   "fp": {
+    "hash": "3ee6d9eefcfc0a15b84b",
+    "words": 433,
+    "sim": "e114853b9525c5d9"
+   }
   },
   {
    "id": "g-fwa",
@@ -286,7 +322,7 @@
     "live/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "8f93c66e5844fe5b4c0d",
     "words": 1055,
@@ -302,13 +338,13 @@
     "live/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
-    "hash": "e19485f89629bbef466a",
+    "hash": "b502ea7a7f88accba310",
     "words": 226,
-    "sim": "9616013b050480de"
+    "sim": "9716093b010480de"
    },
-   "changed": "2026-12-23"
+   "changed": "2026-12-30"
   },
   {
    "id": "g-ima",
@@ -318,7 +354,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "932fc0b4276c9f466646",
     "words": 593,
@@ -334,7 +370,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "4127c92a6e7ef06b3dbd",
     "words": 179,
@@ -350,7 +386,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "cbf4702c375e86925253",
     "words": 906,
@@ -366,7 +402,7 @@
     "meshcore/"
    ],
    "fails": 0,
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "fp": {
     "hash": "62e4f51947a43cddfdd0",
     "words": 96,
@@ -380,8 +416,15 @@
    "used_on": [
     "index.html",
     "meshcore/"
-   ]
+   ],
+   "fails": 0,
+   "checked": "2026-12-30",
+   "fp": {
+    "hash": "1b9051fea6c7227426ad",
+    "words": 192,
+    "sim": "a880295dd95d91de"
+   }
   }
  ],
- "checked": "2026-12-23"
+ "checked": "2026-12-30"
 }
