@@ -70,6 +70,7 @@ select { font: 16px/1.2 var(--body); padding: 11px 12px; border: 1px solid var(-
 .facts span { font-size: .85rem; color: var(--muted); }
 .list { display: grid; }
 .list div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); font-size: .95rem; }
+.list.scroll { max-height: 300px; overflow-y: auto; border: 1px solid var(--line); border-radius: 10px; padding: 0 12px; }
 .list div:first-child { border-top: 0; }
 .list span:first-child { overflow-wrap: anywhere; }
 .list small, .list span + span { color: var(--muted); }
@@ -134,9 +135,9 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
       <select id="pick"><option value="">Choose a county</option></select>
       <div class="facts" id="facts"></div>
       <p class="note" id="airport"></p>
-      <h2>Newest repeaters</h2>
-      <div class="list" id="newest"></div>
-      <p class="note">Most recently added to the MeshCore Map and heard in the last 30 days.</p>
+      <h2 id="new-h">New repeaters, last two weeks</h2>
+      <p class="note" id="newN"></p>
+      <div class="list scroll" id="newest" tabindex="0" role="region" aria-labelledby="new-h"></div>
     </section>
   </div>
   <div class="three">
@@ -232,8 +233,12 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
     var saved = ""; try { saved = localStorage.getItem("hoop-county") || ""; } catch (e) {}
     if (C[saved]) choose(saved);
 
-    $("newest").innerHTML = N.repeaters.filter(function (r) { return r.in && r.added && Date.now() - Date.parse(r.seen) < 30 * 864e5; }).sort(function (a, b) { return a.added < b.added ? 1 : a.added > b.added ? -1 : 0; }).slice(0, 6).map(function (r) {
-      return "<div><span>" + esc(r.name || "(no name)") + (r.county ? " <small>" + esc(r.county) + " Co</small>" : "") + "</span><span>added " + day(r.added) + "</span></div>";
+    var since = new Date(Date.parse(N.generated.slice(0, 10)) - 14 * 864e5).toISOString().slice(0, 10), fresh = N.repeaters.filter(function (r) { return r.in && r.added && r.added >= since && Date.parse(N.generated) - Date.parse(r.seen) < 30 * 864e5; }).sort(function (a, b) { return a.added < b.added ? 1 : a.added > b.added ? -1 : 0; });
+    /* owners put callsigns, and sometimes "home", in repeater names; this list leaves both out */
+    function plain(s) { return String(s || "").replace(/(^|[^A-Z0-9])[AKNW][A-Z]?\d[A-Z]{1,3}(?![A-Z0-9])/gi, "$1[callsign]").replace(/\s*\(?\bhome\b\)?/gi, "").trim() || "(no name)"; }
+    $("newN").textContent = fresh.length + " added to the MeshCore Map since " + day(since) + " and heard in the last 30 days. Callsigns in names are left out.";
+    $("newest").innerHTML = fresh.map(function (r) {
+      return "<div><span>" + esc(plain(r.name)) + (r.county ? " <small>" + esc(r.county) + " Co</small>" : "") + "</span><span>added " + day(r.added) + "</span></div>";
     }).join("");
 
     /* ---- trends: one series each, so no legend; the scale starts at zero for bars and is labelled for lines ---- */
