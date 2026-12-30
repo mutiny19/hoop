@@ -30,6 +30,7 @@ BUDGETS = {
     "channels/index.html": 660,
     "projects/index.html": 416,
     "gifts/index.html": 206,
+    "mesh/index.html": 330,
     "dash/index.html": 20,   # only a link: the page sends people on to the dashboard view
     "emergency/index.html": 145,   # retired: a pointer to the archive
     "advanced/index.html": 145,   # retired: a pointer to the archive
