@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <script src="../assets/theme.js?v=20261111t"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Indiana's MeshCore mesh in numbers: repeaters heard, counties, observers, #meshnet check-ins, and a county-by-county table, from public data refreshed nightly.">
-<title>Indiana Mesh Dashboard | HOOP</title>
+<meta name="description" content="Planning figures for Indiana's MeshCore mesh: which repeaters link up, the shortest gaps between networks, how long working links are, and which repeaters hold others on. Only findings that pass a test are shown.">
+<title>Indiana Mesh Planning | HOOP</title>
 <link rel="icon" href="../assets/favicon.svg?v=20261111t" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOOP · Hoosier Off-Grid Open Playbook">
-<meta property="og:title" content="Indiana mesh dashboard">
-<meta property="og:description" content="Indiana's MeshCore mesh in numbers: repeaters heard, counties, observers, #meshnet check-ins, and a county-by-county table, from public data refreshed nightly.">
+<meta property="og:title" content="Indiana mesh planning">
+<meta property="og:description" content="Planning figures for Indiana's MeshCore mesh: which repeaters link up, the shortest gaps between networks, how long working links are, and which repeaters hold others on. Only findings that pass a test are shown.">
 <meta property="og:url" content="https://mutiny19.github.io/hoop/mesh/">
 <meta property="og:image" content="https://mutiny19.github.io/hoop/assets/social.png?v=2">
 <meta property="og:image:width" content="1200">
@@ -22,8 +22,8 @@
 <meta name="geo.placename" content="Indiana">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:alt" content="HOOP: Hoosier Off-Grid Open Playbook">
-<meta name="twitter:title" content="Indiana mesh dashboard">
-<meta name="twitter:description" content="Indiana's MeshCore mesh in numbers: repeaters heard, counties, observers, #meshnet check-ins, and a county-by-county table, from public data refreshed nightly.">
+<meta name="twitter:title" content="Indiana mesh planning">
+<meta name="twitter:description" content="Planning figures for Indiana's MeshCore mesh: which repeaters link up, the shortest gaps between networks, how long working links are, and which repeaters hold others on. Only findings that pass a test are shown.">
 <meta name="twitter:image" content="https://mutiny19.github.io/hoop/assets/social.png?v=2">
 <meta name="twitter:image:alt" content="HOOP: Hoosier Off-Grid Open Playbook">
 <link rel="manifest" href="../manifest.webmanifest">
@@ -32,9 +32,9 @@
 <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css?v=20261227a">
 <style>
-/* Mesh dashboard: the county figures and trends that left the home page in December 2026, on one page. Everything is read from data/ when the page opens. */
-:root { --s1: #DCE6F5; --s2: #A9C2E8; --s3: #6F97D6; --s4: #3F6CB8; --s5: #23478F; --none: #ECEAE3; --mark: #3F6CB8; }
-:root[data-theme="dark"] { --s1: #223456; --s2: #2F4F86; --s3: #4673B8; --s4: #74A0DE; --s5: #B4D0F6; --none: #1B2436; --mark: #74A0DE; }
+/* Mesh planning: findings from data/mesh-plan.json (tools/mesh_plan.py), which writes one only when it passes its test. */
+:root { --s1: #DCE6F5; --s2: #A9C2E8; --s3: #6F97D6; --s4: #3F6CB8; --s5: #23478F; --none: #ECEAE3; --mark: #3F6CB8; --n0: #257de0; --n1: #f47230; --n2: #00b894; --n3: #f2a600; --n4: #ee7fac; --n5: #008a17; --n6: #6a4ce2; --n7: #ec4647; }
+:root[data-theme="dark"] { --s1: #223456; --s2: #2F4F86; --s3: #4673B8; --s4: #74A0DE; --s5: #B4D0F6; --none: #1B2436; --mark: #74A0DE; --n0: #338ced; --n1: #e76624; --n2: #00a888; --n3: #d28e05; --n4: #e24d8b; --n5: #0aac23; --n6: #9887ef; --n7: #eb6263; }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 32px 24px 48px; display: grid; gap: 20px; }
 .wrap > * { min-width: 0; }
 h1, h2 { font-family: var(--display); margin: 0; line-height: 1.1; text-wrap: balance; }
@@ -103,6 +103,13 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
 .ax { font: 12px var(--body); fill: var(--muted); }
 .grid { stroke: var(--line); stroke-width: 1; }
 @media (max-width: 900px) { .two, .three { grid-template-columns: minmax(0, 1fr); } .tiles, .ideas { grid-template-columns: 1fr 1fr; } }
+.big { font-size: 2rem; } .say { font-size: 1.02rem; max-width: 62ch; }
+.num { font: 700 15px var(--body); fill: #16223C; stroke: #fff; stroke-width: 3.5px; paint-order: stroke; }
+.key { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font: 700 13px/1 var(--body); color: #16223C; border: 2px solid var(--fg); margin-right: 8px; flex: none; }
+:root[data-theme="dark"] .key { color: #0D1320; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 14px; padding: 11px 0; border-top: 1px solid var(--line); }
+.row:first-child { border-top: 0; } .row b { display: flex; align-items: center; flex-wrap: wrap; } .row small { color: var(--muted); grid-column: 1 / -1; font-size: .88rem; } .row > span { font: 700 1.1rem var(--display); white-space: nowrap; }
+details summary { cursor: pointer; font-weight: 700; padding: 6px 0; } details li { margin: 6px 0; }
 </style>
 </head>
 <body>
@@ -127,15 +134,15 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
 
 <main class="wrap" id="main">
   <div>
-    <h1>Indiana mesh dashboard</h1>
-    <p class="lead">Who is on, where, and how it is changing. MeshCore only, from public data. <span id="fresh"></span></p>
+    <h1>Indiana mesh planning</h1>
+    <p class="lead">Where the mesh is joined, where it is not, and what holds it together. A finding is shown only after it passes a test. MeshCore only. <span id="fresh"></span></p>
   </div>
-  <div class="tiles" id="tiles"></div>
   <div class="two">
     <section class="panel" aria-labelledby="map-h">
-      <h2 id="map-h">By county</h2>
+      <h2 id="map-h"></h2>
+      <p class="say" id="mapSay"></p>
       <div class="seg" id="measure" role="group" aria-label="Color the map by"></div>
-      <svg id="map" role="img" aria-label="Map of Indiana counties. The same numbers are in the table below."></svg>
+      <svg id="map" role="img" aria-label="Map of Indiana counties. The same facts are in the table below."></svg>
       <div class="legend" id="legend"></div>
     </section>
     <section class="panel" aria-labelledby="cty-h">
@@ -143,46 +150,40 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
       <label class="note" for="pick">Pick one here or on the map. Your choice stays on this device.</label>
       <select id="pick"><option value="">Choose a county</option></select>
       <div class="facts" id="facts"></div>
-      <p class="note" id="airport"></p>
-      <h2 id="new-h">New repeaters, last two weeks</h2>
-      <p class="note" id="newN"></p>
-      <div class="list scroll" id="newest" tabindex="0" role="region" aria-labelledby="new-h"></div>
+      <p class="note" id="near"></p>
+      <h2>The networks</h2>
+      <div id="nets"></div>
+      <p class="note" id="alone"></p>
     </section>
   </div>
-  <div class="three">
-    <section class="panel"><h2>Repeaters heard</h2><p class="big" id="t1"></p><svg id="c1" role="img"></svg></section>
-    <section class="panel"><h2>Counties with an active repeater</h2><p class="big" id="t2"></p><svg id="c2" role="img"></svg></section>
-    <section class="panel"><h2>#meshnet check-ins</h2><p class="big" id="t3"></p><svg id="c3" role="img"></svg></section>
+  <div class="two">
+    <section class="panel" id="gapP" hidden><h2>Shortest gaps between networks</h2><p class="say" id="gapSay"></p><div id="gaps"></div><p class="note">Straight-line miles between the closest repeaters. Hills, height, and trees decide whether a link works, so check the path before choosing a site.</p></section>
+    <section class="panel" id="lenP" hidden><h2>How long working links are</h2><p class="say" id="lenSay"></p><svg id="len" role="img"></svg><p class="note" id="lenNote"></p></section>
   </div>
-  <section class="panel" id="wx" aria-labelledby="wx-h" hidden>
-    <h2 id="wx-h">Do repeaters drop with the weather?</h2>
-    <p class="note" id="wxNote"></p>
-    <div class="seg" id="wxPick" role="group" aria-label="Weather to compare"></div>
-    <p class="cap" id="wxA"></p><svg id="wx1" role="img"></svg>
-    <p class="cap" id="wxB"></p><svg id="wx2" role="img"></svg>
-    <p class="note">Heard means the repeater's own advert reached the MeshCore Map that day. One that is on the air but quiet counts as not heard, so read the shape, not the total. Weather: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, the average of north, central, and south Indiana.</p>
-  </section>
-  <section class="panel" id="ideas" aria-labelledby="idea-h" hidden>
-    <h2 id="idea-h">Placement ideas</h2>
-    <p class="note">Ideas, not assignments, worked out from the counts on this page. Each list is by county, because the data cannot pick a spot: height, terrain, and permission do that, and a signal from next door may already cover one. Tap a county to see it on the map.</p>
-    <div class="ideas">
-      <div><h3>Bring one back</h3><p class="note">On the map, but quiet for 30 days. Most people first.</p><div class="pick" id="iBack"></div></div>
-      <div><h3>New ground</h3><p class="note">No repeater on the map or heard. Most people first.</p><div class="pick" id="iNew"></div></div>
-      <div><h3>Join two areas</h3><p class="note">Sits between counties with repeaters that do not touch.</p><div class="pick" id="iLink"></div></div>
-      <div><h3>More ears</h3><p class="note">Repeaters on the air, but no <a href="../live/#obs-h">observer</a> sharing what it hears.</p><div class="pick" id="iEars"></div></div>
-    </div>
-  </section>
-  <section class="panel" aria-labelledby="road-h">
-    <h2 id="road-h">Along the interstates</h2>
-    <div class="legend"><span>✓ Repeater heard in 30 days</span><span>~ Repeater quiet 30+ days</span><span>– No repeater heard</span></div>
-    <div id="roads"></div>
-  </section>
+  <div class="two">
+    <section class="panel" id="critP" hidden><h2>One repeater holding others on</h2><p class="say">If one of these goes silent, the repeaters behind it lose the rest of their network. A second path would fix that.</p><div id="crit"></div><p class="note">From links logged so far. One nobody has logged could already be a second path. Shown only where 8 or more observers listen.</p></section>
+    <section class="panel" id="relP" hidden><h2>How often repeaters drop</h2><p class="big" id="relBig"></p><p class="say" id="relSay"></p><p class="note" id="relNote"></p></section>
+  </div>
+  <div class="two">
+    <section class="panel"><h2 id="q-h">Gone quiet</h2><p class="note">On the air for two weeks or more, then not heard for 3 to 30 days.</p><div class="list" id="quiet"></div></section>
+    <section class="panel"><h2 id="new-h">New, last two weeks</h2><p class="note" id="newN"></p><div class="list scroll" id="newest" tabindex="0" role="region" aria-labelledby="new-h"></div></section>
+  </div>
   <section class="panel" aria-labelledby="tab-h">
     <h2 id="tab-h">All 92 counties</h2>
-    <p class="note">Tap a heading to sort. "Active" means heard in the last 30 days.</p>
+    <p class="note">Tap a heading to sort. A county with no observer may have repeaters nobody has logged.</p>
     <div class="tw" tabindex="0" role="region" aria-labelledby="tab-h"><table id="table"></table></div>
   </section>
-  <p class="note">Repeaters: the official MeshCore Map, nightly. Observers, and repeaters the map misses: public CoreScope instances, weekly. Check-ins: the <a href="../meshnet/">#meshnet log</a>, after each net. Population: Census Bureau. A repeater nobody has reported can be on the air and missing here. <a href="../">Live map, nets, and weather alerts</a></p>
+  <section class="panel">
+    <details><summary>How a finding gets on this page</summary>
+      <ul>
+        <li><b>Networks and gaps:</b> no logged link, and no observer regularly hearing one side from the other.</li>
+        <li><b>Link lengths:</b> links seen at least 5 times, with a 95% range on the middle one.</li>
+        <li><b>Holding others on:</b> true in 95% of 200 reruns that drop weakly seen links.</li>
+        <li><b>Sun and cold against silent repeaters:</b> <span id="watch"></span></li>
+      </ul>
+    </details>
+    <p class="note">Repeaters and links: public CoreScopes and the official MeshCore Map, nightly. Observers: weekly. <a href="https://github.com/mutiny19/hoop/blob/main/tools/mesh_plan.py" target="_blank" rel="noopener">The method</a>. <a href="../">Live map, nets, and weather alerts</a></p>
+  </section>
 </main>
 <div id="tip" hidden></div>
 
@@ -192,75 +193,47 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
 </div></footer>
 <script>
 (function () {
-  var $ = function (i) { return document.getElementById(i); }, NS = "http://www.w3.org/2000/svg", M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  var ROADS = [["I-64", ["Posey", "Vanderburgh", "Gibson", "Warrick", "Spencer", "Dubois", "Perry", "Crawford", "Harrison", "Floyd"]], ["I-65", ["Lake", "Jasper", "Newton", "White", "Tippecanoe", "Clinton", "Boone", "Marion", "Hendricks", "Shelby", "Johnson", "Bartholomew", "Jackson", "Scott", "Clark"]], ["I-69", ["Steuben", "DeKalb", "Allen", "Huntington", "Wells", "Grant", "Delaware", "Madison", "Hamilton", "Marion", "Monroe", "Greene", "Daviess", "Pike", "Gibson", "Warrick", "Vanderburgh"]], ["I-70", ["Vigo", "Clay", "Putnam", "Hendricks", "Morgan", "Marion", "Hancock", "Henry", "Wayne"]], ["I-74", ["Vermillion", "Fountain", "Montgomery", "Hendricks", "Boone", "Marion", "Shelby", "Decatur", "Rush", "Ripley", "Franklin", "Dearborn"]], ["I-80/90", ["Lake", "Porter", "LaPorte", "St. Joseph", "Elkhart", "LaGrange", "Steuben"]], ["I-94", ["Lake", "Porter", "LaPorte"]]];
+  var $ = function (i) { return document.getElementById(i); }, NS = "http://www.w3.org/2000/svg", M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], WORD = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"];
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function day(s) { return M[+s.slice(5, 7) - 1] + " " + +s.slice(8, 10); }
   function num(n) { return n.toLocaleString("en-US"); }
+  function many(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
   function el(n, a, p) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
   function tip(ev, html) { var t = $("tip"); t.innerHTML = html; t.hidden = false; t.style.left = Math.max(8, Math.min(ev.clientX + 14, innerWidth - t.offsetWidth - 8)) + "px"; t.style.top = Math.max(8, ev.clientY - t.offsetHeight - 12) + "px"; }
   function off() { $("tip").hidden = true; }
   function get(f) { return fetch("../data/" + f).then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return null; }); }
+  function plain(s) { return String(s || "").replace(/(^|[^A-Z0-9])[AKNW][A-Z]?\d[A-Z]{1,3}(?![A-Z0-9])/gi, "$1[callsign]").replace(/\s*\(?\bhome\b\)?/gi, "").trim() || "(no name)"; }
 
-  Promise.all(["meshcore-nodes.json", "meshcore-history.json", "observers.json", "in-counties.json", "county-airports.json", "meshnet/log.json", "county-neighbors.json", "mesh-weather.json"].map(get)).then(function (x) {
-    var N = x[0], H = x[1] || [], O = x[2], G = x[3], AP = x[4] || {}, L = x[5], NB = x[6], WX = x[7];
-    if (!N || !G) { $("fresh").textContent = "The data did not load. Try again in a moment."; return; }
-    var C = N.counties, obs = (O && O.counties) || {}, rep = (O && O.repeaters_heard) || {}, names = Object.keys(G.counties).sort(), S = N.stats, sel = "";
-    var nets = ((L && L.nets) || []).slice().reverse(), last = nets[nets.length - 1];
-    function per(c) { return C[c][1] ? Math.round(C[c][2] / C[c][1]) : null; }
-    function on(c) { return C[c][1] > 0 || rep[c] > 0; }   // on the air: the official map or a CoreScope heard one in 30 days
-    function facts(c) { return "<b>" + esc(c) + " County</b><br>" + C[c][1] + " active of " + C[c][0] + " repeaters on the map<br>" + (rep[c] ? rep[c] + " heard by CoreScopes<br>" : "") + (O ? (obs[c] || 0) + " observers<br>" : "") + (per(c) ? num(per(c)) + " people per active repeater" : (on(c) ? "" : "No active repeater, ") + num(C[c][2]) + " people"); }
-    $("fresh").textContent = "Repeaters updated " + day(N.generated) + ".";
-
-    /* change over about a month, only when the history reaches back that far */
-    var cut = new Date(Date.parse(N.generated.slice(0, 10)) - 28 * 864e5).toISOString().slice(0, 10), old = H.filter(function (h) { return h.date <= cut; }).pop();
-    function delta(now, k) { if (!old) return ""; var d = now - old[k]; return (d > 0 ? "+" + d : d < 0 ? "−" + -d : "No change") + " since " + day(old.date); }
-
-    $("tiles").innerHTML = [
-      ["Indiana repeaters heard, 30 days", S.in_repeaters_30d, "of " + S.in_repeaters + " on the MeshCore Map"],
-      ["Counties with an active repeater", S.in_counties_with_active, "of 92"],
-      ["Neighbor-state repeaters, 30 days", num(S.neighbor_repeaters_30d), "near Indiana, on the same map"],
-      ["Observers, 30 days", O ? O.total : "…", O ? "in " + Object.keys(obs).length + " counties" : "not available"],
-      ["Last #meshnet check-ins", last ? last.checkins.length : "…", last ? last.day + ", " + day(last.date) : "not available"]
-    ].map(function (t) { return '<div class="tile"><div class="k">' + t[0] + '</div><div class="v">' + t[1] + '</div><div class="s">' + t[2] + "</div></div>"; }).join("");
+  Promise.all(["mesh-plan.json", "meshcore-nodes.json", "observers.json", "in-counties.json"].map(get)).then(function (x) {
+    var P = x[0], N = x[1], O = x[2], G = x[3];
+    if (!P || !N || !G) { $("fresh").textContent = "The data did not load. Try again in a moment."; return; }
+    var C = N.counties, obs = (O && O.counties) || {}, names = Object.keys(G.counties).sort(), sel = "", nets = P.networks, cn = P.county_net;
+    function heard(c) { return Math.max(P.counties[c] || 0, C[c][1]); }
+    function key(i) { return '<i class="key" style="background:var(--n' + i % 8 + ')">' + (i + 1) + "</i>"; }
+    function netOf(c) { return cn[c] === undefined ? "" : nets[cn[c]].name; }
+    $("fresh").textContent = "Updated " + new Date(P.generated).toLocaleDateString("en-US", { month: "short", day: "numeric" }) + ".";
+    $("map-h").textContent = (WORD[nets.length] || nets.length) + " networks, not one";
+    $("mapSay").textContent = "Indiana's repeaters form " + nets.length + " groups of five or more with no steady link between them. Some reach each other for a few hours on scattered days, which is not something to plan on.";
 
     /* ---- map ---- */
     var MEAS = {
-      active: { label: "Active repeaters", v: function (c) { return C[c][1]; }, bins: [[1, "1"], [2, "2 to 3"], [4, "4 to 7"], [8, "8 to 15"], [16, "16 or more"]], none: "None in 30 days" },
-      per: { label: "People per active repeater", v: function (c) { return per(c) || 0; }, bins: [[1, "Under 10,000"], [1e4, "10,000 to 25,000"], [25e3, "25,000 to 50,000"], [5e4, "50,000 to 100,000"], [1e5, "100,000 or more"]], none: "No active repeater" },
-      obs: { label: "Observers", v: function (c) { return obs[c] || 0; }, bins: [[1, "1"], [2, "2"], [3, "3 to 4"], [5, "5 or more"]], none: "None" },
-      gap: { label: "Placement ideas", v: function (c) { return on(c) ? 0 : C[c][2]; }, bins: [[1, "Under 15,000 people"], [15e3, "15,000 to 30,000"], [3e4, "30,000 to 50,000"], [5e4, "50,000 to 100,000"], [1e5, "100,000 or more"]], none: "Repeater heard in 30 days" }
-    }, cur = "active";
-    var svg = $("map"), K = Math.cos(39.8 * Math.PI / 180), X0 = -88.12, Y1 = 41.78, Z = 128, P = {};
+      net: { label: "Networks" },
+      heard: { label: "Repeaters heard", v: heard, bins: [[1, "1"], [2, "2 to 3"], [4, "4 to 7"], [8, "8 to 15"], [16, "16 or more"]], none: "None in 30 days" },
+      obs: { label: "Observers", v: function (c) { return obs[c] || 0; }, bins: [[1, "1"], [2, "2"], [3, "3 to 4"], [5, "5 or more"]], none: "None" }
+    }, cur = "net", svg = $("map"), K = Math.cos(39.8 * Math.PI / 180), X0 = -88.12, Y1 = 41.78, Z = 128, Q = {};
     svg.setAttribute("viewBox", "0 0 " + Math.round((-84.76 - X0) * K * Z) + " " + Math.round((Y1 - 37.75) * Z));
+    function facts(c) { return "<b>" + esc(c) + " County</b><br>" + many(heard(c), "repeater") + " heard in 30 days<br>" + many(obs[c] || 0, "observer") + (netOf(c) ? "<br>Network " + (cn[c] + 1) + ": " + esc(netOf(c)) : ""); }
     names.forEach(function (c) {
       var d = G.counties[c].rings.map(function (r) { return "M" + r.map(function (p) { return ((p[0] - X0) * K * Z).toFixed(1) + "," + ((Y1 - p[1]) * Z).toFixed(1); }).join("L") + "Z"; }).join("");
-      var p = P[c] = el("path", { d: d }, svg);
-      p.addEventListener("pointermove", function (ev) { tip(ev, facts(c)); }); p.addEventListener("pointerleave", off);
-      p.addEventListener("click", function () { choose(c); });
+      var p = Q[c] = el("path", { d: d }, svg);
+      p.addEventListener("pointermove", function (ev) { tip(ev, facts(c)); }); p.addEventListener("pointerleave", off); p.addEventListener("click", function () { choose(c); });
     });
-    /* ---- placement ideas: counties where neither source heard a repeater, and which of them sit between separate areas ---- */
-    var group = {}, links = {}, gaps = names.filter(function (c) { return !on(c); }).sort(function (a, b) { return C[b][2] - C[a][2]; });
-    if (NB && O && O.repeaters_heard) {
-      names.filter(on).forEach(function (c) { if (group[c]) return; var q = [c]; while (q.length) { var z = q.pop(); if (group[z]) continue; group[z] = c; NB[z].forEach(function (d) { if (on(d) && !group[d]) q.push(d); }); } });
-      gaps.forEach(function (c) { var g = {}; NB[c].forEach(function (d) { if (group[d]) (g[group[d]] = g[group[d]] || []).push(d); }); if (Object.keys(g).length > 1) links[c] = Object.keys(g).map(function (k) { return g[k][0]; }); });
-      var one = function (id, list, say) { $(id).innerHTML = list.length ? list.slice(0, 6).map(function (c) { return '<button type="button" data-c="' + esc(c) + '"><b>' + esc(c) + "</b><span>" + say(c) + "</span></button>"; }).join("") : '<p class="note">None right now.</p>'; };
-      var ppl = function (c) { return num(C[c][2]) + " people"; };
-      one("iBack", gaps.filter(function (c) { return C[c][0]; }), function (c) { return ppl(c) + ", " + C[c][0] + " quiet"; });
-      one("iNew", gaps.filter(function (c) { return !C[c][0]; }), ppl);
-      one("iLink", gaps.filter(function (c) { return links[c]; }), function (c) { return "between " + esc(links[c].join(" and ")); });
-      one("iEars", names.filter(function (c) { return on(c) && !obs[c]; }).sort(function (a, b) { return Math.max(rep[b] || 0, C[b][1]) - Math.max(rep[a] || 0, C[a][1]) || C[b][2] - C[a][2]; }), function (c) { var n = Math.max(rep[c] || 0, C[c][1]); return n + " repeater" + (n === 1 ? "" : "s") + ", no observer"; });
-      $("ideas").hidden = false;
-      $("ideas").addEventListener("click", function (ev) { var b = ev.target.closest("button[data-c]"); if (b) { cur = "gap"; paint(); choose(b.dataset.c); $("map-h").scrollIntoView({ block: "start" }); } });
-    } else delete MEAS.gap;
-    var dots = el("g", { "pointer-events": "none" }, svg);
-    Object.keys(links).forEach(function (c) { var b = P[c].getBBox(); el("circle", { cx: b.x + b.width / 2, cy: b.y + b.height / 2, r: 7, fill: "var(--beacon)", stroke: "#16223C", "stroke-width": 2 }, dots); });
-
+    var tags = el("g", { "pointer-events": "none" }, svg);
+    Object.keys(cn).forEach(function (c) { var b = Q[c].getBBox(); el("text", { x: b.x + b.width / 2, y: b.y + b.height / 2 + 5, "text-anchor": "middle", "class": "num" }, tags).textContent = cn[c] + 1; });
     function paint() {
-      var m = MEAS[cur];
-      names.forEach(function (c) { var v = m.v(c), b = 0; m.bins.forEach(function (x, i) { if (v >= x[0]) b = i + 1; }); P[c].style.fill = v ? "var(--s" + b + ")" : "var(--none)"; });
-      $("legend").innerHTML = '<span><i style="background:var(--none)"></i>' + m.none + "</span>" + m.bins.map(function (b, i) { return '<span><i style="background:var(--s' + (i + 1) + ')"></i>' + b[1] + "</span>"; }).join("") + (cur === "gap" ? '<span><i style="background:var(--beacon);border-radius:50%;border-color:#16223C"></i>Between areas that do not touch</span>' : "");
-      dots.style.display = cur === "gap" ? "" : "none";
+      var m = MEAS[cur], net = cur === "net"; tags.style.display = net ? "" : "none";
+      names.forEach(function (c) { var f = "var(--none)"; if (net) { if (cn[c] !== undefined) f = "var(--n" + cn[c] % 8 + ")"; } else { var v = m.v(c), b = 0; m.bins.forEach(function (x, i) { if (v >= x[0]) b = i + 1; }); if (v) f = "var(--s" + b + ")"; } Q[c].style.fill = f; });
+      $("legend").innerHTML = net ? '<span><i style="background:var(--none)"></i>Not part of a network of five or more, as far as anyone has logged</span>' : '<span><i style="background:var(--none)"></i>' + m.none + "</span>" + m.bins.map(function (b, i) { return '<span><i style="background:var(--s' + (i + 1) + ')"></i>' + b[1] + "</span>"; }).join("");
       $("measure").innerHTML = Object.keys(MEAS).map(function (k) { return '<button type="button" data-m="' + k + '" aria-pressed="' + (k === cur) + '">' + MEAS[k].label + "</button>"; }).join("");
     }
     $("measure").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) { cur = b.dataset.m; paint(); } });
@@ -269,99 +242,63 @@ thead button { font: 700 .85rem/1.2 var(--body); color: var(--fg); background: n
     /* ---- one county ---- */
     $("pick").insertAdjacentHTML("beforeend", names.map(function (c) { return "<option>" + esc(c) + "</option>"; }).join(""));
     function choose(c) {
-      if (P[sel]) P[sel].classList.remove("on"); sel = c; $("pick").value = c;
+      if (Q[sel]) Q[sel].classList.remove("on"); sel = c; $("pick").value = c;
       try { localStorage.setItem("hoop-county", c); } catch (e) {}
-      if (!C[c]) { $("facts").innerHTML = ""; $("airport").textContent = ""; return; }
-      P[c].classList.add("on"); svg.insertBefore(P[c], dots);
-      $("facts").innerHTML = [[C[c][1], "active repeaters, of " + C[c][0] + " on the map"], [O ? obs[c] || 0 : "…", "observers sharing what they hear"], [per(c) ? num(per(c)) : "None", per(c) ? "people per active repeater" : "active repeater on the map"], [num(C[c][2]), "people"]].map(function (f) { return "<div><b>" + f[0] + "</b><span>" + f[1] + "</span></div>"; }).join("");
-      var a = AP[c]; $("airport").textContent = (rep[c] ? "CoreScopes heard " + rep[c] + " repeater" + (rep[c] === 1 ? "" : "s") + " here in 30 days. " : "") + (a ? "For a #meshnet check-in, " + a[0] + " (" + a[1] + ") is the public airfield closest to the middle of the county. Yours may differ." : "");
+      if (!C[c]) { $("facts").innerHTML = ""; $("near").textContent = ""; return; }
+      Q[c].classList.add("on"); svg.insertBefore(Q[c], tags);
+      $("facts").innerHTML = [[heard(c), "repeaters heard in 30 days"], [obs[c] || 0, "observers listening"], [cn[c] === undefined ? "None" : cn[c] + 1, cn[c] === undefined ? "logged network of five or more" : "network: " + esc(netOf(c))], [num(C[c][2]), "people"]].map(function (f) { return "<div><b>" + f[0] + "</b><span>" + f[1] + "</span></div>"; }).join("");
+      $("near").innerHTML = heard(c) && !obs[c] && cn[c] === undefined ? 'Nobody is listening here, so its links are not logged. An <a href="../live/#obs-h">observer</a> would show whether these repeaters reach a network.' : heard(c) ? 'See who hears you at the next <a href="../meshnet/">#meshnet</a>.' : 'Nothing heard here in 30 days. <a href="../meshcore/">Nearby groups</a> may know of plans.';
     }
     $("pick").addEventListener("change", function () { choose($("pick").value); });
     var saved = ""; try { saved = localStorage.getItem("hoop-county") || ""; } catch (e) {}
     if (C[saved]) choose(saved);
 
+    $("nets").innerHTML = nets.map(function (n, i) { return '<div class="row"><b>' + key(i) + esc(n.name) + "</b><span>" + n.repeaters + "</span><small>" + many(n.observers, "observer") + (n.beyond ? ", continues past the state line" : "") + "</small></div>"; }).join("");
+    $("alone").textContent = "Numbers are Indiana repeaters. Another " + P.alone + " were heard in 30 days but are in smaller groups, or have no logged link.";
+
+    /* ---- gaps, against the links that work ---- */
+    var L = P.links;
+    if (L && P.gaps && P.gaps.length) {
+      var g0 = P.gaps[0];
+      $("gapSay").textContent = "The closest pair is " + g0.miles + " miles apart, between " + g0.from + " and " + g0.to + " counties. " + g0.longer + " in 100 working links are at least that long.";
+      $("gaps").innerHTML = P.gaps.map(function (g) { return '<div class="row"><b>' + key(g.a) + key(g.b) + esc(g.from) + " to " + esc(g.to) + "</b><span>" + g.miles + " mi</span><small>" + (g.hops === 1 ? "One good site between them, or more height at either end" : "About " + g.hops + " repeaters in between, at spacings that work today") + "</small></div>"; }).join("");
+      $("gapP").hidden = false;
+    }
+    if (L) {
+      $("lenSay").textContent = "Half are under " + L.median + " miles, and 9 in 10 are under " + Math.round(L.p90) + ".";
+      $("lenNote").textContent = "Across: miles. Up: number of links. " + num(L.n) + " links with an end in Indiana. The middle length is " + L.median + " miles, give or take: 95% range " + L.ci[0] + " to " + L.ci[1] + ".";
+      var s = $("len"), mx = Math.ceil(Math.max.apply(0, L.bins) / 50) * 50, w = 300 / L.bins.length, y = function (v) { return 150 - v / mx * 130; };
+      s.setAttribute("viewBox", "0 0 344 178"); s.setAttribute("aria-label", "Working links by length in miles");
+      [0, mx / 2, mx].forEach(function (t) { el("line", { x1: 34, x2: 336, y1: y(t), y2: y(t), "class": "grid" }, s); el("text", { x: 28, y: y(t) + 4, "text-anchor": "end", "class": "ax" }, s).textContent = t; });
+      L.bins.forEach(function (v, i) { var X = 36 + i * w; if (v) el("rect", { x: X, y: y(v), width: w - 2, height: 150 - y(v), rx: 2, fill: "var(--mark)" }, s); var h = el("rect", { x: X - 1, y: 14, width: w, height: 136, fill: "transparent" }, s); h.addEventListener("pointermove", function (ev) { tip(ev, "<b>" + many(v, "link") + "</b><br>" + (i === L.bins.length - 1 ? i * 2 + " miles or more" : i * 2 + " to " + (i * 2 + 2) + " miles")); }); h.addEventListener("pointerleave", off); });
+      [[0, "0"], [5, "10"], [10, "20"], [14.2, "30+"]].forEach(function (t) { el("text", { x: 36 + t[0] * w, y: 168, "class": "ax" }, s).textContent = t[1]; });
+      $("lenP").hidden = false;
+    }
+    if (P.critical && P.critical.length) {
+      $("crit").innerHTML = P.critical.map(function (c) { return '<div class="row"><b>' + key(c.net) + esc(c.name) + "</b><span>" + c.cuts + "</span><small>" + esc(c.county) + " County. Holds on " + c.cuts + " others in " + esc(c.counties.join(", ")) + ".</small></div>"; }).join(""); $("critP").hidden = false;
+    }
+    var R = P.reliability;
+    if (R) {
+      $("relBig").innerHTML = "About every " + R.days_between + " days";
+      $("relSay").textContent = "How often a steady repeater went silent for 8 hours or more. Half were back within " + R.back_median_h + " hours. For 10 steady repeaters, plan on one or so dropping each week.";
+      $("relNote").textContent = R.area + ", " + day(R.from) + " to " + day(R.to) + ": " + R.drops + " drops in " + num(R.hours) + " repeater-hours. 95% range " + R.ci[0] + " to " + R.ci[1] + " days. Other areas have no hourly history yet.";
+      $("relP").hidden = false;
+    }
+    (P.silence || []).forEach(function (f) { $("relP").insertAdjacentHTML("beforeend", '<p class="say">' + (f.key === "sun" ? "Repeaters go silent more after dark days: " : "Repeaters go silent more on cold days: ") + f.rate_low + "% a day against " + f.rate_high + "% (" + f.days + " days, p = " + f.p + ").</p>"); });
+    var w8 = P.watching, passed = (P.silence || []).map(function (f) { return f.key; });
+    $("watch").textContent = passed.length ? "at least 60 days and 30 silences, then a test that keeps the weather's own rhythm." : "checked every night. Six weeks of Fort Wayne records did not pass, so nothing is shown. Statewide readings so far: " + w8.days + " of " + w8.need_days + " days.";
+
+    $("quiet").innerHTML = P.quiet.length ? P.quiet.map(function (r) { return "<div><span>" + esc(r.name) + " <small>" + esc(r.county) + " Co</small></span><span>" + r.days + " days</span></div>"; }).join("") : '<p class="note">None right now.</p>';
     var since = new Date(Date.parse(N.generated.slice(0, 10)) - 14 * 864e5).toISOString().slice(0, 10), fresh = N.repeaters.filter(function (r) { return r.in && r.added && r.added >= since && Date.parse(N.generated) - Date.parse(r.seen) < 30 * 864e5; }).sort(function (a, b) { return a.added < b.added ? 1 : a.added > b.added ? -1 : 0; });
-    /* owners put callsigns, and sometimes "home", in repeater names; this list leaves both out */
-    function plain(s) { return String(s || "").replace(/(^|[^A-Z0-9])[AKNW][A-Z]?\d[A-Z]{1,3}(?![A-Z0-9])/gi, "$1[callsign]").replace(/\s*\(?\bhome\b\)?/gi, "").trim() || "(no name)"; }
-    $("newN").textContent = fresh.length + " added to the MeshCore Map since " + day(since) + " and heard in the last 30 days. Callsigns in names are left out.";
-    $("newest").innerHTML = fresh.map(function (r) {
-      return "<div><span>" + esc(plain(r.name)) + (r.county ? " <small>" + esc(r.county) + " Co</small>" : "") + "</span><span>added " + day(r.added) + "</span></div>";
-    }).join("");
-
-    /* ---- trends: one series each, so no legend; the scale starts at zero for bars and is labelled for lines ---- */
-    function frame(id, lo, hi, label) {
-      var s = $(id); s.setAttribute("viewBox", "0 0 340 170"); s.setAttribute("aria-label", label);
-      var y = function (v) { return 140 - (v - lo) / (hi - lo) * 122; };
-      [lo, (lo + hi) / 2, hi].forEach(function (v) { el("line", { x1: 34, x2: 332, y1: y(v), y2: y(v), "class": "grid" }, s); el("text", { x: 28, y: y(v) + 4, "text-anchor": "end", "class": "ax" }, s).textContent = v; });
-      return { s: s, y: y };
-    }
-    function line(id, k, step, label) {
-      if (H.length < 2) return;
-      var v = H.map(function (h) { return h[k]; }), lo = Math.floor(Math.min.apply(0, v) / step) * step, hi = Math.ceil(Math.max.apply(0, v) / step) * step; if (hi === lo) hi += step; if ((hi - lo) / step % 2) hi += step;
-      var t0 = Date.parse(H[0].date), t1 = Date.parse(H[H.length - 1].date), f = frame(id, lo, hi, label), xx = function (h) { return 38 + (Date.parse(h.date) - t0) / (t1 - t0) * 288; };
-      el("path", { d: "M" + H.map(function (h) { return xx(h).toFixed(1) + "," + f.y(h[k]).toFixed(1); }).join("L"), fill: "none", stroke: "var(--mark)", "stroke-width": 2, "stroke-linejoin": "round" }, f.s);
-      var e = H[H.length - 1], dot = el("circle", { cx: xx(e), cy: f.y(e[k]), r: 4.5, fill: "var(--mark)", stroke: "var(--panel)", "stroke-width": 2 }, f.s), cross = el("line", { y1: 18, y2: 140, "class": "grid", visibility: "hidden" }, f.s);
-      el("text", { x: 38, y: 160, "class": "ax" }, f.s).textContent = day(H[0].date); el("text", { x: 332, y: 160, "text-anchor": "end", "class": "ax" }, f.s).textContent = day(e.date);
-      f.s.addEventListener("pointermove", function (ev) {
-        var r = f.s.getBoundingClientRect(), px = (ev.clientX - r.left) / r.width * 340, h = H.reduce(function (a, b) { return Math.abs(xx(b) - px) < Math.abs(xx(a) - px) ? b : a; });
-        dot.setAttribute("cx", xx(h)); dot.setAttribute("cy", f.y(h[k])); cross.setAttribute("x1", xx(h)); cross.setAttribute("x2", xx(h)); cross.setAttribute("visibility", "visible"); tip(ev, "<b>" + h[k] + "</b><br>" + day(h.date));
-      });
-      f.s.addEventListener("pointerleave", function () { off(); cross.setAttribute("visibility", "hidden"); dot.setAttribute("cx", xx(e)); dot.setAttribute("cy", f.y(e[k])); });
-    }
-    line("c1", "repeaters_30d", 10, "Indiana repeaters heard in the last 30 days, by day"); line("c2", "counties", 2, "Counties with an active repeater, by day");
-    $("t1").innerHTML = S.in_repeaters_30d + "<small>" + delta(S.in_repeaters_30d, "repeaters_30d") + "</small>"; $("t2").innerHTML = S.in_counties_with_active + "<small>" + delta(S.in_counties_with_active, "counties") + "</small>";
-    if (nets.length) {
-      var mx = Math.max.apply(0, nets.map(function (n) { return n.checkins.length; })), hi = Math.max(10, Math.ceil(mx / 20) * 20), f = frame("c3", 0, hi, "Check-ins logged at each #meshnet"), w = 292 / nets.length;
-      nets.forEach(function (n, i) {
-        var v = n.checkins.length, y = f.y(v), h = 140 - y, r = Math.min(4, h, (w - 2) / 2), x = 36 + i * w, W = w - 2;
-        if (v) el("path", { d: "M" + x + ",140V" + (y + r) + "q0," + -r + " " + r + "," + -r + "H" + (x + W - r) + "q" + r + ",0 " + r + "," + r + "V140Z", fill: "var(--mark)" }, f.s);
-        var hit = el("rect", { x: x - 1, y: 14, width: w, height: 126, fill: "transparent" }, f.s);
-        hit.addEventListener("pointermove", function (ev) { tip(ev, "<b>" + v + " check-ins</b><br>" + n.day + ", " + day(n.date)); }); hit.addEventListener("pointerleave", off);
-      });
-      el("text", { x: 36, y: 160, "class": "ax" }, f.s).textContent = day(nets[0].date); el("text", { x: 332, y: 160, "text-anchor": "end", "class": "ax" }, f.s).textContent = day(last.date);
-      $("t3").innerHTML = last.checkins.length + "<small>" + last.day + ", " + day(last.date) + ". Most: " + mx + "</small>";
-    }
-
-    /* ---- repeaters heard a day, over that day's weather: two charts on one set of days, never two scales on one chart ---- */
-    var W = ((WX && WX.days) || []).filter(function (r) { return r.sun_h !== undefined; }).slice(-60);
-    if (W.length > 6) {
-      var KIND = { sun_h: ["Sunshine", "hours of sun; the line is hours of daylight", " h sun", 4], low_f: ["Overnight low", "°F", "°F low", 20], gust_mph: ["Wind gusts", "strongest gust, mph", " mph gust", 20], snow_in: ["Snow", "inches", " in snow", 2] }, wk = "sun_h";
-      var narrow = innerWidth < 700, VW = narrow ? 360 : 900, L0 = 34, day0 = Date.parse(W[0].date), span = Math.round((Date.parse(W[W.length - 1].date) - day0) / 864e5) + 1, cw = (VW - L0 - 8) / span;
-      var X = function (r) { return L0 + Math.round((Date.parse(r.date) - day0) / 864e5) * cw; };
-      var bars = function (id, k, step, label, H0) {
-        var s = $(id), v = W.map(function (r) { return r[k]; }), hi = Math.max(step, Math.ceil(Math.max.apply(0, v.concat(k === "sun_h" ? W.map(function (r) { return r.daylight_h; }) : [])) / step) * step), lo = Math.min(0, Math.floor(Math.min.apply(0, v) / step) * step), y = function (n) { return H0 - 24 - (n - lo) / (hi - lo) * (H0 - 34); };
-        s.innerHTML = ""; s.setAttribute("viewBox", "0 0 " + VW + " " + H0); s.setAttribute("aria-label", label);
-        [lo, (lo + hi) / 2, hi].forEach(function (t) { el("line", { x1: L0, x2: VW - 8, y1: y(t), y2: y(t), "class": "grid" }, s); el("text", { x: L0 - 6, y: y(t) + 4, "text-anchor": "end", "class": "ax" }, s).textContent = t; });
-        W.forEach(function (r) {
-          var a = y(Math.max(0, r[k])), b = y(Math.min(0, r[k])), w = Math.min(28, cw - 2), x = X(r) + (cw - w) / 2;
-          var hit = el("rect", { x: X(r), y: 6, width: cw, height: H0 - 30, fill: "transparent", "class": "hit" }, s);
-          if (b - a > .5) el("rect", { x: x, y: a, width: w, height: b - a, rx: Math.min(3, w / 2), fill: id === "wx1" ? "var(--mark)" : "var(--s3)", "pointer-events": "none" }, s);
-          if (k === "sun_h") el("line", { x1: X(r), x2: X(r) + cw, y1: y(r.daylight_h), y2: y(r.daylight_h), stroke: "var(--signal)", "stroke-width": 2 }, s);
-          hit.addEventListener("pointermove", function (ev) { tip(ev, "<b>" + day(r.date) + "</b><br>" + r.heard + " repeaters heard<br>" + r.sun_h + " of " + r.daylight_h + " h sun<br>" + r.low_f + "°F low, " + r.gust_mph + " mph gust" + (r.snow_in ? "<br>" + r.snow_in + " in snow" : "")); });
-          hit.addEventListener("pointerleave", off);
-        });
-        el("text", { x: L0, y: H0 - 6, "class": "ax" }, s).textContent = day(W[0].date); el("text", { x: VW - 8, y: H0 - 6, "text-anchor": "end", "class": "ax" }, s).textContent = day(W[W.length - 1].date);
-      };
-      var drawWx = function () {
-        $("wxPick").innerHTML = Object.keys(KIND).map(function (k) { return '<button type="button" data-w="' + k + '" aria-pressed="' + (k === wk) + '">' + KIND[k][0] + "</button>"; }).join("");
-        $("wxB").innerHTML = KIND[wk][0] + " <span>" + KIND[wk][1] + "</span>"; bars("wx2", wk, KIND[wk][3], KIND[wk][0] + " by day", 150);
-      };
-      $("wxNote").textContent = W.length + " days so far, one more each night. " + (W.length < 60 ? "Too few to call a pattern yet." : "");
-      $("wxA").innerHTML = "Indiana repeaters heard <span>in 24 hours</span>"; bars("wx1", "heard", 20, "Indiana repeaters heard, by day", 170);
-      $("wxPick").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) { wk = b.dataset.w; drawWx(); } });
-      $("wx").hidden = false; drawWx();
-    }
-
-    $("roads").innerHTML = ROADS.map(function (r) {
-      return '<div class="road"><b>' + r[0] + "</b><div>" + r[1].map(function (c) { var v = C[c], k = on(c) ? ["ok", "✓"] : v[0] ? ["quiet", "~"] : ["none", "–"]; return '<span class="' + k[0] + '">' + k[1] + " " + esc(c) + "</span>"; }).join("") + "</div></div>";
-    }).join("");
+    $("newN").textContent = fresh.length + " added to the MeshCore Map since " + day(since) + ". Callsigns in names are left out.";
+    $("newest").innerHTML = fresh.map(function (r) { return "<div><span>" + esc(plain(r.name)) + (r.county ? " <small>" + esc(r.county) + " Co</small>" : "") + "</span><span>added " + day(r.added) + "</span></div>"; }).join("");
 
     /* ---- table ---- */
-    var COL = [["County", function (c) { return c; }], ["Active", function (c) { return C[c][1]; }], ["On the map", function (c) { return C[c][0]; }], ["Observers", function (c) { return obs[c] || 0; }], ["People", function (c) { return C[c][2]; }], ["People per active", per]], by = 1, up = false;
+    var COL = [["County", function (c) { return c; }], ["Heard, 30 days", heard], ["Observers", function (c) { return obs[c] || 0; }], ["Network", function (c) { return cn[c] === undefined ? null : cn[c] + 1; }], ["People", function (c) { return C[c][2]; }]], by = 1, up = false;
     function table() {
       var rows = names.slice().sort(function (a, b) { var p = COL[by][1](a), q = COL[by][1](b); if (p === q) return a < b ? -1 : 1; if (p === null) return 1; if (q === null) return -1; return (p < q ? -1 : 1) * (up ? 1 : -1); });
       $("table").innerHTML = "<thead><tr>" + COL.map(function (k, i) { return '<th scope="col" aria-sort="' + (i === by ? (up ? "ascending" : "descending") : "none") + '"><button type="button" data-c="' + i + '">' + k[0] + (i === by ? (up ? " ▲" : " ▼") : "") + "</button></th>"; }).join("") + "</tr></thead><tbody>" +
-        rows.map(function (c) { return "<tr>" + COL.map(function (k, i) { var v = k[1](c); return "<td>" + (v === null ? "none active" : i ? num(v) : esc(v)) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody>";
+        rows.map(function (c) { return "<tr>" + COL.map(function (k, i) { var v = k[1](c); return "<td>" + (v === null ? "–" : i ? num(v) : esc(v)) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody>";
     }
     $("table").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (!b) return; var i = +b.dataset.c; if (i === by) up = !up; else { by = i; up = i === 0; } table(); });
     table();

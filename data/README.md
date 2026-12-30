@@ -23,7 +23,10 @@ Do not edit these by hand; the next run overwrites them.
 |---|---|---|---|
 | `meshcore-nodes.json` | Repeaters on the map (name, position, last heard, county, date added), and per-county counts with population | The official MeshCore Map feed | Nightly |
 | `meshcore-history.json` | One line a day: how many Indiana counties have an active repeater | Derived from the file above | Nightly |
-| `mesh-weather.json` | Indiana repeaters heard in 24 hours (on the MeshCore Map, and by CoreScopes), beside that day's sunshine, daylight, low, gust, and snow | Official MeshCore Map, public CoreScopes, Open-Meteo | Nightly |
+| `mesh-plan.json` | Planning findings for Indiana's MeshCore mesh: separate networks, gaps, link lengths, repeaters that hold others on, repeaters gone quiet. Counties only | Public CoreScopes, by `tools/mesh_plan.py` | Nightly |
+| `mesh-state.json` | That tool's memory: links between repeaters (12-character keys and miles) for 30 days, and hours silent, one reading a day | Public CoreScopes | Nightly |
+| `mesh-reliability.json` | How often steady Fort Wayne area repeaters dropped, November 16 to December 28, 2026 | FWA Mesh's CoreScope | One time |
+| `mesh-weather.json` | Each day's sunshine, daylight, low, gust, and snow, for that tool's tests | Open-Meteo | Nightly |
 | `county-neighbors.json` | Which Indiana counties share a border | Worked out from `in-counties.json` by `tools/county_neighbors.py` | By hand |
 | `observers.json` | Observers, and repeaters CoreScopes heard (`repeaters_heard`), per Indiana county, counts only | Public CoreScope instances run by neighboring mesh groups | Weekly |
 | `ham-nets.json` | Ham nets statewide, in HOOP's net format, leaving out the ones `nets.json` already has | Indiana Ham Radio's open data | Weekly |

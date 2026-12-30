@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Nightly, after update_nodes.py: repeaters heard each day beside that day's weather -> data/mesh-weather.json (mesh/).
+"""Nightly, after update_nodes.py: each day's weather, for the silence tests in mesh_plan.py -> data/mesh-weather.json.
 
-For the question "do repeaters drop off with little sun, cold, or wind?" One row a day:
+Not drawn on any page: on its own the daily count did not pass a test (December 2026).
   heard      Indiana repeaters on the official MeshCore Map whose last advert was in the 24 hours before the nightly read
-  corescope  Indiana repeaters any public CoreScope heard in the same 24 hours (counts only; from the day this began)
   weather    mean of three points (north, central, and south Indiana) from Open-Meteo, for that calendar day
 A day is the date at the middle of the 24-hour window, Indianapolis time. Counts are written once and never changed;
 weather for the last week is refreshed, because the first figures for a day are a forecast.
@@ -13,8 +12,6 @@ import datetime, json, subprocess, sys, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from update_nodes import county_of
-from update_observers import SOURCES, get
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 OUT = DATA / "mesh-weather.json"
@@ -33,23 +30,6 @@ def day_of(end):
 def heard(nodes):
     end = when(nodes["generated"])
     return day_of(end), sum(0 <= (end - when(r["seen"])).total_seconds() < 86400 for r in nodes["repeaters"] if r["in"])
-
-
-def corescope(now):
-    """Distinct Indiana repeaters heard in 24 hours; None unless every CoreScope answered, so an outage is not a dip."""
-    counties, keys = json.loads((DATA / "in-counties.json").read_text())["counties"], set()
-    for s in SOURCES:
-        try:
-            nodes = get(s + "/api/nodes?limit=10000&role=repeater")["nodes"]
-        except Exception as e:
-            print(f"{s}: {type(e).__name__}; no CoreScope count today")
-            return None
-        for n in nodes:
-            t = n.get("last_heard") or n.get("last_seen")
-            if n.get("role") == "repeater" and n.get("lat") and n.get("lon") and t and (now - when(t)).total_seconds() < 86400 \
-                    and county_of(n["lat"], n["lon"], counties):
-                keys.add(n["public_key"])
-    return len(keys)
 
 
 def weather(first):
@@ -83,11 +63,7 @@ def main():
             rows.setdefault(d, {"date": d, "heard": n})
     now = datetime.datetime.now(UTC)
     d, n = heard(json.loads((DATA / "meshcore-nodes.json").read_text()))
-    row = rows.setdefault(d, {"date": d, "heard": n})
-    if "corescope" not in row and (now - when(json.loads((DATA / "meshcore-nodes.json").read_text())["generated"])).total_seconds() < 6 * 3600:
-        c = corescope(now)
-        if c is not None:
-            row["corescope"] = c
+    rows.setdefault(d, {"date": d, "heard": n})
     week = (now - datetime.timedelta(days=8)).date().isoformat()
     try:
         w = weather(min(rows))

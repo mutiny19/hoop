@@ -22,7 +22,7 @@ DATA = [("data/settings/meshcore.json", "MeshCore settings"), ("data/settings/re
         ("data/nets.json", "Nets"), ("data/projects.json", "Projects"), ("data/gifts.json", "Gift guide"),
         ("data/meshnet/regions.json", "#meshnet regions"), ("data/sources.json", "Pages watched for changes")]
 READ = ["tools/update_nodes.py", "tools/update_reference.py", "tools/update_zones.py", "tools/update_nwr.py",
-        "tools/update_observers.py", "tools/update_mesh_weather.py", "tools/update_ham_nets.py", "tools/meshnet_log.py", "assets/home.js",
+        "tools/update_observers.py", "tools/update_mesh_weather.py", "tools/mesh_plan.py", "tools/update_ham_nets.py", "tools/meshnet_log.py", "assets/home.js",
         "meshcore/index.html", "channels/index.html"]
 URL = re.compile(r'https?://[^\s"\'<>)\\`]+')
 LABELS = ("label", "title", "name", "text", "seller")
